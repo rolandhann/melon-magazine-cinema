@@ -1,7 +1,109 @@
 // fetch_magazine.py 가 자동으로 만든 파일입니다. 직접 고치지 말고 스크립트를 다시 실행하세요.
 export const MAGAZINE = {
- "fetchedAt": "2026-11-28 03:49",
+ "fetchedAt": "2026-11-29 02:56",
  "articles": [
+  {
+   "seq": 17413,
+   "date": "2026.11.27",
+   "title": "한 눈에 보는 11월 넷째 주 빌보드 소식",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17413",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a7/269/imgUrl20261126023803862.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "금주의 빌보드 소식",
+     "text": "2026년 11월 넷째 주"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/73/ce8/imgUrl20261126023819613.jpg"
+    },
+    {
+     "type": "p",
+     "text": "빌보드 소식을 한 큐에 알아보는 시간!\n\n이번 주 빌보드를 뜨겁게 달군 핫 이슈들,\n그리고 전 세계인들이 주목하는\n빌보드 메인 차트 순위까지\n\n한 주간 주목할 만한 빌보드 소식들을\n짧고 굵게 정리해 드립니다.\n본문을 읽으며 추가해 둔 관련 음악들도\n함께 감상해 보세요!"
+    },
+    {
+     "type": "h",
+     "label": "3 HOT ISSUES",
+     "text": "한 주간 어떤 이슈가 있었을까?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- 변함없는 1위, 달라지는 상위권"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/06/43a/imgUrl20261126023831028.jpg"
+    },
+    {
+     "type": "p",
+     "text": "출처 | Ella Langley 공식 SNS"
+    },
+    {
+     "type": "p",
+     "text": "Ella Langley의 'Choosin' Texas'가\n통산 29주째 1위를 차지했습니다.\n이로써 한 해 동안 아티스트가 기록한\n최다 1위 주간에서도 Drake와\n어깨를 나란히 하게 되었는데요.\n참고로 Drake는 'God's Plan'과\n'Nice For What',\n그리고 'In My Feelings'로\n2018년 한 해동안\n29주간 1위를 차지한 적이 있죠.\n\n한편, 크리스마스를 한 달여 앞두고\n차트에도 본격적인 연말 분위기가\n감돌기 시작했는데요.\nMariah Carey의\n'All I Want for Christmas Is You'가\n4위에 안착한 가운데,\nWHAM!의 'Last Christmas'도\n5위까지 치고 들어왔습니다.\n\n여기에 Bobby Helms의\n'Jingle Bell Rock'이 9위,\nBrenda Lee의\n'Rockin' Around The Christmas\nTree'가 14위에 이름을 올리는 등\n캐럴이 상위권을 채우며\n시즌 음원의 인기가 시작되는 모습이네요.\n\n이러한 흐름 속에서도 Ashe의\n'Stop The Wedding!'은\n한 계단 전진한 11위로\n자체 최고 순위를 경신했습니다.\n\n게임 GTA6의 OST로 선공개된\nMorgan Wallen의 'Last Thing You Need'는\n지난주보다 네 계단 앞선 17위를\n기록하며 2주 연속 순위를 높였습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- 끝까지 올라간 ATEEZ(에이티즈)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/9f/2a9/imgUrl20261126023849010.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이번 주 빌보드 200에서는\nATEEZ(에이티즈)의 신보\n[GOLDEN HOUR : Part.6]가\n19만 5천 앨범 유닛을 기록하며\n1위로 직행했습니다.\n\n총 다섯 곡이 담긴 이번 미니앨범은\n데뷔곡 '해적왕'의 멜로디를\n샘플링한 타이틀곡 'UP'을 중심으로\n그룹 특유의 웅장한 사운드와\n더 높은 곳을 향한 포부를 담아냈는데요.\n\n빌보드 200에서 통산 네 번째\n1위 앨범을 탄생시킨 것은 물론,\n2020년대 들어 가장 많은 앨범을\nTOP 10에 진입시킨 그룹으로 등극하며\n글로벌 커리어에 또 하나의 이정표를\n세웠습니다.\n\n아일랜드의 전설적인 록 밴드\nU2의 [Carnaval De Luz]는\n4위로 첫선을 보였습니다.\n밴드 결성 50주년을 맞아 선보인\n16번째 정규앨범이자\n9년 만에 발표한 신곡 중심의 정규작으로,\n자유와 우정, 역경 속에서의 인내 등\n다양한 주제를 음악에 녹여냈다고 하는데요.\n이번 작품으로 커리어 통산 14번째\nTOP 10 진입에도 성공했습니다.\n\n현재 흥행 중인 영화\n'헝거게임 50번째 추첨의 날'의\nOST 앨범도 주목할 만합니다.\n[The Hunger Games: Sunrise\non the Reaping - The Album]이\n13위로 차트에 등장했는데요.\nElla Langley, Noah Kahan,\nStevie Nicks 등 다양한 장르의\n아티스트들이 참여한 총 29곡으로\n영화의 세계관을 음악으로 확장했습니다.\n\n이외에도 Michael Buble의 [Christmas]가\n35위에서 17위로 도약하며\n연말 시즌 스테디셀러다운 면모를\n보여주고 있습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- 이번 주 주목할 만한 아티스트는?"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/d0/f5d/imgUrl20261126023858329.jpg"
+    },
+    {
+     "type": "p",
+     "text": "앨범 차트에 이어 아티스트 차트까지\nATEEZ(에이티즈)가 장악했습니다.\n신보의 폭발적인 판매 성적을 바탕으로\n이번 주 1위로 재진입하며\n두 차트를 동시에 석권했네요.\n\n지난주 상위권을 이끌었던\nMorgan Wallen과 Olivia Rodrigo는\n각각 한 계단씩 자리를 옮겨\n2위와 3위에 자리했고,\nElla Langley가 4위로\n그 뒤를 따랐습니다.\n\nNoah Kahan은 지난주 8위에서\n세 계단 앞선 5위에 안착했습니다.\n[The Great Divide]와 [Stick Season]이\n나란히 앨범 차트 TOP 10을 지키는 가운데,\n영화 '헝거게임 50번째 추첨의 날'의\nOST에도 참여하며 꾸준한 음반 흥행과\n더불어 활발한 음악 활동을\n보여주고 있습니다."
+    },
+    {
+     "type": "h",
+     "label": "빌보드 메인 차트 순위",
+     "text": "전 세계를 뒤흔든 곡, 앨범, 아티스트?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- HOT 100 차트 (싱글 차트)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a5/9b0/imgUrl20261126023907803.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- Billboard 200 차트 (앨범 차트)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/63/48e/imgUrl20261126023913155.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- Artist 100 차트 (아티스트 차트)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a3/7c3/imgUrl20261126023919079.jpg"
+    }
+   ]
+  },
   {
    "seq": 17405,
    "date": "2026.11.27",
@@ -1315,270 +1417,100 @@ export const MAGAZINE = {
    ]
   },
   {
-   "seq": 17395,
+   "seq": 17396,
    "date": "2026.11.20",
-   "title": "엔하이픈 (ENHYPEN) 스핀오프 싱글 [THE SIN : PARALLEL WORLD], 평행 세계로 확장된 사랑의 서사",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17395",
-   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/f1/639/20261118140122360.jpg/melon/quality/90/optimize",
+   "title": "한 눈에 보는 11월 셋째 주 빌보드 소식",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17396",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/15/002/imgUrl20261118041249621.jpg/melon/quality/90/optimize",
    "blocks": [
     {
      "type": "h",
-     "label": "Special",
-     "text": "엔하이픈 (ENHYPEN) 스핀오프 싱글 [THE SIN : PARALLEL WORLD], 평행 세계로 확장된 사랑의 서사"
+     "label": "금주의 빌보드 소식",
+     "text": "2026년 11월 셋째 주"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/6e/8f5/202611191235062407.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/76/f3f/imgUrl20261118041305571.jpg"
     },
     {
      "type": "p",
-     "text": "안녕하세요, 멜론 가족 여러분!\n\n엔하이픈 (ENHYPEN)이 11월 20일 스핀오프 싱글 [THE SIN : PARALLEL WORLD]를 발매했습니다. 이번 앨범은 앞선 앨범에서 펼쳐진 뱀파이어 서사를 평행 세계로 확장한 외전(外傳)이자, 'THE SIN' 시리즈의 대미를 장식하는 작품입니다.\n\n전작인 미니 8집 [THE SIN : BLISS]에서 함께하는 것만으로도 축복임을 깨달은 '너'와 '나'는 모두가 인간인 또 다른 세계에서 눈을 뜨게 되는데요. 꿈속에서 경험한 뱀파이어 세계의 기억은 마치 어제 일처럼 생생하게 느껴집니다. 뱀파이어도, 지켜야 할 금기도 없는 평범한 세상. 모든 것이 달라졌지만 서로를 향한 마음만은 그대로인 두 사람은 어떤 세계에 있더라도 결국 서로를 찾아낼 수밖에 없는 운명임을 다시금 깨닫게 됩니다."
+     "text": "빌보드 소식을 한 큐에 알아보는 시간!\n\n이번 주 빌보드를 뜨겁게 달군 핫 이슈들,\n그리고 전 세계인들이 주목하는\n빌보드 메인 차트 순위까지\n\n한 주간 주목할 만한 빌보드 소식들을\n짧고 굵게 정리해 드립니다.\n본문을 읽으며 추가해 둔 관련 음악들도\n함께 감상해 보세요!"
     },
     {
      "type": "h",
-     "label": "Album",
-     "text": "엔하이픈 (ENHYPEN) 스핀오프 싱글 [THE SIN : PARALLEL WORLD]"
+     "label": "3 HOT ISSUES",
+     "text": "한 주간 어떤 이슈가 있었을까?"
     },
     {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/151/60/014/15160014_20261119175208.jpg"
+     "type": "h",
+     "label": "",
+     "text": "- 흔들림 없는 28주 1위, 캐럴 차트 개막"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/d5/49a/imgUrl20261118041321226.jpg"
     },
     {
      "type": "p",
-     "text": "스핀오프 싱글에 수록된 세 곡은 사랑의 감정이 점차 깊어지는 과정을 담아냈습니다. 오직 '너'를 알아보는 특별한 감각에서 출발한 'I Want You'는 어떤 경계 앞에서도 멈추지 않겠다는 'Don't Stop'의 굳은 의지를 거쳐 모든 계절을 함께 하겠다는 'ILY Season'의 다정한 약속에 이르게 됩니다.\n\n평행 세계라는 설정은 'THE SIN'이 구축해 온 뱀파이어 서사에 새로운 가능성을 부여하는데요. 기존 세계관의 정체성을 유지하면서도 인물과 관계의 본질을 다른 시공간에서 조명함으로써 이야기의 깊이와 해석의 폭을 넓혔습니다. 특히 금기를 깨고 도피해야 했던 과거와 달리, 이번 작품의 두 사람은 평온한 일상에서 서로를 마주합니다. 존재의 조건도, 주변 환경도 완전히 달라졌지만 상대를 향한 마음에는 변함이 없죠. 결국 사랑의 본질은 특정한 세계나 상황에 좌우되는 것이 아닌, 누구와 함께하느냐에 달려 있다는 시리즈의 메시지를 완성하게 됩니다.\n\n'너'와 '나'의 관계는 엔하이픈 (ENHYPEN)과 엔진이 쌓아 온 유대감을 떠올리게 하는데요. 굳이 말하지 않아도 서로를 알아보고, 멀리 떨어져 있어도 언제나 서로 연결되어 있다는 믿음은 아티스트와 팬이 오랜 시간 나눠 온 교감과 닮아 있습니다. 이러한 감정은 팬송 'ILY Season'에서 더욱 진하게 전해집니다. 멤버 전원이 작사에 참여해 각자의 언어로 엔진을 향한 마음을 표현했고, 자신이 쓴 노랫말을 직접 가창하며 진정성을 더했습니다. 작품 속 두 사람의 약속이 엔하이픈과 엔진이 함께할 미래를 향한 다짐으로 바뀌는 순간이죠!"
+     "text": "이번 주에도 Ella Langley의\n'Choosin' Texas'가 1위를 지키며\n통산 28주째 정상을 이어갔습니다.\n장기간 이어지는 흥행 속에서도\n여전히 선두 자리를 내주지 않고 있네요.\n\n상위권에서는 STELLA LEFTY의\n'Boston'이 5위에서 2위로\n세 계단을 뛰어올랐고,\nOlivia Rodrigo의 'stupid song'도\n10위에서 5위로 도약했습니다.\n지난 7월 이후 오랜만에 TOP 5에 복귀하며\n상위권 경쟁에 합류했네요.\n\n이 밖에도 Koe Wetzel, Ella Langley의\n'Jaded'는 11위에 안착했으며,\nAshe의 'Stop The Wedding!'은\n예능 프로그램에서 라이브 퍼포먼스를 공개한\n영향으로 30위에서 12위까지\n무려 18계단이나 치솟았습니다.\n\n한편 크리스마스 시즌을 알리는\n대표적인 캐럴들도\n본격적으로 모습을 드러내기 시작했는데요.\nWHAM!의 'Last Christmas'는\n14위로 순위를 끌어올렸으며,\nMariah Carey의\n'All I Want for Christmas Is You'\n역시 18위로 올라섰습니다.\n여기에 대표적인 홀리데이 클래식인\nBobby Helms의 'Jingle Bell Rock'과\nBrenda Lee의\n'Rockin' Around The Christmas Tree'까지\n차트에 재진입하며 계절감을 더했습니다."
     },
     {
      "type": "h",
-     "label": "Official MV",
-     "text": "엔하이픈 (ENHYPEN) 'I Want You'"
+     "label": "",
+     "text": "- Lil Baby와 P1Harmony TOP 4 데뷔"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/21/50e/imgUrl20261118041340618.jpg"
     },
     {
      "type": "p",
-     "text": "타이틀곡 'I Want You'는 논리로 설명할 수 없는 여섯 번째 감각, 즉 '육감'으로 운명적인 상대를 알아보는 순간을 노래합니다. 꿈에서 깨어난 뒤에도 사라지지 않는 이끌림과 그 감정을 따라 상대를 향해 나아가는 마음을 로맨틱하게 풀어낸 곡이죠.\n\n2000년대 팝 R&B를 연상시키는 멜로디에 따뜻한 신시사이저 사운드와 엔하이픈의 감미로운 음색이 어우러져 몽환적이면서도 설렘 가득한 분위기를 자아내는 타이틀곡 'I Want You'는 'Bloody Paradise'를 함께 작업한 세계적인 프로듀서 Julia Lewis가 다시 한번 참여해 감성적인 매력을 끌어올린 곡입니다."
-    },
-    {
-     "type": "h",
-     "label": "Official Photo",
-     "text": "엔하이픈 (ENHYPEN) [THE SIN : PARALLEL WORLD]"
+     "text": "Olivia Rodrigo의\n[you seem pretty sad for a girl so in love]가\n통산 5주째 1위를 차지하며\n빌보드 200을 이끌고 있습니다.\n특히 이번 성과로 빌보드 200에서\n1위를 차지한 그녀의 세 앨범 중\n[SOUR]와 최다 1위 주수\n동률을 이루게 됐는데요.\n올해 발매된 앨범 가운데서도\n가장 오랫동안 1위를 차지한\n작품으로 자리매김했습니다.\n\n신작 중에서는 Lil Baby의\n[FRESH]가 2위로 데뷔했습니다.\n이번 작품은 그의 다섯 번째 정규 앨범으로,\n실력파 래퍼들과 유명 프로듀서들이\n제작에 힘을 보탰는데요.\n선공개 싱글 'Dead Fresh'를 포함해\n수록된 9곡이 HOT 100에 진입하며\n앨범의 흥행을 뒷받침했습니다.\n\nP1Harmony는 [BLOW UP]으로\n4위에 데뷔했습니다.\n이번 앨범은 영웅으로 돌아온 멤버들이\n마지막 임무를 수행하는 이야기를 담아\n그동안 이어온 히어로 서사를\n마무리하는 작품인데요.\n세 작품 연속 TOP 10 진입에 성공했으며,\n전작 [UNIQUE]와 동일한 순위로\n그룹 자체 최고 성적을 다시 한번\n나란히 기록했습니다.\n\n아울러 록 밴드 Kings Of Leon은\n열 번째 정규 앨범 [O My Beloved]로\n19위에 데뷔했습니다.\n특히 이번 작품은 밴드가 처음으로\n앨범 전체를 직접 프로듀싱한 작품으로,\n가족과 감사, 음악 여정을 돌아보는\n개인적인 이야기를 담았다고 하네요."
     },
     {
      "type": "h",
      "label": "",
-     "text": "#DREAM"
+     "text": "- 이번 주 주목할 만한 아티스트는?"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/6c/378/202611191237456542.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#DAY"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/26/e03/202611191237487878.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#NIGHT"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/d1/3bd/202611191237518056.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Exclusive Photo",
-     "text": "엔하이픈 (ENHYPEN) [THE SIN : PARALLEL WORLD] 멜론 매거진 독점 이미지"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#엔하이픈 #ENHYPEN"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/c6/738/202611191238277028.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#정원"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/45/5d8/202611191238404237.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#제이"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/73/e07/202611191239137494.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#제이크"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/9f/3de/202611191239248038.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#성훈"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/c1/647/202611191239413154.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#선우"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/e2/63d/202611191239507026.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#니키"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/57/d7f/20261119124006143.jpg"
-    },
-    {
-     "type": "h",
-     "label": "From 엔하이픈 (ENHYPEN)",
-     "text": "To Melon"
-    }
-   ]
-  },
-  {
-   "seq": 17393,
-   "date": "2026.11.20",
-   "title": "나연 (TWICE), 11월 20일 싱글 앨범 [NA-sty] 및 타이틀곡 'BABY ANGEL' 발매!",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17393",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/bd/277/imgUrl20261118104224494.png/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "나연 (TWICE), 11월 20일 싱글 앨범 [NA-sty] 및 타이틀곡 'BABY ANGEL' 발매!"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/70/e13/imgUrl20261118041359034.jpg"
     },
     {
      "type": "p",
-     "text": "안녕하세요, 멜론 가족 여러분!\n드디어 기다리고 기다리던 트와이스 나연의 새로운 싱글 [NA-sty]가 공개되었습니다!🪽\n\n이번 신보는 싱글임에도 총 3곡을 알차게 수록해 더욱 특별한데요. 사랑스러운 비주얼 뒤에 숨겨진 당돌하고 앙큼한 매력부터 한층 성숙해진 모습까지, 그야말로 다채로운 나연 (TWICE)의 매력을 아낌없이 담아냈습니다!\n\n특히 타이틀곡 'BABY ANGEL'은 귀여운 이름과는 상반되는 파워풀한 퍼포먼스가 돋보이는 곡으로, 한순간도 눈을 뗄 수 없는 나연 (TWICE)의 무대와 새로운 매력에 푹 빠져보세요.🩵\n\n*멜론 가족분들에게만 특별히 공개하는 독점 포도 준비되어 있으니 끝까지 놓치지 마세요!"
+     "text": "아티스트 차트에서는 Morgan Wallen이\n부동의 1위를 유지하며\n통산 45주째 정상에 머물렀습니다.\n2027년에는 이러한 인기에 힘입어\n대형 스타디움 투어도 예정되어 있다고 하네요.\n\n앨범과 싱글 차트에서 활약한\nOlivia Rodrigo는 2위로\n두 계단 상승하며 상위권에 안착했으며,\n신작으로 산뜻한 출발을 알린 Lil Baby\n역시 40위에서 4위로\n큰 폭의 순위 상승을 기록했습니다.\n\nNoah Kahan은 13위에서 8위로 올라서며\n다시 한번 TOP 10에 진입했으며,\n빌보드 200에서 좋은 성적을 거둔\nP1Harmony는 11위로\n이번 주 아티스트 차트에 다시 등장했습니다."
     },
     {
      "type": "h",
-     "label": "Single",
-     "text": "나연 (TWICE) [NA-sty]"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/151/81/680/15181680_20261119103644.jpg"
-    },
-    {
-     "type": "p",
-     "text": "♥ '솔로 아티스트' 나연 (TWICE)의 세 번째 챕터: 2년 5개월 만의 컴백 & 첫 정규 기대케 하는 싱글\n\n트와이스 나연이 11월 20일 싱글 앨범 [NA-sty]를 발매하고 솔로 아티스트로 전격 컴백한다.\n\n나연 (TWICE)은 2022년 6월 미니 1집 [IM NAYEON], 2024년 6월 미니 2집 [NA]를 통해 '글로벌 최정상 걸그룹' 트와이스의 에너지 중심축에서 'K팝 솔로 퀸'으로 활동 스펙트럼을 넓혔다. 국내외를 넘나들며 맹활약을 펼친 나연 (TWICE)이 약 2년 5개월 만에 반가운 새 솔로 작품으로 팬들 앞에 선다.\n\n앨범명 [NA-sty]는 '나연 (TWICE)의 스타일', '나답게'라는 의미에 장난스럽고 앙큼한 어감을 지닌 영단어 'nasty'를 위트 있게 결합했다. 지금의 나연 (TWICE)이 지닌 다채로운 매력과 태도를 솔직하고 자유롭게 펼쳐낸 앨범으로, 특유의 밝고 사랑스러운 모습은 물론 당돌하고 솔직한 모습까지 아낌없이 담아냈다. 특히 향후 발매 예정인 첫 솔로 정규 앨범에 앞서 선보이는 싱글로서 나연 (TWICE)의 또 다른 시작점이 될 예정이다.\n\n♥ 어느 각도에서도 벗어날 수 없는 'BABY ANGEL' 나연 (TWICE)\n\n[NA-sty]에는 타이틀곡 'BABY ANGEL'을 필두로 'SHiVER', 'BOY'까지 싱글 앨범임에도 총 3곡이 정성스레 수록됐다. 제목부터 나연 (TWICE) 그 자체인 'BABY ANGEL'은 한 가지 모습으로 정의할 수 없는 그녀의 입체적인 매력을 'BABY ANGEL'이라는 이미지로 표현한 곡이다. 소울풀한 멜로디, 미드템포 그루브에 현대적인 감각을 더한 컨템퍼러리 R&B 팝 장르로 다이내믹한 전개와 생동감 있는 에너지가 돋보인다. 가사에는 어느 각도에서도 벗어날 수 없도록 상대를 사로잡겠다는 짓궂은 태도를 그렸다.\n\n파워풀한 안무와 더불어 'You can't escape from every angle I know you'd love for me to be your baby angel 널 자극해 Don't need a halo 되어줄게 You wanna make your baby angel'과 같은 노랫말에서 모든 이들을 매료시키고 마음을 몽땅 빼앗고 말겠다는 'BABY ANGEL' 나연 (TWICE)의 이유 있는 자신감이 엿보인다.\n\n전 세계 곳곳의 모든 디지털 화면에 나타난 기이한 현상을 소개하는 인트로 필름 속 의문의 이야기로 시작해, 당신의 모든 화면에 등장하는 나연 (TWICE)으로 정체를 드러내기까지. 언제 어디서나 나타나지만 현실에는 존재하지 않는(Everywhere but nowhere) 'BABY ANGEL'의 신비로운 비주얼은 보는 이들의 호기심을 자극한다. 누가 보고 있든 어디서 나타나든 자기 자신이 가장 예쁘게 보였으면 하는, 마치 2010년대 팝스타를 연상케 하는 유니크한 캐릭터로 변신한 나연의 매력이 새로움을 전한다.\n\n♥ 'K팝 슈퍼스타' 나연 (TWICE): 보컬, 퍼포먼스, 비주얼에 작사, 작곡까지 육각형 올라운더\n\n나연 (TWICE)은 이번 앨범 2번 트랙에 자리한 'SHiVER'의 작사, 작곡에 직접 참여했다. 그간 TWICE (트와이스) 'MAKE ME GO', 'MEEEEEE (NAYEON)', 솔로 앨범에 수록된 'LOVE COUNTDOWN (Feat. 원슈타인)', 'ALL OR NOTHING' 등의 크레디트에 이름을 올리며 꾸준히 음악 작업을 이어온 나연 (TWICE)이 이번에는 세계적인 솔로 아티스트 Bad Bunny와의 작업으로 Grammy 수상 이력을 지닌 프로듀서 JULiA LEWiS와의 송캠프를 통해 신곡을 완성했다.\n\n여기에 TWICE (트와이스) 'YES or YES', 'KNOCK KNOCK', 'ONE SPARK', 'I CAN'T STOP ME', 'SCIENTIST' 등을 작사한 심은지, 미국의 R&B 스타 Giveon의 여러 곡을 작업한 Trey Campbell, 래퍼 Lil Cherry 등 유수 작가진이 나연 (TWICE)의 첫 싱글 앨범을 위해 의기투합했다.\n\n나연 (TWICE)은 탄탄한 보컬과 퍼포먼스 역량은 물론, 작사·작곡까지 아우르는 폭넓은 음악적 스펙트럼으로 솔로 아티스트로서의 존재감을 넓혀가고 있다. 이번 싱글 앨범을 통해 한층 확장된 음악적 역량과 다채로운 매력을 선보이며, 'K팝 슈퍼스타'로서 또 한 번의 새로운 도약을 시작한다."
+     "label": "빌보드 메인 차트 순위",
+     "text": "전 세계를 뒤흔든 곡, 앨범, 아티스트?"
     },
     {
      "type": "h",
-     "label": "Official Photo",
-     "text": "나연 (TWICE) [NA-sty]"
+     "label": "",
+     "text": "- HOT 100 차트 (싱글 차트)"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/ff/8f8/imgUrl20261118104350885.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/67/c9a/imgUrl20261118104354932.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/e8/e47/imgUrl20261118104358910.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/e2/46d/imgUrl20261118104402618.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/9f/ea9/imgUrl20261118104406639.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/d8/ac2/imgUrl20261118104410832.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/95/d40/imgUrl20261118104414821.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/b6/060/imgUrl20261118104419537.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/40/c8e/imgUrl20261118104424545.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/e8/3e4/imgUrl20261118041413436.jpg"
     },
     {
      "type": "h",
-     "label": "Exclusive Photo",
-     "text": "나연 (TWICE) [NA-sty] 자켓 촬영 현장 독점 이미지 공개"
+     "label": "",
+     "text": "- Billboard 200 차트 (앨범 차트)"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/b5/dab/imgUrl20261118104433118.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/97/256/imgUrl20261118104438428.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/3e/779/imgUrl20261118104442177.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/ca/8e1/imgUrl20261118104446121.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/37/102/imgUrl20261118104450245.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/79/827/imgUrl20261118104454095.jpg"
-    },
-    {
-     "type": "p",
-     "text": "아름다운 천사 비주얼부터 장난스럽고 도도한 아우라까지, 진짜 디바 그 자체시다…🪽👑\n나연 (TWICE)의 다채로운 매력을 가득 담은 독점 비하인드 컷! 이건 안 보고 넘어갈 수 없죠?"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/19/24d/imgUrl20261118041418951.jpg"
     },
     {
      "type": "h",
-     "label": "Official MV",
-     "text": "나연 (TWICE) 'BABY ANGEL'"
+     "label": "",
+     "text": "- Artist 100 차트 (아티스트 차트)"
     },
     {
-     "type": "p",
-     "text": "화면 곳곳에 등장해 장난스럽게 시선을 사로잡는 베이비 엔젤 나연 (TWICE)! 👼 순수하고 홀리한 천사의 모습부터 앙큼하고 카리스마 넘치는 반전 매력, 시선을 압도하는 강렬한 퍼포먼스까지! 다채로운 모습으로 가득 채운 나연 (TWICE)의 'BABY ANGEL' 뮤직비디오, 즐겁게 감상하셨나요?\n\n귀여움과 대범함을 넘나드는 나연 (TWICE)만의 새로운 매력이 담긴 싱글 앨범 [NA-sty]! 앞으로도 많은 사랑과 응원 부탁드려요! 💘"
-    },
-    {
-     "type": "h",
-     "label": "From 나연 (TWICE)",
-     "text": "To Melon"
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/83/d99/imgUrl20261118041424874.jpg"
     }
    ]
   }
