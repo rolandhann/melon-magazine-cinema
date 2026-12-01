@@ -1,106 +1,679 @@
 // fetch_magazine.py 가 자동으로 만든 파일입니다. 직접 고치지 말고 스크립트를 다시 실행하세요.
 export const MAGAZINE = {
- "fetchedAt": "2026-11-29 02:56",
+ "fetchedAt": "2026-12-01 10:35",
  "articles": [
   {
-   "seq": 17413,
-   "date": "2026.11.27",
-   "title": "한 눈에 보는 11월 넷째 주 빌보드 소식",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17413",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a7/269/imgUrl20261126023803862.jpg/melon/quality/90/optimize",
+   "seq": 17414,
+   "date": "2026.12.01",
+   "title": "절제의 미학으로 풀어낸 쇼팽, 피아니스트 이관욱의 데뷔 음반 [BALLADE]",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17414",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/8e/7ff/imgUrl20261126024731528.png/melon/quality/90/optimize",
    "blocks": [
     {
      "type": "h",
-     "label": "금주의 빌보드 소식",
-     "text": "2026년 11월 넷째 주"
+     "label": "Special",
+     "text": "절제의 미학으로 풀어낸 쇼팽, 피아니스트 이관욱의 데뷔 음반 [BALLADE]"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/73/ce8/imgUrl20261126023819613.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/0c/ac1/imgUrl20261126024805704.jpg"
     },
     {
      "type": "p",
-     "text": "빌보드 소식을 한 큐에 알아보는 시간!\n\n이번 주 빌보드를 뜨겁게 달군 핫 이슈들,\n그리고 전 세계인들이 주목하는\n빌보드 메인 차트 순위까지\n\n한 주간 주목할 만한 빌보드 소식들을\n짧고 굵게 정리해 드립니다.\n본문을 읽으며 추가해 둔 관련 음악들도\n함께 감상해 보세요!"
-    },
-    {
-     "type": "h",
-     "label": "3 HOT ISSUES",
-     "text": "한 주간 어떤 이슈가 있었을까?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 변함없는 1위, 달라지는 상위권"
+     "text": "어떤 음악은 처음 만난 순간보다 오랜 시간이 흐른 뒤 더 깊이 다가오기도 합니다. 어린 시절 처음 악보를 펼쳐 음 하나하나 익혀 나갔던 음악이 어느새 자신의 생각과 감정을 담아내는 음악이 되고, 시간이 흐른 뒤에는 지나온 순간들을 떠올리게 하는 특별한 기억으로 남기도 하죠.\n\n피아니스트 이관욱에게 쇼팽은 바로 그런 작곡가입니다. 피아노를 처음 배우던 시절 익혔던 작품부터 지금까지, 연주자로 성장하는 동안 한 번도 멀어진 적 없었던 음악. 오는 11월 26일 발매되는 그의 데뷔 음반 [BALLADE]는 쇼팽의 네 개의 발라드를 통해 오랜 시간 이어져 온 음악적 인연과 지금의 자신을 담아낸 앨범입니다."
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/06/43a/imgUrl20261126023831028.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/db/47c/imgUrl20261126024810061.jpg"
     },
     {
      "type": "p",
-     "text": "출처 | Ella Langley 공식 SNS"
+     "text": "그렇다면 쇼팽의 발라드는 어떤 작품일까요? 발라드(Ballade)는 본래 이야기를 노래하는 문학과 음악의 형식에서 출발했습니다. 중세 유럽의 서사시와 민속적인 노래에서 발전한 이 장르는 낭만주의 시대에 이르러 문학적인 이야기와 극적인 감정을 담아내는 형식으로 자리 잡았죠. 쇼팽은 이 발라드라는 형식을 피아노 독주곡에 적용하며 이전에는 볼 수 없었던 새로운 음악적 장르를 만들어냈습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/09/022/imgUrl20261126024816298.jpg"
     },
     {
      "type": "p",
-     "text": "Ella Langley의 'Choosin' Texas'가\n통산 29주째 1위를 차지했습니다.\n이로써 한 해 동안 아티스트가 기록한\n최다 1위 주간에서도 Drake와\n어깨를 나란히 하게 되었는데요.\n참고로 Drake는 'God's Plan'과\n'Nice For What',\n그리고 'In My Feelings'로\n2018년 한 해동안\n29주간 1위를 차지한 적이 있죠.\n\n한편, 크리스마스를 한 달여 앞두고\n차트에도 본격적인 연말 분위기가\n감돌기 시작했는데요.\nMariah Carey의\n'All I Want for Christmas Is You'가\n4위에 안착한 가운데,\nWHAM!의 'Last Christmas'도\n5위까지 치고 들어왔습니다.\n\n여기에 Bobby Helms의\n'Jingle Bell Rock'이 9위,\nBrenda Lee의\n'Rockin' Around The Christmas\nTree'가 14위에 이름을 올리는 등\n캐럴이 상위권을 채우며\n시즌 음원의 인기가 시작되는 모습이네요.\n\n이러한 흐름 속에서도 Ashe의\n'Stop The Wedding!'은\n한 계단 전진한 11위로\n자체 최고 순위를 경신했습니다.\n\n게임 GTA6의 OST로 선공개된\nMorgan Wallen의 'Last Thing You Need'는\n지난주보다 네 계단 앞선 17위를\n기록하며 2주 연속 순위를 높였습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 끝까지 올라간 ATEEZ(에이티즈)"
+     "text": "쇼팽은 1830년대 초반부터 1840년대 초반까지 약 10여 년에 걸쳐 네 개의 발라드를 작곡했습니다. 첫 번째 발라드에서 네 번째 발라드에 이르기까지 각 작품은 서로 다른 시기에 탄생했으며, 그만큼 음악적 구성과 정서에서도 차이를 보입니다. 때로는 한없이 서정적이고 아름다운 선율로 시작해 점차 긴장감을 쌓아 올리기도 하고, 서로 대조되는 분위기를 오가며 예상하지 못한 방향으로 이야기를 이끌어 가기도 하죠.\n\n네 작품은 처음부터 하나의 모음곡으로 기획된 것은 아니지만, 한데 모아 연이어 감상하면 쇼팽이 오랜 시간에 걸쳐 만들어 온 음악적 변화와 삶의 흔적을 하나의 서사처럼 느낄 수 있습니다. 이관욱 역시 네 곡을 이어 연주했을 때 쇼팽 인생의 이야기가 자연스럽게 비춰진다는 점에서 이번 앨범의 매력을 발견했다고 합니다."
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/9f/2a9/imgUrl20261126023849010.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/64/327/imgUrl20261126024820467.jpg"
     },
     {
      "type": "p",
-     "text": "이번 주 빌보드 200에서는\nATEEZ(에이티즈)의 신보\n[GOLDEN HOUR : Part.6]가\n19만 5천 앨범 유닛을 기록하며\n1위로 직행했습니다.\n\n총 다섯 곡이 담긴 이번 미니앨범은\n데뷔곡 '해적왕'의 멜로디를\n샘플링한 타이틀곡 'UP'을 중심으로\n그룹 특유의 웅장한 사운드와\n더 높은 곳을 향한 포부를 담아냈는데요.\n\n빌보드 200에서 통산 네 번째\n1위 앨범을 탄생시킨 것은 물론,\n2020년대 들어 가장 많은 앨범을\nTOP 10에 진입시킨 그룹으로 등극하며\n글로벌 커리어에 또 하나의 이정표를\n세웠습니다.\n\n아일랜드의 전설적인 록 밴드\nU2의 [Carnaval De Luz]는\n4위로 첫선을 보였습니다.\n밴드 결성 50주년을 맞아 선보인\n16번째 정규앨범이자\n9년 만에 발표한 신곡 중심의 정규작으로,\n자유와 우정, 역경 속에서의 인내 등\n다양한 주제를 음악에 녹여냈다고 하는데요.\n이번 작품으로 커리어 통산 14번째\nTOP 10 진입에도 성공했습니다.\n\n현재 흥행 중인 영화\n'헝거게임 50번째 추첨의 날'의\nOST 앨범도 주목할 만합니다.\n[The Hunger Games: Sunrise\non the Reaping - The Album]이\n13위로 차트에 등장했는데요.\nElla Langley, Noah Kahan,\nStevie Nicks 등 다양한 장르의\n아티스트들이 참여한 총 29곡으로\n영화의 세계관을 음악으로 확장했습니다.\n\n이외에도 Michael Buble의 [Christmas]가\n35위에서 17위로 도약하며\n연말 시즌 스테디셀러다운 면모를\n보여주고 있습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 이번 주 주목할 만한 아티스트는?"
+     "text": "그렇다면 이관욱이 바라보는 쇼팽의 음악은 어떤 모습일까요? 흥미롭게도 그가 추구하는 쇼팽의 핵심에는 절제와 편안함이 있습니다. 쇼팽의 음악은 감정의 폭이 넓고 자유롭습니다. 때로는 깊은 슬픔과 그리움을 드러내다가도 강렬한 열정과 극적인 에너지를 쏟아내죠.\n\n하지만 이관욱은 그러한 감정의 진폭을 표현하기 위해 오히려 감정이 쌓여 가는 과정을 중요하게 생각합니다. 처음부터 강한 감정을 드러내기보다 작은 변화들이 차곡차곡 쌓이고, 음악의 흐름 속에서 자연스럽게 감정이 고조되는 순간을 만들어 가는 것이죠. 이관욱은 쇼팽의 음악에 담긴 감정의 깊이를 자신만의 섬세한 빌드업으로 풀어내며, 음악이 가진 본연의 아름다움을 전하고자 합니다."
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/d0/f5d/imgUrl20261126023858329.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/36/aef/imgUrl20261126024824702.jpg"
     },
     {
      "type": "p",
-     "text": "앨범 차트에 이어 아티스트 차트까지\nATEEZ(에이티즈)가 장악했습니다.\n신보의 폭발적인 판매 성적을 바탕으로\n이번 주 1위로 재진입하며\n두 차트를 동시에 석권했네요.\n\n지난주 상위권을 이끌었던\nMorgan Wallen과 Olivia Rodrigo는\n각각 한 계단씩 자리를 옮겨\n2위와 3위에 자리했고,\nElla Langley가 4위로\n그 뒤를 따랐습니다.\n\nNoah Kahan은 지난주 8위에서\n세 계단 앞선 5위에 안착했습니다.\n[The Great Divide]와 [Stick Season]이\n나란히 앨범 차트 TOP 10을 지키는 가운데,\n영화 '헝거게임 50번째 추첨의 날'의\nOST에도 참여하며 꾸준한 음반 흥행과\n더불어 활발한 음악 활동을\n보여주고 있습니다."
+     "text": "이러한 음악적 지향점은 쇼팽과 이관욱 사이의 닮은 점에서도 찾아볼 수 있습니다. 이관욱은 두 사람 모두 겉으로 자신의 감정을 크게 드러내는 유형이라기보다, 내면에 많은 생각과 이야기를 품고 있는 사람에 가깝다고 느낍니다. 쇼팽 역시 피아노를 연주할 때 강한 음량과 과장된 표현을 앞세우기보다는 섬세한 음색과 미묘한 뉘앙스를 중요하게 여겼던 작곡가였죠.\n\n물론 쇼팽의 음악에는 강렬하고 폭발적인 순간도 존재하지만, 그 이면에는 아주 작은 소리와 섬세한 감정의 움직임이 자리하고 있습니다. 이관욱이 쇼팽의 음악에서 편안함과 절제를 발견하는 이유도 여기에 있을 것입니다. 겉으로 드러나는 표현보다 그 안에 담긴 생각과 감정에 집중한다는 점에서 두 사람의 음악적 세계는 어딘가 닮아 있습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a1/296/imgUrl20261126024828806.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이관욱은 음악에 정답도, 완벽한 음악도 존재하지 않는다고 생각합니다. 같은 작품을 연주하더라도 어제의 연주와 오늘의 연주는 다르고, 매 순간의 감정과 호흡에 따라 음악은 조금씩 달라지기 때문이죠. 오랜 시간 연주해 온 쇼팽의 발라드 역시 마찬가지입니다. 어린 시절 처음 익혔던 음악이지만 지금의 자신이 마주하는 작품은 그때와 같을 수 없습니다. 연주자로 살아오며 경험한 시간과 감정, 음악에 대한 생각들이 자연스럽게 더해졌기 때문입니다. 그래서 이번 앨범은 쇼팽의 발라드를 완벽하게 연주하기 위한 기록이라기보다, 서른 살의 이관욱이 지금 이 순간 바라보고 해석한 쇼팽을 담아내는 기록에 가깝습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/ae/86e/imgUrl20261126024834908.jpg"
+    },
+    {
+     "type": "p",
+     "text": "음악에 정답이 없기에, 지금의 이관욱이 들려주는 쇼팽의 발라드 역시 수많은 해석 중 하나일 것입니다. 다만 그 안에는 오랜 시간 피아노와 함께하며 쌓아온 생각과 감정, 그리고 음악을 향한 변함없는 마음이 고스란히 담겨 있습니다. 이번 음반을 통해 쇼팽을 향한 그의 오랜 애정과 서른 살의 이관욱이 바라보는 음악의 한 장면을 만나볼 수 있을 것입니다."
     },
     {
      "type": "h",
-     "label": "빌보드 메인 차트 순위",
-     "text": "전 세계를 뒤흔든 곡, 앨범, 아티스트?"
+     "label": "Album",
+     "text": "이관욱 [BALLADE]"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/180/15209180_20261126100443.jpg"
+    }
+   ]
+  },
+  {
+   "seq": 17410,
+   "date": "2026.12.01",
+   "title": "혼자서도 꽉 차는 무대! 솔로 퀸 대전👑",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17410",
+   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/5b/f92/20261125163633347.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "혼자서도 꽉 차는 무대! 솔로 퀸 대전👑"
+    },
+    {
+     "type": "p",
+     "text": "11월, 가요계에 반가운 여성 솔로 아티스트들이 연이어 찾아왔습니다. 데뷔 후 처음 솔로에 도전한 채령 (ITZY)부터 5년 만에 돌아온 CL까지. 각기 다른 음악과 개성으로 무장한 그녀들이 저마다의 매력을 뽐내고 있는데요. 혼자여도 무대를 빈틈없이 장악하는 여섯 명의 퀸! 지금부터 그녀들의 화려한 출격을 함께 만나보시죠."
     },
     {
      "type": "h",
      "label": "",
-     "text": "- HOT 100 차트 (싱글 차트)"
+     "text": "채령 (ITZY) [Lovesick]"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a5/9b0/imgUrl20261126023907803.jpg"
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/26/d26/202611251637342853.jpg"
+    },
+    {
+     "type": "p",
+     "text": "11월 9일, ITZY (있지) 멤버 채령 (ITZY)이 첫 솔로 앨범 [Lovesick]으로 새로운 도전에 나섰어요. 동명의 타이틀곡은 예상치 못한 사랑에 빠진 순간의 설렘과 혼란을 사랑스럽고 유쾌하게 풀어낸 곡인데요. 통통 튀는 발랄한 분위기가 채령 (ITZY)과 찰떡같이 어우러지며 '이건 채령 (ITZY)의 퍼스널 컬러다!'라는 반응까지 얻고 있습니다.\n\n과거 선미의 '보름달 (Feat. Lena)', 가인의 '피어나'를 커버하며 걸리시한 콘셉트를 완벽하게 소화한다는 호평을 받았던 만큼 이번 앨범에서 그 매력을 제대로 펼쳐 보였죠. 특유의 청순하고 청량한 분위기에 매혹적인 무드를 한 스푼 더해 보는 이들의 마음까지 단숨에 사로잡았습니다. 사랑에 빠진 순간을 노래하는 채령 (ITZY)을 보고 있자니, 정작 리스너들이 그녀에게 사랑에 빠질 것만 같네요."
     },
     {
      "type": "h",
      "label": "",
-     "text": "- Billboard 200 차트 (앨범 차트)"
+     "text": "나연 (TWICE) [NA-sty]"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/63/48e/imgUrl20261126023913155.jpg"
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/4e/029/202611251645206154.jpg"
+    },
+    {
+     "type": "p",
+     "text": "어엿한 솔로 아티스트로 자리매김한 나연 (TWICE)도 2년 5개월 만에 솔로로 돌아왔습니다. 각기 다른 매력을 담은 세 곡을 싱글 앨범 [NA-sty]에 수록하며 아티스트로서 한층 넓어진 스펙트럼을 보여주었는데요. 특히 이번 앨범의 콘셉트 포토는 해외 팬들 사이에서 밈으로 재탄생하며 소소한 재미를 안기기도 했습니다. 플루트를 부는 사진에 NCT 127의 'Sticker' 인트로를 입히거나, 노트북을 들고 있는 사진 속 화면에 엉뚱한 이미지를 합성하는 등 재치 넘치는 패러디가 이어졌죠.\n\n그런가 하면 최근 '2026 MAMA AWARDS' 무대에서는 오랜 시간 쌓아온 내공을 유감없이 발휘하며 완성도 높은 퍼포먼스를 선보였습니다. 무엇보다 마지막 엔딩에서 이름이 적힌 바닥 LED 위에 발로 아포스트로피(')를 만들어 IM NAYEON을 I'M NAYEON으로 완성하는 센스를 발휘했는데요. 이러한 감탄스러운 연출에 팬들도 짜릿한 카타르시스를 느꼈답니다!"
     },
     {
      "type": "h",
      "label": "",
-     "text": "- Artist 100 차트 (아티스트 차트)"
+     "text": "CL [ICONIC]"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a3/7c3/imgUrl20261126023919079.jpg"
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/da/199/202611251646284029.jpg"
+    },
+    {
+     "type": "p",
+     "text": "무려 5년 만에 솔로로 돌아온 CL이 신곡 [ICONIC]으로 화려한 귀환을 알렸습니다. 이번 싱글에는 퍼포먼스가 돋보이는 타이틀곡 'ICONIC'과 그녀의 랩을 만끽할 수 있는 'SAY IT TO MY FACE'까지 총 두 곡이 수록되었는데요. 오랜 공백이 무색할 만큼 여전한 카리스마와 음악적 존재감을 뽐냈죠. 거침없는 눈빛과 범접할 수 없는 아우라에 호랑이가 떠오른다는 반응도 이어지고 있습니다.\n\n특히 '2026 MAMA AWARDS'에서 선보인 무대는 그야말로 압권이었는데요. 등장부터 남다른 스케일과 강렬한 연출로 현장을 단숨에 뒤집어 놓은 것은 물론, 신곡 무대와 2NE1의 히트곡까지 연이어 선보이며 관객들의 떼창을 이끌어냈습니다. 최근 더블랙레이블과 손잡고 본격적인 활동 재개를 알린 CL. 오랜 기다림 끝에 돌아온 만큼, 앞으로 또 어떤 레전드 무대를 탄생시킬지 기대되지 않나요?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "Yves (이브) [Cute & Anxiety]"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/a5/349/202611251647432924.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이달의 소녀 출신 Yves (이브)는 이제 자신만의 음악 세계를 구축하며 글로벌 솔로 아티스트로 발돋움하고 있습니다. PinkPantheress, underscores 등 해외 아티스트들과의 협업은 물론, 해외 음악 매체에서도 잇따라 주목받으며 흥미로운 행보를 이어가고 있죠.\n\n지난 11월 20일엔 그동안 다져온 음악적 역량이 고스란히 드러나는 EP [Cute & Anxiety]를 발매했어요. 귀여움과 불안이라는 상반된 감정을 주제로, UK 개러지와 트립합, 앰비언트 등 다양한 장르를 자신만의 감각으로 풀어냈습니다. 익숙한 K-POP의 문법에서 벗어나 자신만의 음악 지도를 그려가는 Yves (이브). 다음에는 또 어떤 낯선 세계로 우리를 이끌어갈까요?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "웬디 (WENDY) [Gleam Hour]"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/b4/54b/202611251649025786.jpg"
+    },
+    {
+     "type": "p",
+     "text": "지난 23일, 웬디 (WENDY)가 약 1년 2개월 만에 솔로 앨범으로 돌아왔습니다. '머라이어 웬디'라는 별명에 걸맞은 시원한 고음은 여전히 감탄을 자아내는데요. 팬들 사이에서는 웬디 (WENDY)의 고음 파트를 두고 '개안 짤'이 아닌 '개안 노래'라는 유쾌한 반응까지 나오고 있죠. 듣기만 해도 가슴이 뻥 뚫리는 가창력은 물론, 따뜻한 음색과 섬세한 감정 표현으로 목소리만으로도 위로를 받는다는 이야기가 이어지고 있습니다.\n\n이번 앨범에서는 보컬리스트를 넘어 프로듀서로서의 면모도 엿볼 수 있습니다. 웬디 (WENDY)가 전곡 프로듀싱에 참여하며 앨범 곳곳에 자신만의 색깔과 진솔한 이야기를 담아냈어요. 지나온 모든 순간이 저마다의 빛으로 남는다는 메시지처럼, 웬디 (WENDY)의 노래가 리스너들의 마음에도 오래도록 따뜻한 빛으로 머물기를 바랍니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "태연 (TAEYEON) [Unspecial]"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/0f/409/202611251650088803.jpg"
+    },
+    {
+     "type": "p",
+     "text": "소녀시대 (GIRLS' GENERATION)의 리더에서 이제는 독보적인 솔로 아티스트로 자리 잡은 태연 (TAEYEON). 4년 10개월 만에 선보이는 솔로 앨범으로 11월의 마지막 날을 장식했어요. 그룹 활동을 넘어 솔로 활동까지 성공적으로 이끌며 두 마리 토끼를 모두 잡은 대표적인 사례가 아닐까 싶습니다. 이번 앨범은 발매 전, 마치 한 편의 명작 영화를 보는 듯한 트레일러로 팬들의 기대감을 한껏 끌어올렸는데요. 앨범명은 'Unspecial'이지만, 공개된 곡들은 결코 평범하지 않습니다.\n\n한편, 태연 (TAEYEON)은 내년 단독 콘서트로 팬들과 만날 예정입니다. 손 편지가 적힌 컨페티를 흩날리고 공연장 곳곳에 향기를 더하는 등 오감을 만족시키는 연출로 유명한 만큼, 이번에 또 어떤 감동으로 팬들의 하루를 'special'하게 만들어줄지 벌써부터 기다려지죠."
+    },
+    {
+     "type": "p",
+     "text": "여기까지 최근 컴백한 여성 솔로 아티스트들을 만나보았습니다. 서로 다른 음악적 색깔을 지닌 그녀들 덕분에 골라 듣는 즐거움도 한층 커졌는데요. 앞으로도 이어질 퀸들의 눈부신 활약을 기대하며, 다음에도 반가운 음악 소식으로 찾아올게요!"
+    }
+   ]
+  },
+  {
+   "seq": 17408,
+   "date": "2026.12.01",
+   "title": "EXO 새로운 유닛 출격! EXO-KASE 첫 미니 앨범 [Waking Up The City]",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17408",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/d4/a96/imgUrl20261127100247851.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/e9/48e/imgUrl20261127100412146.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "EXO 새로운 유닛 출격! EXO-KASE 첫 미니 앨범 [Waking Up The City]"
+    },
+    {
+     "type": "p",
+     "text": "역대급 '비주얼 퍼포먼스'를 선사할 EXO의 새로운 유닛, EXO-KASE의 첫 번째 미니 앨범 [Waking Up The City]가 드디어 공개되었습니다!\n\nEXO-KASE은 1994년생 동갑내기 카이 (KAI)와 세훈 (SEHUN)이 뭉친 유닛인데요! 팬들 사이에서도 '94즈'라는 애칭으로 불리며 오랜 시간 뜨거운 사랑을 받아온 조합인 만큼, 두 사람이 보여줄 완벽한 케미스트리에 많은 기대가 모였습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/57/636/imgUrl20261127100429201.jpg"
+    },
+    {
+     "type": "p",
+     "text": "K팝 신에 새로운 감각을 일깨울 첫 미니 앨범 [Waking Up The City]에서는 익숙한 공간의 질서를 뒤흔들 이들의 여유와 포부를 한껏 느낄 수 있는데요. EXO-KASE은 '비주얼 퍼포먼스 유닛'의 정수를 보여줄 댄스곡을 시작으로 아프로비츠, 하우스 기반의 팝, R&B 그리고 네오 소울까지 폭넓은 장르에 도전하며 듣고 보는 재미를 모두 잡았습니다. 여기에, 강렬한 카리스마의 '핫가이' 카이 (KAI)와 시크한 매력의 '쿨가이' 세훈 (SEHUN) 각자의 스타일을 녹여낸 솔로곡까지 수록되며 한층 다채로운 트랙리스트를 완성했죠!\n\n자, 그렇다면 독보적인 시너지로 잠든 도시를 깨울 EXO-KASE의 [Waking Up The City]를 지금 바로 만나볼까요?\n\n*멜론 가족분들에게만 특별히 공개하는 독점 이미지도 준비되어 있으니 끝까지 놓치지 마세요!"
+    },
+    {
+     "type": "h",
+     "label": "Album",
+     "text": "EXO-KASE [Waking Up The City - The 1st Mini Album]"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/21/688/15221688_20261130171218.jpg"
+    },
+    {
+     "type": "p",
+     "text": "타이틀곡 'Waking Up The City'는 거친 디스토션 베이스 리프와 폭발적인 드럼, 힙합 프로덕션이 돋보이는 댄스곡입니다. 스스로 한계를 깨고 자신의 세계를 새롭게 넓혀가겠다는 의지를 도시의 새벽이 깨어나는 모습에 빗대어 표현한 가사는 마치 한 편의 영화를 떠올리게 합니다.\n\nEXO-KASE의 데뷔를 선명히 각인시킬 퍼포먼스 역시 놓칠 수 없죠! 카이 (KAI)와 세훈 (SEHUN)의 압도적인 피지컬을 활용한 카리스마 넘치는 안무는 물론, 케미스트리를 느낄 수 있는 페어 댄스부터 댄스 브레이크까지! 눈을 뗄 수 없는 퍼포먼스가 준비되어 있으니까요. 뮤직비디오와 앞으로 공개될 다양한 무대도 꼭 함께 감상해 보세요!"
+    },
+    {
+     "type": "p",
+     "text": "EXO-KASE의 대체불가한 에너지로 잠든 감각을 깨웠다면, 이제는 관능적인 무드의 'Up & Gone'을 만나볼 차례입니다. 아프로비츠 기반의 댄서블한 그루브가 리듬감을 살리고, 상대를 사로잡은 뒤 한여름 밤의 꿈처럼 사라져 버리는 이야기가 담긴 가사는 짙은 여운을 선사합니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/40/299/imgUrl20261127100502397.jpg"
+    },
+    {
+     "type": "p",
+     "text": "분위기는 이어지는 두 곡에서 반전됩니다. 청량한 프로덕션과 리드미컬한 훅이 돋보이는 'Cream'은 서로 다른 이들이 이루는 대비와 조화를 '아인슈페너'에 비유해 듣는 재미를 더했고요. 아르페지오 신스와 감각적인 드럼이 어우러진 R&B 장르의 '1 of them ones'는 사랑에 온전히 빠져든 화자의 솔직한 감정을 부드럽게 풀어냈습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/70/2eb/imgUrl20261127100512423.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이제, 분위기부터 장르까지 상반된 매력을 담은 솔로곡이 나란히 등장합니다. 카이 (KAI)의 '핫'하고 도발적인 매력이 돋보이는 'Dirty On Me'는 다크한 무드의 R&B 곡으로, 서로를 향한 끌림 속에서 밀고 당기는 두 사람의 아슬아슬한 모습을 그려냈고요. 세훈 (SEHUN)의 '쿨'하고 힙한 에너지를 담은 'Everybody Move'는 여유로운 랩 플로우를 통해 복잡한 생각과 고민은 내려두고 지금 이 순간을 즐기자는 자유로운 메시지를 전합니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/4e/787/imgUrl20261127100522819.jpg"
+    },
+    {
+     "type": "p",
+     "text": "마지막 트랙 'Wonder'는 그루비한 드럼과 소울풀한 코드 진행 위로 편안하면서도 리듬감 있는 보컬이 흐르는 네오 소울 곡입니다. 상대를 향한 호감과 궁금증이 느껴지는 애정 어린 질문들이 가사 곳곳에 녹아들며 앨범의 끝을 기분 좋게 장식하죠!"
+    },
+    {
+     "type": "h",
+     "label": "Spotlight Interview",
+     "text": "EXO-KASE의 스포트라이트 인터뷰"
+    },
+    {
+     "type": "p",
+     "text": "EXO-KASE이 전하는 [Waking Up The City]의 Spotlight 순간들, 영상에서 확인해 보세요!"
+    },
+    {
+     "type": "h",
+     "label": "Q.",
+     "text": "유닛 결성부터 [Waking Up The City] 앨범 준비까지, 가장 Spotlight 하고 싶은 순간이 있다면?"
+    },
+    {
+     "type": "p",
+     "text": "카이 (KAI): 곡 선정부터 뮤직비디오 촬영까지, 콘서트를 포함한 많은 스케줄을 겸하면서 했어요. 바쁜 일정 속에서도 많은 회의를 통해 준비했던 게 기억나는데요. 그중에서도 가장 Spotlight를 비춰주고 싶은 건 '뮤직비디오에서 춤췄을 때'가 아닌가 싶습니다!"
+    },
+    {
+     "type": "h",
+     "label": "Q.",
+     "text": "서로에 대해 누구보다 잘 아는 94즈! 상대방의 가장 핫하고 쿨한 매력을 Spotlight 해본다면?"
+    },
+    {
+     "type": "p",
+     "text": "세훈 (SEHUN): 사실 많은 EXO-L 분들이 저희에게 차갑고 뜨거운 매력이 있다고 말씀해 주셔서 저도 찾아봤는데요. '뭐가 있을까?' 생각하다가도 무대 영상을 보면 그런 느낌이 진짜로 있는 것 같더라고요. 그래서 저희의 매력이 이번 앨범을 통해 여러분에게 더 다가가기를 기대해 보겠습니다. 많이 사랑해 주세요!"
+    },
+    {
+     "type": "p",
+     "text": "이 외에도 타이틀곡 'Waking Up The City'의 안무 포인트와 EXO-KASE의 케미스트리를 엿볼 수 있는 이야기들이 준비되어 있으니, 인터뷰 영상을 끝까지 확인해 주세요!"
+    },
+    {
+     "type": "h",
+     "label": "Music Wave",
+     "text": "EXO-KASE과 이야기 나누고 싶다면?"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/4c/ac2/imgUrl20261127100614984.jpg"
+    },
+    {
+     "type": "p",
+     "text": "🩶 12월 1일 화요일 18시 30분! EXO-KASE과 [Waking Up The City] 함께 들어요!\n\n[Waking Up The City] 발매를 기념하여, EXO-KASE이 특별한 시간을 준비했습니다. 멜론 뮤직웨이브에서 EXO-KASE과 실시간으로 이야기 나누고, EXO-L에게 보내는 음성 메시지와 함께 사인 폴라로이드 당첨의 기회도 놓치지 마세요!"
+    },
+    {
+     "type": "h",
+     "label": "Exclusive Photo",
+     "text": "Wild waking up the city"
+    },
+    {
+     "type": "p",
+     "text": "새로운 감각을 일깨울 EXO-KASE의 상반되는 에너지를 독점 이미지와 함께 만나 보세요!"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#카이 (KAI)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/76/7f6/imgUrl20261127100638056.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/e3/acd/imgUrl20261127100644247.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/3f/14f/imgUrl20261127100654626.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/f9/d38/imgUrl20261127100659759.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#세훈 (SEHUN)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/fe/ec1/imgUrl20261127100710145.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/19/50e/imgUrl20261127100715429.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/fe/7ad/imgUrl20261127100721511.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/fc/df0/imgUrl20261127100727356.jpg"
+    },
+    {
+     "type": "p",
+     "text": "*더 많은 이미지가 보고 싶으시다면, EXO-KASE 아티스트 채널 포토/스토리 탭을 확인해 주세요!"
+    },
+    {
+     "type": "h",
+     "label": "From EXO-KASE",
+     "text": "To Melon"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#카이 (KAI)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/af/b77/imgUrl20261127100741920.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/f6/dc1/imgUrl20261127100747500.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#세훈 (SEHUN)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/52/c97/imgUrl20261127100753201.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/24/bc4/imgUrl20261127100758699.jpg"
+    },
+    {
+     "type": "p",
+     "text": "EXO-KASE으로서 '핫가이' 카이 (KAI)와 '쿨가이' 세훈 (SEHUN)이 선보일 익숙하면서도 새로운 케미스트리 많은 기대 부탁드리고요! 우리의 일상을 단숨에 뒤흔들 [Waking Up The City]와 함께 에너지 넘치는 하루 보내시길 바랍니다🔥"
+    }
+   ]
+  },
+  {
+   "seq": 17425,
+   "date": "2026.11.30",
+   "title": "온갖 장르가 선사하는 도파민 파티. 'GTA 6' OST",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17425",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/0e/147/imgUrl20261127040740465.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "온갖 장르가 선사하는 도파민 파티. 'GTA 6' OST"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/e5/4ca/imgUrl20261127040751534.jpg"
+    },
+    {
+     "type": "p",
+     "text": "13년의 기다림은 헛되지 않았습니다. 전세계 게이머들을 열광시키고 있는 게임, '그랜드 테프트 오토 VI(이하 GTA6)'는 게임 매체들의 역대급 호평과 함께 발매 당일부터 굉장한 화제를 모았는데요. 출시일로부터 일주일 이상 지난 지금까지도 수많은 커뮤니티에서 주제로 등장하며 관련 게시물을 끊임없이 생산하고 있습니다.\n\n그런데 사실 GTA 시리즈는 음악도 굉장합니다. 이번 여섯 번째 시리즈에서는 인게임용 음악을 위해 지금 잘나가는 팝스타들과 고전을 대표하는 아티스트들이 총출동했습니다. 어떤 아티스트들이 있을지, 그 면면을 네 가지 장르 키워드를 통해 확인해봅니다.\n\n*12월 11일에는 게임의 배경음악들을 모은 앨범인 Justice의 [Grand Theft Auto VI: Original Score]가 발매될 예정입니다. 해당 앨범에 수록될 Justice의 곡 일부는 [Grand Theft Auto VI: The Album]에도 수록되어 있습니다."
+    },
+    {
+     "type": "h",
+     "label": "Album",
+     "text": "Grand Theft Auto VI [Grand Theft Auto VI: The Album]"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/151/80/361/15180361_20261119023036.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "GTA 세계관과 찰떡. '힙합'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/8d/d25/imgUrl20261127040808032.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이미지: Playboi Carti"
+    },
+    {
+     "type": "p",
+     "text": "먼저 언급해야 하는 것은 힙합계 아티스트들입니다. 자유도가 상당한 GTA 시리즈의 특성상, 도시를 누비는 순간에 힙합만큼 잘 어울리는 음악도 없을 텐데요. 이번 앨범에서는 그 존재감이 상당합니다.\n\n가장 먼저 눈에 띄는 것은 Playboi Carti와 Travis Scott, Young Thug과 Cardi B처럼 지금 시대에 전설을 만들어가고 있는 힙합 신의 빅 네임들일 겁니다. 비교적 팝적인 매력을 드러낸 Playboi Carti의 'AHH YEA'부터, 전자음으로 가득 찬 프로덕션에 랩을 얹은 Travis Scott의 'RHYNO'까지. 게임 음악에서도 각자의 개성을 뚜렷하게 드러냈는데요. 특히 후자는 Daft Punk의 멤버였던 Guy-Manuel de Homem-Christo가 프로듀싱했다는 점에서도 놀라움을 전하는 트랙입니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/54/20d/imgUrl20261127040825360.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이미지: Yung Lean"
+    },
+    {
+     "type": "p",
+     "text": "이름만으로 기대를 모은 조합도 있습니다. Metro Boomin의 비트 위에서 Yung Lean과 Future는 트랩의 묵직한 매력을 전하고, Gunna는 오랜 협업자 Turbo와 함께 'COUNT UP'에 나서며 그의 초기작을 떠올리게 하는 유려한 플로우를 들려줍니다.\n\nKodak Black과 Don Toliver가 호흡을 맞춘 'Let's Rock'은 분주하게 내달리는 비트로 긴장감을 더하는데요. 여기에 돈 버는 여성들을 그녀만의 방식으로 응원하는 JT의 'GMA'까지 이어지면 도시를 달리던 자동차는 어느새 파티장 앞에 도착한 듯합니다. 화려한 성공담부터 거침없는 머니 앤섬까지, 힙합은 GTA의 세계관과 맞닿아 장르 특유의 자유로운 매력을 드러내고 있습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "도시의 밤을 밝히는 '댄스팝'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/ee/3c4/imgUrl20261127040834473.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이미지: Dua Lipa"
+    },
+    {
+     "type": "p",
+     "text": "힙합으로 도시를 질주했다면, 댄스팝으로는 도시의 밤을 만끽할 수 있습니다. Dua Lipa는 'Go Easy'에서 익숙한 옛 팝의 감각을 오늘의 댄스 플로어로 가져왔는데요. 도입부의 리듬과 멜로디는 Phil Collins의 'Don't Lose My Number'를 연상하게 한다는 반응이 많습니다.\n\n여기에 실험적인 전자음으로 클럽의 열기를 끌어올리는 Tove Lo의 'Blood in Your Eyes', 밝고 속도감 있는 Zara Larsson의 'Fast Emotion'이 이어지며 GTA 세계관의 도시를 형형색색의 빛으로 밝힙니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/86/943/imgUrl20261127040846525.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이미지: 제니 (JENNIE)"
+    },
+    {
+     "type": "p",
+     "text": "우리에게 친숙한 제니 (JENNIE)도 GTA에서 활약합니다. 'Power Trip'은 도시의 주인공이 된 듯 그녀가 당당한 태도를 드러내는 댄스팝인데요. 원하는 대로 움직이고 시선을 즐긴다는 곡의 메시지가 GTA 특유의 과감한 분위기와도 잘 맞습니다.\n\n한편 Camila Cabello는 'Sweet Like Candy'로 제목처럼 가볍고 달콤한 팝의 즐거움을 전합니다. 여기에 어둡고 도발적인 Rina Sawayama의 'TRDWFE', 끝난 관계를 돌아보는 Rose Gray의 'All Again'까지. 춤추기 좋은 곡들 안에서도 여러 감정들을 안배하며 다채로운 분위기를 만들고 있네요.\n\n국경을 넘나드는 조합도 눈길을 끕니다. CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.., Etienne De Crecy가 함께한 'Sexy Magic'이 대표적인데요. Etienne De Crecy의 'Am I Wrong'을 샘플링한 프렌치 하우스 사운드에 라틴의 매력을 보탰습니다. 기분 좋게 출렁이는 그루브를 따라가다 보면, 어느새 고개를 끄덕이고 있는 자신을 발견할지도 몰라요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "체험의 폭을 넓히는 '라틴 & 아프로 사운드'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/37/7b6/imgUrl20261127040857516.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이미지: Rauw Alejandro"
+    },
+    {
+     "type": "p",
+     "text": "또 하나의 키워드는 라틴, 그리고 아프로 뮤직입니다. 먼저 현시대 라틴 계열을 대표하는 푸에르토 리코 출신의 아티스트들이 눈에 띄는데요. Jhayco는 'X'로 매끈한 레게톤 사운드 위에 상대방에 대한 예찬을 늘어놓고, Rauw Alejandro는 'Macacoa 2000'으로 보다 거칠고 다급한 이야기를 들려줍니다. 2000년대 레게톤 질감의 비트 위에서 경찰의 추격을 피해 달아나는 이야기를 풀어내니, 그 자체가 게임의 한 장면과도 같습니다. 멕시칸 뮤직으로 이름을 알린 Fuerza Regida가 'Suzuki'에서는 느긋한 레게톤 리듬을 택했다는 점도 흥미롭네요."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/33/ec0/imgUrl20261127040906985.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이미지: Burna Boy"
+    },
+    {
+     "type": "p",
+     "text": "한편 나이지리아 국적의 아티스트, Burna Boy의 'Bigger'는 아프로 그루브에서 특유의 흘려 부르는 보컬로 이색적인 매력을 전하는데요. 베네수엘라가 자랑하는 아티스트 Arca의 'Sandunguea'는 거친 타악기와 잘게 뒤틀린 전자음을 충돌시키며 전혀 다른 댄스 플로어를 펼쳐 보입니다.\n\n너무 달린 듯해 숨을 고르고 싶다면 Kali Uchis와 Helado Negro의 'Largate'를 권하고 싶은데요. 다정하게 주고받는 목소리와 달리, 그 안에는 끝난 관계를 밀어내는 씁쓸한 마음이 담겨 있습니다. 반대로 Omar Apollo의 'NO ME BUSQUES'는 레게 리듬과 흥겨운 색소폰으로 다시 몸을 들썩이게 만들고요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "없던 추억도 만드는 '레트로'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/20/e9e/imgUrl20261127040914535.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이미지: Justice"
+    },
+    {
+     "type": "p",
+     "text": "놀랍게도 이번 시리즈에서 레트로한 무드를 만든 것은 프랑스의 일렉트로닉 뮤직 듀오, Justice의 공이 큽니다. 오프닝에 들리는 'Starting From Zero'는 Justice가 뼈대를 만든 비트 위에 7080시대에 전성기를 보낸 Michael McDonald의 키보드 연주와 보컬이 더해져 과거의 향수를 자극하고, 먼저 공개됐던 'Flower In A Hurricane' 역시 마치 Dire Straits를 연상하게 하는 기타 리프를 안배해 복고적 매력을 전하기 때문입니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/7b/2bc/imgUrl20261127040924676.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이미지: Keith Richards"
+    },
+    {
+     "type": "p",
+     "text": "물론 게임에 흐르는 레트로 무드에는 Justice의 공만 있지는 않습니다. 여전히 우리 시대에 함께 호흡하는 전설, The Rolling Stones의 기타리스트 Keith Richards가 연주하는 찐득한 블루스 트랙 'Bright Lights, Big City'도 있으며, 퓨전 재즈 필을 한껏 담은, 각 세대의 재즈 뮤지션 Stanley Clarke, Yussef Dayes, Robert Glasper의 협업곡 'Overtown Lights' 역시 귀합니다. 게임 음악에 이들이 모였다는 게 놀라울 정도네요."
+    }
+   ]
+  },
+  {
+   "seq": 17406,
+   "date": "2026.11.30",
+   "title": "태연 (TAEYEON)의 목소리로 특별해지는 순간, 정규 4집 [Unspecial]",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17406",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/b8/b33/imgUrl20261124111828810.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/ee/67e/imgUrl20261124111943641.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "태연 (TAEYEON)의 목소리로 특별해지는 순간, 정규 4집 [Unspecial]"
+    },
+    {
+     "type": "p",
+     "text": "'믿고 듣는 보컬리스트' 태연 (TAEYEON)이 정규 4집 [Unspecial]로 돌아왔습니다!\n\n정규 4집 [Unspecial]은 넘쳐나는 것들과 익숙함 속에서 특별한 순간들을 찾아가는 과정을 기록한 앨범인데요. 거창한 메시지 대신 담백하게 풀어낸 일상적이고 개인적인 고백들이 태연 (TAEYEON)만의 섬세한 표현력과 만나, 각자의 이야기로 스며들며 무감각했던 일상의 해상도를 높여줄 예정입니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/74/66f/imgUrl20261124111952624.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이번 앨범에는 감미롭고 세밀한 멜로디가 돋보이는 R&B 타이틀곡 'Unspecial'을 비롯해 총 12곡이 수록되었는데요. 세련된 무드의 House Pop, 모던한 감각의 PopSoul, 편안하게 듣기 좋은 Bedroom Pop, 그리고 깊은 여운을 남기는 Alternative R&B까지 다채로운 장르를 통해 현재 태연 (TAEYEON)이 지닌 음악적 색채와 깊어진 감성을 오롯이 담아냈다고 합니다.\n\n뿐만 아니라, 앞서 공개된 'The Unspecial' 트레일러를 통해 태연 (TAEYEON)만의 서정적인 정서를 섬세하게 그려내기도 했는데요!"
+    },
+    {
+     "type": "p",
+     "text": "'누구에게나 시작은 있다. 끝도 마찬가지일까'\n\n태연 (TAEYEON)의 차분한 내레이션으로 시작된 영상에는 돌을 별이라 부르던 순수한 시절부터 모든 것이 익숙해진 현재까지의 기록이 담겼습니다. 시간의 흐름을 따라 달라지는 마음을 감각적인 비주얼로 담아내며 앨범에 대한 기대감을 한층 끌어올렸죠.\n\n그럼, 무심코 흘려보내던 평범한 순간들을 특별하게 물들일 태연 (TAEYEON)의 정규 4집 [Unspecial]\n그 깊고 진솔한 이야기 속으로 함께 들어가 볼까요?\n\n*멜론 가족분들에게만 특별히 공개하는 독점 이미지도 준비되어 있으니 끝까지 놓치지 마세요!"
+    },
+    {
+     "type": "h",
+     "label": "Album",
+     "text": "태연 (TAEYEON) [Unspecial - The 4th Album]"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/14/061/15214061_20261127143922.jpg"
+    },
+    {
+     "type": "p",
+     "text": "앨범의 포문을 여는 타이틀곡 'Unspecial'은 감미로운 기타 선율과 섬세한 멜로디가 어우러진 R&B 곡입니다. 익숙해진 일상 속 옅어진 설렘과 권태를 마주하는 순간을 노래하며, 태연 (TAEYEON)의 깊이 있는 보컬이 곡의 쓸쓸한 정서를 더욱 선명하게 그려냅니다."
+    },
+    {
+     "type": "p",
+     "text": "묵직한 드럼과 편안한 기타가 장난스러운 분위기를 내는 'In My Head'는 좋아하는 마음을 숨긴 채 태연한 척 연기하는 모습을 귀엽게 풀어낸 곡입니다. 소울풀한 코드 진행을 기반으로 모던하게 이어지는 'No Rules'에서는 완벽함을 강요하는 규칙에서 벗어나 자유를 즐기겠다는 다짐을 담아냈죠.\n\n이어서 경쾌한 드럼과 부드러운 신스, 로맨틱한 멜로디가 귀를 사로잡는 'Only Lover'에서는 사랑하는 이에게 특별한 존재가 되고 싶은 마음을 달콤한 목소리로 풀어내 사랑스러움을 보여주고요. 안정감 있는 드럼과 따뜻한 기타 연주로 공간감을 채운 R&B 팝 곡 'Floating'을 통해, 보이지 않아도 일상을 지탱해 주는 사랑의 소중함을 노래합니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/86/835/imgUrl20261124112037165.jpg"
+    },
+    {
+     "type": "p",
+     "text": "묵직한 베이스와 보컬 하모니가 세련된 조화를 이루는 'Taxi'에서는 우연히 마주한 비현실적 존재를 통해 내면의 환상을 직면하는 순간이 펼쳐집니다. 이어서 Lo-fi 한 질감에 메탈릭한 색채를 더한 얼터너티브 팝 'WDYLM'은 있는 그대로의 나를 사랑해 주는 상대를 통해 스스로를 사랑하는 법을 배워가는 과정을 노래한 곡이죠.\n\n따뜻한 악기들이 차곡차곡 쌓여 여운을 남기는 R&B 곡 'Toothache'의 가사에는 아픔마저 익숙해져 이별을 미루는 아이러니가 치통에 빗대어 표현되어 있습니다. 힘 있는 드럼과 경쾌한 기타가 어우러진 'Cheers'는 잡을 수 없는 가능성을 아쉬워하기보다 지금 함께하는 현재를 축복하자고 외치는 연인의 이야기를 들려주고요. 이어지는 팝 발라드 'Hear Me Out'에서는 호소력 짙은 피아노와 강한 킥 드럼 위로 태연 (TAEYEON)의 폭발적인 가창력이 터져 나오며 오랫동안 삼켜온 진심을 뒤늦게 전합니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/61/8b8/imgUrl20261124112049455.jpg"
+    },
+    {
+     "type": "p",
+     "text": "어쿠스틱 기타가 중심이 되는 미디엄 템포 R&B 곡 'Parachute'에는 나를 잃지 않기 위해 선택하는 이별이 낙하산에 비유되어 있고요. 대미를 장식하는 업템포 Synth Pop 'Nobody's Baby'는 속도감 있는 신스 베이스와 태연 (TAEYEON)의 보컬이 쾌감을 선사하는 곡으로, 누구의 것도 아닌 온전한 나 자신으로 자유롭게 나아가겠다는 의지가 돋보입니다."
+    },
+    {
+     "type": "h",
+     "label": "Spotlight",
+     "text": "태연 (TAEYEON)의 스포트라이트 인터뷰"
+    },
+    {
+     "type": "p",
+     "text": "태연 (TAEYEON)이 전하는 정규 4집 [Unspecial]의 Spotlight 순간들, 영상에서 확인해 보세요!"
+    },
+    {
+     "type": "h",
+     "label": "Q.",
+     "text": "타이틀곡 'Unspecial'에서 가장 Spotlight 하고 싶은 Verse가 있다면?"
+    },
+    {
+     "type": "p",
+     "text": "태연 (TAEYEON): 첫 소절입니다.\n\n'잘 자 그 말에\n\n달리 붙일 말이 없대\n\n요즘따라 적당해진\n\n대화와 최소한의 안부'"
+    },
+    {
+     "type": "h",
+     "label": "Q.",
+     "text": "이번 앨범에서 가장 Spotlight 하고 싶은 수록곡은?"
+    },
+    {
+     "type": "p",
+     "text": "태연 (TAEYEON): 전곡 다 애착이 가요. 지금의 무드와, 제가 현재 좋아하는 스타일의 곡들을 모두 담은 앨범이기 때문에 모든 곡을 Spotlight 하고 싶습니다."
+    },
+    {
+     "type": "p",
+     "text": "이 외에도 리스너들의 일상을 Special하게 만들어 줄 태연 (TAEYEON)의 꿀팁이 궁금하다면, 인터뷰 영상을 끝까지 확인해 주세요!"
+    },
+    {
+     "type": "h",
+     "label": "Exclusive Photo",
+     "text": "TAEYEON's Special Moment"
+    },
+    {
+     "type": "p",
+     "text": "언제나 Special한 태연 (TAEYEON)의 독점 이미지를 만나보세요!"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/db/d27/imgUrl20261124112258585.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/77/cda/imgUrl20261124112303373.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/95/b72/imgUrl20261124112308570.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/f8/200/imgUrl20261124112312946.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/2b/898/imgUrl20261124112317854.jpg"
+    },
+    {
+     "type": "h",
+     "label": "From 태연 (TAEYEON)",
+     "text": "To Melon"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/c5/92f/imgUrl20261124112328129.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/d0/278/imgUrl20261124112332617.jpg"
+    },
+    {
+     "type": "p",
+     "text": "익숙함 속에서 특별한 순간들을 찾는 과정을 기록한 태연 (TAEYEON)의 정규 4집 [Unspecial]\n\n담백한 고백과 깊어진 감성이 고스란히 담긴 이번 앨범도 많이 사랑해 주시고요! 무심코 지나쳤던 평범한 하루들이 태연 (TAEYEON)의 음악과 함께 더욱 특별하게 빛나길 바랍니다. ♥️"
     }
    ]
   },
@@ -1090,427 +1663,6 @@ export const MAGAZINE = {
     {
      "type": "p",
      "text": "제목: 케이팝 슈퍼스타\n원제 : K-POP: THE DEBUT\n감독: 벤슨 리\n각본: 엘리스 홀랜더, 에일린 심\n출연: 유지영, 에릭남, 유지태, 토니 레볼로리, 지아킴, 임시완, 이아인, 알리야 터너, 레나타 바카, 성준, 강소라, 이형철, 실리아 캡시스, 김샤나, 박주비 외\n제작: 하이브 아메리카, 파라마운트\n수입/배급: 롯데엔터테인먼트\n개봉: 2027년 2월"
-    }
-   ]
-  },
-  {
-   "seq": 17397,
-   "date": "2026.11.25",
-   "title": "OO가 오르는 2027년 코첼라 무대",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17397",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/4f/d53/imgUrl20261119110109855.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "OO가 오르는 2027년 코첼라 무대"
-    },
-    {
-     "type": "p",
-     "text": "2027년 4월 개최를 앞둔 미국의 글로벌 음악 축제, '코첼라 밸리 뮤직 앤드 아츠 페스티벌'의 라인업이 확정됐습니다. 일자별 헤드라이너부터 참여가 확정된 K-Pop 아티스트들까지, 눈에 띄는 아티스트들을 살펴볼까요?"
-    },
-    {
-     "type": "h",
-     "label": "1일 차 헤드라이너",
-     "text": "Dua Lipa"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/15/ec5/imgUrl20261119110124972.jpg"
-    },
-    {
-     "type": "p",
-     "text": "Dua Lipa는 2017년 Martin Garrix와 'Scared To Be Lonely' 무대를 함께 꾸미며 처음 코첼라 무대에 선 적이 있습니다. 그로부터 10년 후, 이번에는 헤드라이너 자격입니다. 헤드라이너로 코첼라 무대에 오르는 것은 Dua Lipa에게도 처음입니다.\n\n알려져 있듯 Dua Lipa는 영국에서부터 차곡차곡 성공의 발판을 쌓아 올린 영국 국적의 아티스트입니다. 한편 코첼라는 캘리포니아주에서 열리는 미국 '서부의 축제'라고 할 수 있는데요. 코첼라에서 여성 솔로 영국 아티스트가 헤드라이너로 오르는 것은 Dua Lipa가 최초라고 합니다.\n\n2015년 데뷔 후 지금까지 수많은 레퍼토리를 쌓으며, 이제는 라이브 퀸으로 부상한 Dua Lipa인데요. 2024년에는 영국 로열 앨버트 홀에서의 라이브 실황을, 2026년에는 멕시코시티에서의 라이브 실황을 앨범으로 발매한 바 있으니, 라이브의 분위기를 느껴볼 분들은 해당 앨범들을 만나보는 것을 추천해 봅니다."
-    },
-    {
-     "type": "h",
-     "label": "1일 차 참여 아티스트",
-     "text": "지수 (JISOO), Peggy Gou, 이날치"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/ea/28a/imgUrl20261119110140208.jpg"
-    },
-    {
-     "type": "p",
-     "text": "지수 (JISOO)는 BLACKPINK 그룹 활동을 통해 이미 두 번이나 코첼라 무대에 올라본 적이 있습니다. 그중 2023년의 무대는 헤드라이너로 올랐었고요.\n\n올해는 솔로 정규앨범 발매를 준비 중 'CLICK'과 'ADDICTED'를 선공개하며 글로벌 팬들과 만나고 있는데요. 만약 코첼라 무대 전에 앨범이 공개된다면, 신곡들의 레퍼토리까지 무대에서 만나볼 수 있을 것으로 보입니다.\n\n지수 (JISOO)는 올해 특유의 긍정 에너지와 자신감으로 매력을 발산하며 기존 팬들에 더해 새로운 팬들까지 양성하고 있습니다. 솔로로 출격하는 코첼라 무대에서는 또 어떤 퍼포먼스로 글로벌하게 자신의 매력을 알릴지, 기대하며 기다려봐도 좋을 것 같습니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/c7/139/imgUrl20261119110146913.jpg"
-    },
-    {
-     "type": "p",
-     "text": "Peggy Gou는 이미 글로벌한 명성을 가진 최정상급 DJ입니다. 코첼라 무대 역시 경력직인데요. 2018년을 시작으로 2024년에도 무대에 오른 적이 있습니다. 2020년에도 초청이 됐었지만, 당시는 코로나 팬데믹으로 인해 페스티벌 자체가 취소된 바 있죠.\n\n2024년 무대에서는 한글을 활용한 영상 연출로 또 한 번 특유의 감각을 뽐낸 바 있습니다. 이번에는 어떤 DJ셋으로 객석을 들썩이게 할까요?"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/6f/d2d/imgUrl20261119110158591.jpg"
-    },
-    {
-     "type": "p",
-     "text": "참여 아티스트 리스트에서 가장 눈에 띄는 팀이 아닐까요? 한국의 전통 국악을 바탕으로 과감한 크로스오버를 들려주는 그룹, 이날치도 첫째 날 무대에 오릅니다.\n\n2020년 한국관광공사가 'Feel the Rhythm of Korea: SEOUL'이라는 영상에 삽입하며 글로벌한 주목을 받은 '범 내려온다'가 바로 이날치의 곡입니다. tvN 드라마 '정년이'에서 들렸던 '새타령'도 큰 사랑을 받았죠. 전 국민을 춤추게 했던 리듬이 코첼라에서 울려 퍼질 때, 과연 어떤 그림이 펼쳐질까요?"
-    },
-    {
-     "type": "h",
-     "label": "2일 차 헤드라이너",
-     "text": "Tame Impala"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a1/848/imgUrl20261119110129396.jpg"
-    },
-    {
-     "type": "p",
-     "text": "제니 (JENNIE)와 함께한 'Dracula'가 글로벌한 상업적 성공을 거둔 덕분에 이제는 국내 K-Pop 팬들에게도 익숙한 이름이 됐죠? 호주 출신의 밴드 Tame Impala는 2일 차의 헤드라이너로 코첼라 무대에 오릅니다.\n\nTame Impala를 말할 때 가장 많이 언급되는 장르는 '사이키델릭 록'입니다. 이들이 커리어 초기부터 6070 시대의 향취를 머금고 있는 사이키델릭 록을 현대적인 방식으로 풀어내며 리스너들의 사랑을 크게 받았기 때문입니다. 비평적으로도 굉장한 호평을 얻어낼 뿐 아니라 힙스터들 사이에서도 추앙에 가까운 픽을 받는 밴드이기도 하지요.\n\n3집 [Currents]부터는 팝적인 느낌을 더 많이 안배하고, 2025년의 [Deadbeat]에서는 일렉트로닉 뮤직의 성향을 과감하게 반영하는 등 갈수록 새로운 면모를 보여주고 있기도 한데요. 'Dracula'도 이 변화의 과정에서 만들어진 곡이었습니다.\n\nTame Impala의 음악에는 리스너들의 '감각'을 깨우는 힘이 있습니다. 그 감각이 잊고 있어 몰랐던 것이든, 혹은 경험하지 못했지만 나중에 알게 된 감각이든지 간에요. 대형 페스티벌인 코첼라에서는 그룹의 강점이 더욱 크게 드러날 것으로 보입니다."
-    },
-    {
-     "type": "h",
-     "label": "2일 차 참여 아티스트",
-     "text": "NCT"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/44/e2c/imgUrl20261119110223425.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/5c/e64/imgUrl20261119110227661.jpg"
-    },
-    {
-     "type": "p",
-     "text": "유닛의 이름으로 오른 게 아닙니다. 포스터에는 NCT라는 영문 세 글자가 있었습니다. 때문에 NCT의 어떤 유닛이 오르는지, 혹은 전체 멤버가 다 퍼포먼스를 하는지 등등 글로벌 팬들의 관심과 추측이 이어졌습니다. 이에 SM에서 공식적으로 NCT 127과 NCT DREAM이 합동 무대를 꾸민다는 사실을 밝혔죠.\n\nNCT 127은 올해 가을부터 월드투어 'NEO CITY - THE REDLINE'을 진행 중이고, NCT DREAM은 최근 정규 6집 [DREAM AFTER DREAM]을 발매하고 활발한 활동을 이어가는 중입니다. 따로 또 같이 함께하는 NCT의 세계관, 코첼라 무대에서도 곧 만나볼 수 있습니다."
-    },
-    {
-     "type": "h",
-     "label": "3일 차 헤드라이너",
-     "text": "SZA"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/44/078/imgUrl20261119110134773.jpg"
-    },
-    {
-     "type": "p",
-     "text": "작금의 R&B 신을 혼자서 멱살 잡고 끌고 간다고 해도 과언이 아닌 SZA가 3일 차 헤드라이너로 무대에 오릅니다. SZA에게 코첼라는 낯선 무대가 아닙니다. 2016년과 2018년에 이 페스티벌에 참여했고, 2026년에는 Justin Bieber의 헤드라이너 무대에 깜짝 등장해 'Snooze'를 선보인 바 있기 때문입니다.\n\nSZA는 지극히 솔직하고 개인적인 이야기를 느슨한 R&B 선율 위에서 풀어내 왔습니다. 2022년의 발매작 [SOS]는 그런 SZA의 음악적 문법이 대중성과 비평적 호평을 동시에 추수한 앨범이었습니다. 'Kill Bill', 'Snooze' 등의 트랙은 글로벌 차트에서도 강한 존재감을 보였고, 그녀는 곧 침체되어 있는 R&B 장르의 얼굴이 되었죠.\n\nSZA는 고요 속에서 목소리만 언뜻 내비칠 때도 객석에 소름 돋는 전율을 전달합니다. 사막의 밤, 대규모 관객 앞에서 SZA가 어떤 방식으로 관객과 호응하며 무대를 소화할지 벌써부터 궁금해지네요."
-    },
-    {
-     "type": "h",
-     "label": "3일 차 참여 아티스트",
-     "text": "BABYMONSTER"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/8a/2ff/imgUrl20261119110235499.jpg"
-    },
-    {
-     "type": "p",
-     "text": "BABYMONSTER는 3일 차 무대를 함께합니다. 5세대로 일컬어지는 K-Pop 그룹 중 코첼라 무대에 오르는 것은 이들이 처음인데요. 2024년 공식적으로 데뷔한 이후 짧은 시간에 이룬 의미 있는 성과가 아닌가 합니다.\n\n'BATTER UP'부터 이후 발표한 곡들까지, BABYMONSTER는 영한 에너지와 대담한 프로덕션을 앞세워 이들만의 음악적 결을 만들어가고 있습니다. 라이브 실력이야 이미 입증되어 있으니, 이번 코첼라 참여를 통해 그룹의 글로벌 입지를 한 단계 끌어올릴 수 있지 않을까요?"
-    }
-   ]
-  },
-  {
-   "seq": 17390,
-   "date": "2026.11.24",
-   "title": "'데블스 플랜' 시즌3 참가자들의 본업 모먼트 (스포 없음)",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17390",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/81/6c4/imgUrl20261117044359693.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "'데블스 플랜' 시즌3 참가자들의 본업 모먼트 (스포 없음)"
-    },
-    {
-     "type": "p",
-     "text": "화제의 넷플릭스의 두뇌 서바이벌 예능, '데블스 플랜: 데드 어게인'. 시즌 1~2의 우승자들은 물론, 타 두뇌 서바이벌 게임의 우승자들까지 참여하며 고인물(!?) 대전을 벌이고 있는데요. 이중에는 본업 가수로 활동하며 브레인으로 알려진 이들도 있습니다. 이번 시즌 3에서 활약 중인 가수 참가자들은 원래 어떤 아티스트들일까요?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "알고 보면 보드게임 마니아: 넉살"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/80/998/imgUrl20261117044536616.jpg"
-    },
-    {
-     "type": "p",
-     "text": "특유의 예능감으로 최근에는 방송에서 더 얼굴을 비추고 있지만, 그의 본령은 힙합에 있습니다. 라이브에서 더 댐핑감 있게 꽂히는 발성의 랩, 촘촘한 플로우, 유머와 통찰을 오가는 시적인 가사는 그의 전매특허 매력입니다. 대표곡이라 할 수 있는 '팔지 않아'는 물론, 피처링으로 참여했던 딥플로우의 '작두' 같은 트랙에서도 그의 랩은 단연 돋보입니다.\n\n하지만 역시 대중적으로 많이 기억되는 모습은 쇼미더머니 시즌6에서 보여준 모습일 겁니다. 그가 여기서 인상적인 퍼포먼스로 준우승을 거두며 대중적으로 확실한 인상을 찍었기 때문입니다. 경연 중 보여준 'N분의1 (Feat. 다이나믹듀오)'과 '필라멘트 (Feat. BSK A.K.A 김범수)' 같은 트랙은 지금도 여전히 많은 애청을 받고 있고요.\n\n그는 평소 보드게임 마니아로 알려져 있습니다. 때문에 이번 데블스 플랜 시즌3에 섭외가 된 것으로 보이는데요. 보드게임에 대한 경험을 바탕으로 처음 도전하는 두뇌 서바이벌에서, 넉살은 과연 어떤 활약을 펼칠까요?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "판을 읽는 분석형 래퍼: 서출구"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/b9/04c/imgUrl20261117044545651.jpg"
-    },
-    {
-     "type": "p",
-     "text": "넉살이 스튜디오 앨범과 라이브로 리스너들의 가슴을 뛰게 하는 래퍼라면, 서출구는 순발력과 창의력이 중요한 프리스타일 랩으로 소름을 주는 래퍼입니다. 이 재능을 기반으로 쇼미더머니 시즌 4~5 동안 경연을 통해 대중적인 눈도장을 찍기도 했고요. 프리스타일 랩이 기반인 래퍼이지만 스튜디오 앨범 역시 잘 만든다는 것은 그의 강점입니다. 2020년에 발표한 [Spill]은 힙합 리스너들 사이에서 좋은 반응을 얻은 바 있습니다.\n\n2023년 '피의 게임2'에 출연한 것을 시작으로 두뇌 서바이벌 예능에 플레이어로 지속적으로 참여하고 있는데요. 다수의 게임에서 수시로 변하는 판을 읽는 분석능력을 드러내며, 자신의 분량을 확실히 챙기는 모습을 보여주고 있습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "음악계에도 엄친딸이 있다면: 스텔라장 (Stella Jang)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/af/cd4/imgUrl20261117044551061.jpg"
-    },
-    {
-     "type": "p",
-     "text": "싱어송라이터 스텔라장 (Stella Jang)이 만드는 음악에서는 우리의 일상을 읽을 수 있습니다. '월급은 통장을 스칠 뿐', '집에 가자' 같은 노래가 대표적입니다. 일상에 대한 남다른 관찰력을 기반으로 대중이 공감할 수 있는 노래를 만든다는 점은 스텔라장이 가진 확실한 무기입니다.\n\n유창한 프랑스어 실력을 갖추고 있기도 한데요. 대학교 시기를 프랑스에 유학하며 10년 이상의 시간을 그곳에서 보낸 적이 있기 때문입니다. 여행 예능에서 프랑스의 풍경을 담는 장면마다 자주 삽입곡으로 등장하는 'L'Amour, Les Baguettes, Paris'는 이국적이고 낭만적인 그녀의 매력을 담고 있는 트랙입니다.\n\n생명공학과 출신이면서도 다양한 언어를 구사할 줄 아는 문이과 통합적인 능력을 갖췄기 때문에, 음악계에서 엄친딸 이미지를 갖고 있기도 합니다. 두뇌 서바이벌에서 플레이어로 참가하는 것은 이번이 처음입니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "'대탈출'의 에이스 신대장: 신동 (SHINDONG)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/df/91f/imgUrl20261117044555487.jpg"
-    },
-    {
-     "type": "p",
-     "text": "그룹 슈퍼주니어의 일원이지만 그의 존재감은 무대 위에만 머물지 않습니다. 정상의 그룹에서 자기만의 영역을 구축한 적응력과 판단력, 그리고 누구와도 잘 어울리는 넉살 좋은 입담이 돋보이는데요. 제작발표회에서 '인간 마운자로 신동'이라도 자신을 유쾌하게 소개한 모습은 그의 캐릭터를 그대로 보여줍니다.\n\n하지만 이것만으로는 두뇌 서바이벌 게임에의 섭외를 설명할 수 없습니다. 서바이벌에서 그의 진면목은 '대탈출' 시리즈에서 엿볼 수 있습니다. 고난도의 문제를 집요하게 풀어내는 능력과 관찰력에 기반한 눈썰미는 그에게 '신대장'이라는 별명이 자연스레 따라붙게 했는데요. 이런 모습이 정종연 PD의 눈에 들어 데블스 플랜 시즌3 출연으로까지 이어질 수 있었습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "서브컬처 계의 브레인: 유리사(yurisa)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/b6/9c7/imgUrl20261117044601033.jpg"
-    },
-    {
-     "type": "p",
-     "text": "모델로 연예계 커리어를 시작했지만 지금 유리사(yurisa)는 훨씬 다양한 직함을 갖고 있습니다. 모델이자 유튜버, 코스플레이어, 포커 플레이어이면서 가수이기도 하죠. 서브컬처 계를 기반으로 활약하고 있는 만큼 음악활동 또한 게임과의 협업이 많습니다.\n\n'피의 게임2'를 통해 서바이벌 예능에 발을 들이고 나서는 독고다이 성향의 예측 불허 플레이로 확실한 인상을 남긴 바 있는데요. 개성적인 플레이가 돋보이는 참가자인 만큼, 데블스 플랜 시즌3에서도 확실한 분량을 챙기지 않을까 싶네요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "노래, 랩, 피지컬과 뇌지컬까지 다 된다: 존박"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/e7/ac4/imgUrl20261117044608292.jpg"
-    },
-    {
-     "type": "p",
-     "text": "존박은 최근 자신의 유튜브에서 시도한 래퍼로서의 도전이 터지며 제2의 전성기를 보내고 있습니다. 데블스 플랜 시즌3 제작발표회에서도 스스로를 '신인 래퍼 존박'이라고 소개하며 좌중을 웃게 만들었죠.\n\n랩으로 화제를 모으고 있지만, 사실 그는 깊고 부드러운 중저음 보컬, R&B를 기반으로 하는 그루브와 서정미를 빼놓고는 설명할 수가 없는 가수입니다. 데뷔곡 'Falling'을 비롯해 '네 생각', '이게 아닌데' 등의 트랙은 그 특유의 감성을 드러내는 대표곡으로 자리 잡았고요.\n\n문과형 아티스트인줄 알았지만, 또 다른 두뇌 서바이벌인 '더 타임 호텔'에서는 수 싸움에 밝은 모습을 보여주며 우승자 타이틀을 획득, 새로운 매력을 전한 바 있는데요. 한계 없는 그의 능력이 이번에는 어디까지 발휘될지, 지켜봐도 좋을 것 같습니다."
-    }
-   ]
-  },
-  {
-   "seq": 17399,
-   "date": "2026.11.23",
-   "title": "지나온 모든 시간이 저마다의 빛으로 반짝이는 순간 웬디 (WENDY)의 [Gleam Hour]",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17399",
-   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/f3/f5a/202611231041568551.png/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "지나온 모든 시간이 저마다의 빛으로 반짝이는 순간 웬디 (WENDY)의 [Gleam Hour]"
-    },
-    {
-     "type": "p",
-     "text": "안녕하세요. 멜론 가족 여러분\n웬디 (WENDY)가 네 번째 미니앨범 [Gleam Hour]로 돌아왔습니다. 어둡지만 화려하고 반짝이는 밤에서 시작해, 잔광이 머무는 저녁에 닿기까지의 하루. 그 흐름 위에 마음의 결들을 차곡차곡 포개어 놓은 앨범인데요. 웬디 (WENDY)가 들려주는 이야기 속으로 가볼까요?"
-    },
-    {
-     "type": "h",
-     "label": "Album",
-     "text": "웬디 (WENDY) [Gleam Hour]"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/151/85/714/15185714_20261120105342.jpg"
-    },
-    {
-     "type": "p",
-     "text": "웬디 (WENDY)의 네 번째 미니앨범 [Gleam Hour]는 가장 내밀한 감정에 시선을 맞춘 앨범이다. 앨범은 시간의 흐름에 따라 변화하는 감정을 여과 없이 다룬다. 어둡지만 화려하고 반짝이는 밤에서 시작해, 잔광이 머무는 저녁에 닿기까지의 하루. 그 흐름 위에 마음의 결들을 차곡차곡 포개어 놓았다. 웬디 (WENDY)는 전곡 작사, 작곡에 참여하며 쉼 없이 흐르는 감정의 순환을 자신만의 언어로 써 내려갔다.\n앨범이 주목하는 것은 하루 끝에 찾아오는 감정들이다. 누군가의 작은 빛이 되고 싶던 설렘, 지나간 순간을 되감으며 뒤척이는 후회, 스스로를 탓하고 순응하며 가라앉는 자책, 그리고 다시 깨어나는 두려움과 내 안의 빛을 되찾아가는 과정까지. 경계선 너머의 감정을 외면하지 않고 하나씩 마주한다.\n\n[Gleam Hour]를 관통하는 키워드는 '순환'과 '위로'다. 밤이 지나면 아침이 오고, 해가 지면 다시 밤이 찾아오듯 감정 또한 머물렀다가 이내 지나간다. 그러나 지나간 감정은 사라지는 것이 아니라 조용히 쌓여간다. 그렇기에 의미 없는 순간은 없다. 아무것도 아닌 것 같은 지금 이 순간조차, 언젠가 돌아보면 반짝이고 있을 테니까.\n\n[Gleam Hour]는 지나온 모든 시간이 저마다의 빛으로 반짝이는 순간에 관한 기록이다. 해가 진 뒤에도 하늘에 오래 남는 여운처럼, 웬디 (WENDY)의 목소리는 듣는 이의 하루 끝에 조용히 머물며 말을 건넨다. 괜찮다고, 지나가는 이 시간도 결국 너를 이루는 한 조각이 될 거라고."
-    },
-    {
-     "type": "h",
-     "label": "Story",
-     "text": "웬디 (WENDY) [Gleam Hour] 자켓 촬영 현장 비하인드"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/0d/e88/202611231043598080.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/d2/293/202611231044038429.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/9c/4a2/202611231044065150.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/5b/f53/202611231044103540.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/7c/ab8/202611231044133996.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/be/cca/202611231044309023.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/ec/7e1/20261123104434235.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/cf/6f1/202611231044376328.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/e2/41c/202611231044406259.jpg"
-    },
-    {
-     "type": "p",
-     "text": "웬디 (WENDY)의 맑고 따뜻한 보컬로 만나보실 수 있는 네 번째 미니앨범 [Gleam Hour] 많은 사랑 부탁드립니다.\n\n지금 바로 멜론에서 들어보세요!"
-    },
-    {
-     "type": "h",
-     "label": "Concept Photo",
-     "text": "웬디 (WENDY) [Gleam Hour]"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/77/667/202611231045141134.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/15/38b/202611231045181564.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/10/1cd/202611231045205118.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/4b/e71/202611231045231773.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Official MV",
-     "text": "웬디 (WENDY) 'Before Sunrise'"
-    },
-    {
-     "type": "h",
-     "label": "From 웬디 (WENDY)",
-     "text": "To Melon"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/7c/b34/202611231046212014.jpg"
-    }
-   ]
-  },
-  {
-   "seq": 17396,
-   "date": "2026.11.20",
-   "title": "한 눈에 보는 11월 셋째 주 빌보드 소식",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17396",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/15/002/imgUrl20261118041249621.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "금주의 빌보드 소식",
-     "text": "2026년 11월 셋째 주"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/76/f3f/imgUrl20261118041305571.jpg"
-    },
-    {
-     "type": "p",
-     "text": "빌보드 소식을 한 큐에 알아보는 시간!\n\n이번 주 빌보드를 뜨겁게 달군 핫 이슈들,\n그리고 전 세계인들이 주목하는\n빌보드 메인 차트 순위까지\n\n한 주간 주목할 만한 빌보드 소식들을\n짧고 굵게 정리해 드립니다.\n본문을 읽으며 추가해 둔 관련 음악들도\n함께 감상해 보세요!"
-    },
-    {
-     "type": "h",
-     "label": "3 HOT ISSUES",
-     "text": "한 주간 어떤 이슈가 있었을까?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 흔들림 없는 28주 1위, 캐럴 차트 개막"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/d5/49a/imgUrl20261118041321226.jpg"
-    },
-    {
-     "type": "p",
-     "text": "이번 주에도 Ella Langley의\n'Choosin' Texas'가 1위를 지키며\n통산 28주째 정상을 이어갔습니다.\n장기간 이어지는 흥행 속에서도\n여전히 선두 자리를 내주지 않고 있네요.\n\n상위권에서는 STELLA LEFTY의\n'Boston'이 5위에서 2위로\n세 계단을 뛰어올랐고,\nOlivia Rodrigo의 'stupid song'도\n10위에서 5위로 도약했습니다.\n지난 7월 이후 오랜만에 TOP 5에 복귀하며\n상위권 경쟁에 합류했네요.\n\n이 밖에도 Koe Wetzel, Ella Langley의\n'Jaded'는 11위에 안착했으며,\nAshe의 'Stop The Wedding!'은\n예능 프로그램에서 라이브 퍼포먼스를 공개한\n영향으로 30위에서 12위까지\n무려 18계단이나 치솟았습니다.\n\n한편 크리스마스 시즌을 알리는\n대표적인 캐럴들도\n본격적으로 모습을 드러내기 시작했는데요.\nWHAM!의 'Last Christmas'는\n14위로 순위를 끌어올렸으며,\nMariah Carey의\n'All I Want for Christmas Is You'\n역시 18위로 올라섰습니다.\n여기에 대표적인 홀리데이 클래식인\nBobby Helms의 'Jingle Bell Rock'과\nBrenda Lee의\n'Rockin' Around The Christmas Tree'까지\n차트에 재진입하며 계절감을 더했습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Lil Baby와 P1Harmony TOP 4 데뷔"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/21/50e/imgUrl20261118041340618.jpg"
-    },
-    {
-     "type": "p",
-     "text": "Olivia Rodrigo의\n[you seem pretty sad for a girl so in love]가\n통산 5주째 1위를 차지하며\n빌보드 200을 이끌고 있습니다.\n특히 이번 성과로 빌보드 200에서\n1위를 차지한 그녀의 세 앨범 중\n[SOUR]와 최다 1위 주수\n동률을 이루게 됐는데요.\n올해 발매된 앨범 가운데서도\n가장 오랫동안 1위를 차지한\n작품으로 자리매김했습니다.\n\n신작 중에서는 Lil Baby의\n[FRESH]가 2위로 데뷔했습니다.\n이번 작품은 그의 다섯 번째 정규 앨범으로,\n실력파 래퍼들과 유명 프로듀서들이\n제작에 힘을 보탰는데요.\n선공개 싱글 'Dead Fresh'를 포함해\n수록된 9곡이 HOT 100에 진입하며\n앨범의 흥행을 뒷받침했습니다.\n\nP1Harmony는 [BLOW UP]으로\n4위에 데뷔했습니다.\n이번 앨범은 영웅으로 돌아온 멤버들이\n마지막 임무를 수행하는 이야기를 담아\n그동안 이어온 히어로 서사를\n마무리하는 작품인데요.\n세 작품 연속 TOP 10 진입에 성공했으며,\n전작 [UNIQUE]와 동일한 순위로\n그룹 자체 최고 성적을 다시 한번\n나란히 기록했습니다.\n\n아울러 록 밴드 Kings Of Leon은\n열 번째 정규 앨범 [O My Beloved]로\n19위에 데뷔했습니다.\n특히 이번 작품은 밴드가 처음으로\n앨범 전체를 직접 프로듀싱한 작품으로,\n가족과 감사, 음악 여정을 돌아보는\n개인적인 이야기를 담았다고 하네요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 이번 주 주목할 만한 아티스트는?"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/70/e13/imgUrl20261118041359034.jpg"
-    },
-    {
-     "type": "p",
-     "text": "아티스트 차트에서는 Morgan Wallen이\n부동의 1위를 유지하며\n통산 45주째 정상에 머물렀습니다.\n2027년에는 이러한 인기에 힘입어\n대형 스타디움 투어도 예정되어 있다고 하네요.\n\n앨범과 싱글 차트에서 활약한\nOlivia Rodrigo는 2위로\n두 계단 상승하며 상위권에 안착했으며,\n신작으로 산뜻한 출발을 알린 Lil Baby\n역시 40위에서 4위로\n큰 폭의 순위 상승을 기록했습니다.\n\nNoah Kahan은 13위에서 8위로 올라서며\n다시 한번 TOP 10에 진입했으며,\n빌보드 200에서 좋은 성적을 거둔\nP1Harmony는 11위로\n이번 주 아티스트 차트에 다시 등장했습니다."
-    },
-    {
-     "type": "h",
-     "label": "빌보드 메인 차트 순위",
-     "text": "전 세계를 뒤흔든 곡, 앨범, 아티스트?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- HOT 100 차트 (싱글 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/e8/3e4/imgUrl20261118041413436.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Billboard 200 차트 (앨범 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/19/24d/imgUrl20261118041418951.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Artist 100 차트 (아티스트 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/83/d99/imgUrl20261118041424874.jpg"
     }
    ]
   }
