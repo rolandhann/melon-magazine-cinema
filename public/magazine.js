@@ -1,7 +1,324 @@
 // fetch_magazine.py 가 자동으로 만든 파일입니다. 직접 고치지 말고 스크립트를 다시 실행하세요.
 export const MAGAZINE = {
- "fetchedAt": "2026-12-02 17:21",
+ "fetchedAt": "2026-12-03 21:27",
  "articles": [
+  {
+   "seq": 17432,
+   "date": "2026.12.03",
+   "title": "🤖+💓+📈+🎄+ 🩰 = 11월 차트 데이터🧐",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17432",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/7e/98c/imgUrl20261202021733561.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "",
+     "text": "Intro"
+    },
+    {
+     "type": "p",
+     "text": "어느덧 올해의 끝자락에 왔습니다. 11월 월간차트에는 어떤 변화가 있었을까요? 한 달간 있었던 주요 음악 이슈를 함께 살펴봅니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#AI 음원의 월간차트 1위 등극🤖"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c5/25d/imgUrl20261202021757808.jpg"
+    },
+    {
+     "type": "p",
+     "text": "머무르의 '꿈꾸던 어른이 되었나요?'가 11월 월간차트 정상을 차지했습니다. 사람이 아닌 AI가 부른 곡이 월간차트 1위에 오른 것은 이번이 처음인데요. 6월 23일 발매된 이 곡은 숏폼 콘텐츠의 BGM으로 활용되며 주목받기 시작했습니다.\n\n이 곡은 9월 15일 일간차트 100위로 첫 진입한 이후 꾸준히 순위가 상승했으며, 11월 13일 일간차트 1위에 오른 뒤 줄곧 정상을 지키고 있습니다. 11월 스트리밍은 전월 대비 61.95% 증가했고요. AI 음원의 차트 석권을 둘러싼 갑론을박이 이어지는 가운데, 이 곡의 흥행세는 연말까지 지속될 것으로 보입니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#리마인과 함께 뛰는 RESCENE (리센느)의 질주💓"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/28/b25/imgUrl20261202021807004.jpg"
+    },
+    {
+     "type": "p",
+     "text": "11월 3일, 네 번째 미니앨범 [PULSE]과 함께 RESCENE (리센느)가 컴백했습니다. 역주행 이후 처음 선보이는 미니앨범으로, 7월 발매한 싱글 'Pretty Girl'에 이어 또 한 번 눈에 띄는 성과를 거두었는데요. 타이틀곡 'With'는 발매 당일 19시 TOP100 1위에 올랐으며, 발매 이후 줄곧 일간차트 5위권을 유지하며 월간차트 3위에 안착했습니다.\n\n수록곡 '백화요란 (Inside Out)' 역시 월간차트 10위에 오르며 타이틀곡 못지않은 인기를 보여주었는데요. 이외 수록곡인 'Finest Thing', 'MEME', 'Dragon'까지 앨범 전곡이 TOP100에 이어 월간차트 진입에 성공했습니다. 이들은 [PULSE]를 통해 11월 한 달간 600만 회 이상의 스트리밍을 기록했습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/6f/2c6/imgUrl20261202021813963.jpg"
+    },
+    {
+     "type": "p",
+     "text": "신보의 흥행은 기존 발매곡의 성적에도 긍정적인 영향을 미친 것으로 보입니다. 컴백과 함께 기존 발매곡의 스트리밍이 증가하며 월간차트에서도 순위 상승이 나타났기 때문입니다. 'Runaway'는 전월 대비 28계단 상승한 27위, 'Pinball'은 무려 40계단 상승한 43위를 기록했습니다. 신보와 기존 발매곡의 고른 흥행에 힘입어, 11월 월간차트는 100곡 중 10곡이 RESCENE (리센느)의 향기로 채워졌습니다. 11월 한 달간, 총 1억 931만 회의 스트리밍이 만든 기록이었습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#역주행과 급상승, 신곡들의 신규 진입📈"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f8/4fe/imgUrl20261202021824892.jpg"
+    },
+    {
+     "type": "p",
+     "text": "2013년 발매곡, 베스티의 '연애의 조건(Love Options)'이 역주행을 이어가고 있습니다. 인기에 힘입어 10월 31일 MBC '쇼! 음악중심'을 시작으로 11년 만에 4인 완전체로 음악방송 무대에 복귀하기도 했죠. 음악방송 복귀와 함께 차트에서도 상승세를 이어갔으며, 11월 월간차트에서는 전월 대비 63계단 상승한 7위에 안착했습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f9/157/imgUrl20261202021903097.jpg"
+    },
+    {
+     "type": "p",
+     "text": "또 다른 역주행의 주인공으로 진영 (GOT7)의 '외사랑 (feat. 최유리)'이 있습니다. 지난 6월 최유리의 '생각을 멈추다 보면'이 진영 (GOT7)과의 듀엣 영상을 계기로 역주행한 데 이어, 두 사람이 함께한 또 다른 곡이 차트에 이름을 올린 것인데요. 지난 5월 발매된 이 곡은 11월 2일 TOP100에 처음 진입했습니다. 진영 (GOT7)이 주연을 맡은 드라마 '100일의 거짓말'의 흥행, 그리고 첫 단독 콘서트 개최 등 연기와 음악을 넘나드는 활약 속에서 기존 발매곡까지 재조명받으며 11월 월간차트 86위에 등극할 수 있었습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/bb/33d/imgUrl20261202021908943.jpg"
+    },
+    {
+     "type": "p",
+     "text": "앞서 언급한 RESCENE (리센느)의 신곡 외에도 11월 월간차트에 새롭게 모습을 드러낸 신곡들이 많았죠? 10월 26일 발매된 아일릿(ILLIT)의 '체포하겠어'는 전작 'It's Me'에 이어 중독성 있는 후렴구로 주목받았는데요. '취뽀하겠어', '최초합하겠어' 등 가사를 활용한 다양한 밈이 확산되며 인기를 얻었습니다. 발매 3일 만에 일간차트 10위에 진입한 이후 최고 2위까지 순위를 끌어올렸으며, 11월 월간차트 4위에 안착했네요."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e2/ff5/imgUrl20261202022213822.jpg"
+    },
+    {
+     "type": "p",
+     "text": "Crush의 '삐그덕 (Feat. 아이유)'은 아이유와의 컬래버레이션에 이어, 조이 (JOY)와의 듀엣으로 다시 한번 화제를 모았습니다. 발매 이후 일간차트 50~80위권을 오가던 이 곡은 11월 11일 조이 (JOY)와의 듀엣 영상 공개를 기점으로 가파른 상승세를 보였는데요. 영상 공개 직전인 11월 10일 67위에서 공개 3일 만에 19위로 올라서며 20위권에 진입했습니다. 월말까지 꾸준한 인기를 이어간 덕분에, 월간차트에서도 24위에 이름을 올렸네요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#해외차트는 지금 캐럴앓이 중🎄"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e8/c75/imgUrl20261202021937843.jpg"
+    },
+    {
+     "type": "p",
+     "text": "11월 해외 차트에서는 한발 앞서 크리스마스 분위기를 느낄 수 있었습니다. 월간차트 100곡 중 10곡이 캐럴로, 이 중 9곡이 새롭게 차트에 진입했기 때문입니다.\n\n명불허전 대표 캐럴인 Mariah Carey의 'All I Want for Christmas Is You'는 단숨에 3위로 진입했으며, Sia의 'Snowman'은 전월 대비 52계단 상승하며 6위에 안착했습니다. 이외에도 Ariana Grande의 'Santa Tell Me', Wham!의 'Last Christmas' 등 매년 사랑받는 캐럴들이 속속 차트에 모습을 드러냈어요. 크리스마스가 있는 12월에는 캐럴의 차트 내 존재감이 더욱 커질 것으로 보입니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#해외차트에 신규진입한 단 하나의 곡 🩰"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f2/394/imgUrl20261202021943421.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이외 해외차트에 신규 진입한 곡이 딱 1곡 있었으니, 바로 ADÉLA의 'Nicole Kidman'입니다. 해외 월간차트에서 63위로 첫 진입했는데요. 이 곡은 9월 4일 발매한 첫 정규앨범 [PRIMA]에서 나온 싱글로, 숏폼을 중심으로 인기를 얻고 있습니다.\n\nADÉLA는 KATSEYE를 탄생시킨 글로벌 걸그룹 오디션 'The Debut: Dream Academy'에서 먼저 모습을 보인 가수입니다. 흥미로운 점이 있다면, 그녀가 팝 세계의 변방이라 할 수 있는 슬로바키아 국적의 아티스트라는 것이죠. 음악보다 발레 경력을 먼저 쌓으며 일찍이 세계지도 이곳저곳에서 거주했다는 점도 특이점입니다.\n\n앨범의 첫 싱글 'Ain't in LA'의 가사는 그래서 나올 수 있었습니다. 이 곡에는 '멋진 사람들이 꼭 LA에 있는 것은 아니'라는 보통의 사람들을 향한 응원의 메시지가 담겨 있는데요. 이것이 소셜미디어에서 자신이 살고 있는 지역에 대한 애정을 드러내는 긍정적인 밈으로 퍼지며 뜨거운 반응이 따랐습니다.\n\n이어 발매한 후속 싱글 'Nicole Kidman'은 배우 니콜 키드먼을 언급하고 여성적인 자신감을 표현하며 또 한 번 화제를 모았는데요. 실제 니콜 키드먼이 이 곡을 샤라웃한 영상까지 퍼지며 곡의 인기 역시 날개를 달 수 있었습니다. 이제 ADÉLA는 주목할만한 신예가 아닌 글로벌 팝스타로 확고하게 자리를 굳혔습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "Outro"
+    },
+    {
+     "type": "p",
+     "text": "AI 음원의 차트 석권부터 역주행 열풍, 인기 아티스트들의 컴백, 한발 앞서 찾아온 캐럴, 해외차트의 변화까지. 돌아보니 다채로운 이슈로 가득했던 11월이었습니다. 올해의 마지막을 장식할 12월 월간차트에서는 또 어떤 음악들이 사랑 받을까요? 내년에 나올 데이터를 기대하며, 잊지 못할 노래들과 함께하는 연말 보내시기 바랍니다. 😉"
+    }
+   ]
+  },
+  {
+   "seq": 17409,
+   "date": "2026.12.03",
+   "title": "멜론 STAGE 99 : RESCENE (리센느) 비하인드 매거진 ",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17409",
+   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/9e/725/202611300910223883.png/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Intro",
+     "text": "아티스트와 나의 온도가 완성되는 곳, 멜론 STAGE 99🌡️"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "아티스트와 나의 온도가 완성되는 곳"
+    },
+    {
+     "type": "p",
+     "text": "아티스트 향한 뜨거운 마음이 모여 만나는 특별한 공간. 멜론 친밀도 '99도' 달성 유저들을 위한 이벤트, 멜론 STAGE 99!\n멜론 STAGE 99는 아티스트와 높은 친밀도를 쌓아온 팬들을 위해 멜론이 준비한 이벤트입니다💚\n\n이번 주인공은 올해 역주행 신화를 써 내려간 RESCENE (리센느)💓"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/93/f8a/202611300917586990.jpg"
+    },
+    {
+     "type": "p",
+     "text": "'LOVE ATTACK'으로 멜론 차트를 뜨겁게 달군 RESCENE (리센느)가 모두의 기대 속에 지난 11월 3일, EP [PULSE]를 공개했어요👏🏻 심장 박동을 뜻하는 앨범명에는 나를 부르는 너의 목소리에 다시 뛰기 시작한 마음을 담았는데요. 오랫동안 꿈꿔온 장면이 마침내 눈앞에 펼쳐진 순간, 벅차오르는 진심이 오래도록 이어지길 바라는 마음을 머스크 향기에 녹여 돌아왔죠.🤍\n\n리마인과 함께 설렘 가득한 시간을 보낸 멜론 STAGE 99 현장! RESCENE (리센느)와 리마인의 특별한 순간들을 지금 바로 만나봅시다!"
+    },
+    {
+     "type": "h",
+     "label": "Story",
+     "text": "멜론 STAGE 99 : RESCENE (리센느) 현장 비하인드"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/1a/65c/202611300911105850.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/b4/d01/202611300911142170.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/f1/b6c/202611300911417257.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/3b/3ae/202611300912019630.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/68/353/202611300911502380.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/7f/302/202611300911557550.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/81/fd5/202611300912125573.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/6c/929/202611300912182951.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/b4/ede/202611300912226390.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/20/642/202611300912272908.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/0d/8dc/202611300912327380.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/2b/b58/20261130091236460.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/02/91b/202611300912426915.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/bb/58a/202611300912478134.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/5f/3bb/202611300912533256.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/1f/5e2/202611300912572619.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/dd/4fa/20261130091303668.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/91/edb/202611300913097135.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/5c/c31/202611300913149654.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/90/070/202611300913214120.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/34/5d3/202611300913309352.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/2d/14e/202611300913364921.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/78/00b/202611300913435773.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/21/3f4/202611300913527777.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/9d/52b/202611300913589141.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/86/8a3/202611300914078785.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/f5/594/202611300914145343.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/52/f02/202611300914212118.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/18/75f/202611300914275137.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/e6/648/20261130091433434.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/9e/ac0/20261130091439828.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/7f/e8c/202611300914442060.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/d2/ec5/202611300914488867.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/df/da5/202611300914522411.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/2b/869/202611300914561700.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/16/72c/20261130091501348.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/d6/681/202611300915058877.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Outro",
+     "text": "아티스트와 나의 온도가 완성되는 곳, 멜론 STAGE 99🌡️"
+    },
+    {
+     "type": "p",
+     "text": "멜론 STAGE 99를 가득 채운 리마인의 뜨거운 환호, 그리고 애정 어린 눈빛으로 리마인을 바라보는 RESCENE (리센느). 서로를 향한 애틋한 마음이 모여 찬란한 추억을 만든 현장이었습니다🎂\n\nRESCENE (리센느)를 사랑하는 분들을 위해 이벤트를 준비했는데요🎁  매거진 좋아요를 누르고, 감상평을 댓글로 남겨주시면, 총 열 분을 선정해 RESCENE (리센느) 멤버들의 개인 사인 폴라로이드 사진을 선물로 보내드립니다.🍀\n\n🌟RESCENE (리센느) [PULSE] 앨범 전체를 많이 감상할수록 당첨 확률은 올라간답니다!🌟\n\n아울러 12월에 멜론에서 공개될 RESCENE (리센느)의 소식도 많은 기대 부탁드려요!😉\n\n아티스트와 팬이 더욱 가까이에서 호흡하는 곳, 멜론 STAGE 99. 앞으로도 오래 기억될 소중한 순간들을 선물해 드릴 예정이니 다음 STAGE의 주인공도 기대해 주세요✨"
+    }
+   ]
+  },
   {
    "seq": 17426,
    "date": "2026.12.02",
@@ -472,85 +789,6 @@ export const MAGAZINE = {
      "type": "h",
      "label": "Official MV",
      "text": "THE SQUAD, IVE (아이브), PUBG 'Renegade'"
-    }
-   ]
-  },
-  {
-   "seq": 17414,
-   "date": "2026.12.01",
-   "title": "절제의 미학으로 풀어낸 쇼팽, 피아니스트 이관욱의 데뷔 음반 [BALLADE]",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17414",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/8e/7ff/imgUrl20261126024731528.png/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "절제의 미학으로 풀어낸 쇼팽, 피아니스트 이관욱의 데뷔 음반 [BALLADE]"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/0c/ac1/imgUrl20261126024805704.jpg"
-    },
-    {
-     "type": "p",
-     "text": "어떤 음악은 처음 만난 순간보다 오랜 시간이 흐른 뒤 더 깊이 다가오기도 합니다. 어린 시절 처음 악보를 펼쳐 음 하나하나 익혀 나갔던 음악이 어느새 자신의 생각과 감정을 담아내는 음악이 되고, 시간이 흐른 뒤에는 지나온 순간들을 떠올리게 하는 특별한 기억으로 남기도 하죠.\n\n피아니스트 이관욱에게 쇼팽은 바로 그런 작곡가입니다. 피아노를 처음 배우던 시절 익혔던 작품부터 지금까지, 연주자로 성장하는 동안 한 번도 멀어진 적 없었던 음악. 오는 11월 26일 발매되는 그의 데뷔 음반 [BALLADE]는 쇼팽의 네 개의 발라드를 통해 오랜 시간 이어져 온 음악적 인연과 지금의 자신을 담아낸 앨범입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/db/47c/imgUrl20261126024810061.jpg"
-    },
-    {
-     "type": "p",
-     "text": "그렇다면 쇼팽의 발라드는 어떤 작품일까요? 발라드(Ballade)는 본래 이야기를 노래하는 문학과 음악의 형식에서 출발했습니다. 중세 유럽의 서사시와 민속적인 노래에서 발전한 이 장르는 낭만주의 시대에 이르러 문학적인 이야기와 극적인 감정을 담아내는 형식으로 자리 잡았죠. 쇼팽은 이 발라드라는 형식을 피아노 독주곡에 적용하며 이전에는 볼 수 없었던 새로운 음악적 장르를 만들어냈습니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/09/022/imgUrl20261126024816298.jpg"
-    },
-    {
-     "type": "p",
-     "text": "쇼팽은 1830년대 초반부터 1840년대 초반까지 약 10여 년에 걸쳐 네 개의 발라드를 작곡했습니다. 첫 번째 발라드에서 네 번째 발라드에 이르기까지 각 작품은 서로 다른 시기에 탄생했으며, 그만큼 음악적 구성과 정서에서도 차이를 보입니다. 때로는 한없이 서정적이고 아름다운 선율로 시작해 점차 긴장감을 쌓아 올리기도 하고, 서로 대조되는 분위기를 오가며 예상하지 못한 방향으로 이야기를 이끌어 가기도 하죠.\n\n네 작품은 처음부터 하나의 모음곡으로 기획된 것은 아니지만, 한데 모아 연이어 감상하면 쇼팽이 오랜 시간에 걸쳐 만들어 온 음악적 변화와 삶의 흔적을 하나의 서사처럼 느낄 수 있습니다. 이관욱 역시 네 곡을 이어 연주했을 때 쇼팽 인생의 이야기가 자연스럽게 비춰진다는 점에서 이번 앨범의 매력을 발견했다고 합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/64/327/imgUrl20261126024820467.jpg"
-    },
-    {
-     "type": "p",
-     "text": "그렇다면 이관욱이 바라보는 쇼팽의 음악은 어떤 모습일까요? 흥미롭게도 그가 추구하는 쇼팽의 핵심에는 절제와 편안함이 있습니다. 쇼팽의 음악은 감정의 폭이 넓고 자유롭습니다. 때로는 깊은 슬픔과 그리움을 드러내다가도 강렬한 열정과 극적인 에너지를 쏟아내죠.\n\n하지만 이관욱은 그러한 감정의 진폭을 표현하기 위해 오히려 감정이 쌓여 가는 과정을 중요하게 생각합니다. 처음부터 강한 감정을 드러내기보다 작은 변화들이 차곡차곡 쌓이고, 음악의 흐름 속에서 자연스럽게 감정이 고조되는 순간을 만들어 가는 것이죠. 이관욱은 쇼팽의 음악에 담긴 감정의 깊이를 자신만의 섬세한 빌드업으로 풀어내며, 음악이 가진 본연의 아름다움을 전하고자 합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/36/aef/imgUrl20261126024824702.jpg"
-    },
-    {
-     "type": "p",
-     "text": "이러한 음악적 지향점은 쇼팽과 이관욱 사이의 닮은 점에서도 찾아볼 수 있습니다. 이관욱은 두 사람 모두 겉으로 자신의 감정을 크게 드러내는 유형이라기보다, 내면에 많은 생각과 이야기를 품고 있는 사람에 가깝다고 느낍니다. 쇼팽 역시 피아노를 연주할 때 강한 음량과 과장된 표현을 앞세우기보다는 섬세한 음색과 미묘한 뉘앙스를 중요하게 여겼던 작곡가였죠.\n\n물론 쇼팽의 음악에는 강렬하고 폭발적인 순간도 존재하지만, 그 이면에는 아주 작은 소리와 섬세한 감정의 움직임이 자리하고 있습니다. 이관욱이 쇼팽의 음악에서 편안함과 절제를 발견하는 이유도 여기에 있을 것입니다. 겉으로 드러나는 표현보다 그 안에 담긴 생각과 감정에 집중한다는 점에서 두 사람의 음악적 세계는 어딘가 닮아 있습니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a1/296/imgUrl20261126024828806.jpg"
-    },
-    {
-     "type": "p",
-     "text": "이관욱은 음악에 정답도, 완벽한 음악도 존재하지 않는다고 생각합니다. 같은 작품을 연주하더라도 어제의 연주와 오늘의 연주는 다르고, 매 순간의 감정과 호흡에 따라 음악은 조금씩 달라지기 때문이죠. 오랜 시간 연주해 온 쇼팽의 발라드 역시 마찬가지입니다. 어린 시절 처음 익혔던 음악이지만 지금의 자신이 마주하는 작품은 그때와 같을 수 없습니다. 연주자로 살아오며 경험한 시간과 감정, 음악에 대한 생각들이 자연스럽게 더해졌기 때문입니다. 그래서 이번 앨범은 쇼팽의 발라드를 완벽하게 연주하기 위한 기록이라기보다, 서른 살의 이관욱이 지금 이 순간 바라보고 해석한 쇼팽을 담아내는 기록에 가깝습니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/ae/86e/imgUrl20261126024834908.jpg"
-    },
-    {
-     "type": "p",
-     "text": "음악에 정답이 없기에, 지금의 이관욱이 들려주는 쇼팽의 발라드 역시 수많은 해석 중 하나일 것입니다. 다만 그 안에는 오랜 시간 피아노와 함께하며 쌓아온 생각과 감정, 그리고 음악을 향한 변함없는 마음이 고스란히 담겨 있습니다. 이번 음반을 통해 쇼팽을 향한 그의 오랜 애정과 서른 살의 이관욱이 바라보는 음악의 한 장면을 만나볼 수 있을 것입니다."
-    },
-    {
-     "type": "h",
-     "label": "Album",
-     "text": "이관욱 [BALLADE]"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/09/180/15209180_20261126100443.jpg"
     }
    ]
   },
@@ -1147,108 +1385,6 @@ export const MAGAZINE = {
     {
      "type": "p",
      "text": "익숙함 속에서 특별한 순간들을 찾는 과정을 기록한 태연 (TAEYEON)의 정규 4집 [Unspecial]\n\n담백한 고백과 깊어진 감성이 고스란히 담긴 이번 앨범도 많이 사랑해 주시고요! 무심코 지나쳤던 평범한 하루들이 태연 (TAEYEON)의 음악과 함께 더욱 특별하게 빛나길 바랍니다. ♥️"
-    }
-   ]
-  },
-  {
-   "seq": 17413,
-   "date": "2026.11.27",
-   "title": "한 눈에 보는 11월 넷째 주 빌보드 소식",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17413",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a7/269/imgUrl20261126023803862.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "금주의 빌보드 소식",
-     "text": "2026년 11월 넷째 주"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/73/ce8/imgUrl20261126023819613.jpg"
-    },
-    {
-     "type": "p",
-     "text": "빌보드 소식을 한 큐에 알아보는 시간!\n\n이번 주 빌보드를 뜨겁게 달군 핫 이슈들,\n그리고 전 세계인들이 주목하는\n빌보드 메인 차트 순위까지\n\n한 주간 주목할 만한 빌보드 소식들을\n짧고 굵게 정리해 드립니다.\n본문을 읽으며 추가해 둔 관련 음악들도\n함께 감상해 보세요!"
-    },
-    {
-     "type": "h",
-     "label": "3 HOT ISSUES",
-     "text": "한 주간 어떤 이슈가 있었을까?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 변함없는 1위, 달라지는 상위권"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/06/43a/imgUrl20261126023831028.jpg"
-    },
-    {
-     "type": "p",
-     "text": "출처 | Ella Langley 공식 SNS"
-    },
-    {
-     "type": "p",
-     "text": "Ella Langley의 'Choosin' Texas'가\n통산 29주째 1위를 차지했습니다.\n이로써 한 해 동안 아티스트가 기록한\n최다 1위 주간에서도 Drake와\n어깨를 나란히 하게 되었는데요.\n참고로 Drake는 'God's Plan'과\n'Nice For What',\n그리고 'In My Feelings'로\n2018년 한 해동안\n29주간 1위를 차지한 적이 있죠.\n\n한편, 크리스마스를 한 달여 앞두고\n차트에도 본격적인 연말 분위기가\n감돌기 시작했는데요.\nMariah Carey의\n'All I Want for Christmas Is You'가\n4위에 안착한 가운데,\nWHAM!의 'Last Christmas'도\n5위까지 치고 들어왔습니다.\n\n여기에 Bobby Helms의\n'Jingle Bell Rock'이 9위,\nBrenda Lee의\n'Rockin' Around The Christmas\nTree'가 14위에 이름을 올리는 등\n캐럴이 상위권을 채우며\n시즌 음원의 인기가 시작되는 모습이네요.\n\n이러한 흐름 속에서도 Ashe의\n'Stop The Wedding!'은\n한 계단 전진한 11위로\n자체 최고 순위를 경신했습니다.\n\n게임 GTA6의 OST로 선공개된\nMorgan Wallen의 'Last Thing You Need'는\n지난주보다 네 계단 앞선 17위를\n기록하며 2주 연속 순위를 높였습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 끝까지 올라간 ATEEZ(에이티즈)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/9f/2a9/imgUrl20261126023849010.jpg"
-    },
-    {
-     "type": "p",
-     "text": "이번 주 빌보드 200에서는\nATEEZ(에이티즈)의 신보\n[GOLDEN HOUR : Part.6]가\n19만 5천 앨범 유닛을 기록하며\n1위로 직행했습니다.\n\n총 다섯 곡이 담긴 이번 미니앨범은\n데뷔곡 '해적왕'의 멜로디를\n샘플링한 타이틀곡 'UP'을 중심으로\n그룹 특유의 웅장한 사운드와\n더 높은 곳을 향한 포부를 담아냈는데요.\n\n빌보드 200에서 통산 네 번째\n1위 앨범을 탄생시킨 것은 물론,\n2020년대 들어 가장 많은 앨범을\nTOP 10에 진입시킨 그룹으로 등극하며\n글로벌 커리어에 또 하나의 이정표를\n세웠습니다.\n\n아일랜드의 전설적인 록 밴드\nU2의 [Carnaval De Luz]는\n4위로 첫선을 보였습니다.\n밴드 결성 50주년을 맞아 선보인\n16번째 정규앨범이자\n9년 만에 발표한 신곡 중심의 정규작으로,\n자유와 우정, 역경 속에서의 인내 등\n다양한 주제를 음악에 녹여냈다고 하는데요.\n이번 작품으로 커리어 통산 14번째\nTOP 10 진입에도 성공했습니다.\n\n현재 흥행 중인 영화\n'헝거게임 50번째 추첨의 날'의\nOST 앨범도 주목할 만합니다.\n[The Hunger Games: Sunrise\non the Reaping - The Album]이\n13위로 차트에 등장했는데요.\nElla Langley, Noah Kahan,\nStevie Nicks 등 다양한 장르의\n아티스트들이 참여한 총 29곡으로\n영화의 세계관을 음악으로 확장했습니다.\n\n이외에도 Michael Buble의 [Christmas]가\n35위에서 17위로 도약하며\n연말 시즌 스테디셀러다운 면모를\n보여주고 있습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 이번 주 주목할 만한 아티스트는?"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/d0/f5d/imgUrl20261126023858329.jpg"
-    },
-    {
-     "type": "p",
-     "text": "앨범 차트에 이어 아티스트 차트까지\nATEEZ(에이티즈)가 장악했습니다.\n신보의 폭발적인 판매 성적을 바탕으로\n이번 주 1위로 재진입하며\n두 차트를 동시에 석권했네요.\n\n지난주 상위권을 이끌었던\nMorgan Wallen과 Olivia Rodrigo는\n각각 한 계단씩 자리를 옮겨\n2위와 3위에 자리했고,\nElla Langley가 4위로\n그 뒤를 따랐습니다.\n\nNoah Kahan은 지난주 8위에서\n세 계단 앞선 5위에 안착했습니다.\n[The Great Divide]와 [Stick Season]이\n나란히 앨범 차트 TOP 10을 지키는 가운데,\n영화 '헝거게임 50번째 추첨의 날'의\nOST에도 참여하며 꾸준한 음반 흥행과\n더불어 활발한 음악 활동을\n보여주고 있습니다."
-    },
-    {
-     "type": "h",
-     "label": "빌보드 메인 차트 순위",
-     "text": "전 세계를 뒤흔든 곡, 앨범, 아티스트?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- HOT 100 차트 (싱글 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a5/9b0/imgUrl20261126023907803.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Billboard 200 차트 (앨범 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/63/48e/imgUrl20261126023913155.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Artist 100 차트 (아티스트 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/a3/7c3/imgUrl20261126023919079.jpg"
     }
    ]
   },
