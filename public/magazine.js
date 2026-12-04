@@ -1,128 +1,623 @@
 // fetch_magazine.py 가 자동으로 만든 파일입니다. 직접 고치지 말고 스크립트를 다시 실행하세요.
 export const MAGAZINE = {
- "fetchedAt": "2026-12-03 21:27",
+ "fetchedAt": "2026-12-04 10:59",
  "articles": [
   {
-   "seq": 17432,
-   "date": "2026.12.03",
-   "title": "🤖+💓+📈+🎄+ 🩰 = 11월 차트 데이터🧐",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17432",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/7e/98c/imgUrl20261202021733561.jpg/melon/quality/90/optimize",
+   "seq": 17434,
+   "date": "2026.12.04",
+   "title": "우리가 사랑했던 '첫 눈'을 오케스트라로 듣는다면, '첫 눈 (Orchestra Ver.)' 공개!",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17434",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/db/fcc/imgUrl20261204105810489.jpg/melon/quality/90/optimize",
    "blocks": [
     {
      "type": "h",
-     "label": "",
-     "text": "Intro"
+     "label": "Special",
+     "text": "우리가 사랑했던 '첫 눈'을 오케스트라로 듣는다면"
     },
     {
      "type": "p",
-     "text": "어느덧 올해의 끝자락에 왔습니다. 11월 월간차트에는 어떤 변화가 있었을까요? 한 달간 있었던 주요 음악 이슈를 함께 살펴봅니다."
+     "text": "겨울이 되면 어김없이 다시 찾게 되는 노래, EXO의 '첫 눈'이 오케스트라 버전으로 새롭게 돌아왔습니다. SM CLASSICS와 서울시립교향악단이 함께한 싱글 '첫 눈 (Orchestra Ver.)'이 공개되었는데요! 익숙한 멜로디가 관현악의 선율을 만나 겨울의 정취를 한층 더 따뜻하게 전해줍니다."
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 '첫 눈 (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/363/15237363_20261203154319.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Official MV",
+     "text": "서울시립교향악단 '첫 눈 (Orchestra Ver.)'"
+    },
+    {
+     "type": "h",
+     "label": "첫 눈",
+     "text": "겨울이 오면 떠오르는 첫 노래, 새로운 옷을 입다"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/20/2d6/imgUrl20261202042834040.jpg"
+    },
+    {
+     "type": "p",
+     "text": "원곡 '첫 눈'은 2013년 공개된 EXO의 [겨울 스페셜 앨범 '12월의 기적 (Miracles In December)'] 앨범 수록곡입니다. 첫눈이 내리는 날, 지난 사랑을 떠올리며 재회를 바라는 애틋한 마음을 담았죠. 몇 년 전부터 겨울 차트를 역주행하며 많은 사람들에게 익숙한 대표 겨울 시즌송으로 자리 잡았습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/76/1e0/imgUrl20261202042839414.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1b/5f4/imgUrl20261202042843714.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이번에 공개된 '첫 눈 (Orchestra Ver.)'은 '더 많은 사람이 함께 즐길 수 있는 음악'을 만들고자 하는 마음에서 출발했습니다. 세대와 취향을 넘어 음악으로 마음을 나누기 좋은 연말, 매년 겨울 자연스럽게 떠오르는 '첫 눈'은 더없이 좋은 곡이죠. 원곡을 아는 팬에게는 반가움을, 클래식 팬에게는 새로운 음악적 경험을 선사합니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/5d/337/imgUrl20261202042848287.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/9a/769/imgUrl20261202042853173.jpg"
+    },
+    {
+     "type": "p",
+     "text": "EXO의 '첫 눈'이 겨울마다 역주행하며 사랑받는 대표적인 K-POP이라면, 클래식 음악에도 특히 겨울이 되면 더욱 많은 사람들이 찾는 곡이 있지 않을까요?\n\n이번 편곡은 이러한 계절적 공감대에서 출발해, 겨울을 대표하는 클래식 작품인 차이콥스키의 '호두까기 인형'을 도입부에 샘플링했습니다. 크리스마스와 겨울을 떠올리게 하는 선율을 통해 곡의 시작부터 계절감을 전달하고, 원곡 '첫 눈'과 클래식 음악이 만나는 특별한 순간을 만들어 냈습니다.\n\n또한 원곡의 멜로디는 그대로 살리면서 첼레스타, 글로켄슈필, 차임처럼 맑고 투명한 음색의 악기를 곳곳에 배치했는데요. 특히 첼레스타는 차이콥스키의 '호두까기 인형' 중 '사탕요청의 춤', 영화 '해리포터'의 '헤드위그의 테마'처럼 신비롭고 반짝이는 분위기를 표현할 때 인상적으로 쓰이는 악기입니다. 이번 편곡에서도 첼레스타의 영롱한 음색은 마치 눈송이가 반짝이며 흩날리는 듯한 겨울의 분위기를 표현하기에 잘 어울립니다. 여기에 글로켄슈필과 차임의 청아한 울림이 더해져 겨울 동화 속 한 장면을 소리로 그려내는 듯하죠. 익숙한 '첫 눈'에 겨울 클래식의 정취와 오케스트라 사운드가 더해져 또 다른 매력의 음악으로 다시 태어났습니다."
+    },
+    {
+     "type": "h",
+     "label": "SM CLASSICS",
+     "text": "서울시향과 쌓아 온 시간"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ae/ba5/imgUrl20261202042900937.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/86/7e3/imgUrl20261202042932198.jpg"
+    },
+    {
+     "type": "p",
+     "text": "ⓒ 구본숙(Koo Bon Sook), 사진제공(서울시립교향악단)"
+    },
+    {
+     "type": "p",
+     "text": "SM CLASSICS는 SM의 클래식 & 재즈 음악 전문 레이블입니다.\n\nK-POP을 다양한 음악 IP를 오케스트라와 재즈 등 새로운 형태로 확장하며 SM엔터테인먼트의 음악 IP 확장의 대표적인 사례로 손꼽히고 있는데요, 서울시립교향악단과의 컬래버레이션을 비롯해 지금까지 15곡 이상의 오케스트라 버전 음원과 뮤직비디오를 공개하기도 했습니다.\n\n또한 작년을 시작으로 서울시립교향악단, 빈 심포니, 타일랜드 필하모닉 오케스트라, 메트로폴리탄 페스티벌 오케스트라 등 국내외 오케스트라들과 협력하여 K-POP 오케스트라 콘서트 'SM CLASSICS LIVE'를 전 세계 여러 도시에서 개최해, 익숙한 K-POP을 클래식 음악의 매력으로 새롭게 경험할 수 있는 기회를 만들어 가고 있습니다.\n\n서울시향과는 2020년 MOU 체결 이후, SM의 음악을 오케스트라 버전으로 편곡해 음원과 공연을 통해 꾸준히 선보여 왔는데요."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/07/70f/imgUrl20261202042940231.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/66/0e3/imgUrl20261202042923046.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/78/98d/imgUrl20261202042957612.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/b6/79a/imgUrl20261202043001989.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d9/40f/imgUrl20261202043006548.jpg"
+    },
+    {
+     "type": "p",
+     "text": "ⓒ 구본숙(Koo Bon Sook), 사진제공(서울시립교향악단)"
+    },
+    {
+     "type": "p",
+     "text": "첫 협업곡인 Red Velvet (레드벨벳)의 '빨간 맛 (Red Flavor)' 이후, 소녀시대 (GIRLS' GENERATION)의 '다시 만난 세계 (Into The New World)', RIIZE의 'Boom Boom Bass', EXO의 '으르렁 (Growl)', aespa의 'Black Mamba' 등 세대와 장르를 넘나드는 곡들이 오케스트라의 언어로 재탄생했습니다. 이번 신곡 '첫 눈 (Orchestra Ver.)' 또한 이 흐름의 연장선에 있습니다."
+    },
+    {
+     "type": "h",
+     "label": "Official MV",
+     "text": "서울시립교향악단 '다시 만난 세계 (Into The New World) (Orchestra Ver.)'"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단, 박인영 '빨간 맛 (Orchestra Ver.) - SM STATION'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/104/62/862/10462862_20200717154640.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단, 박인영 '하루의 끝 (Orchestra Ver.) - SM STATION'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/104/66/924/10466924_20200724153042.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 'Feel My Rhythm (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/109/94/617/10994617_20220630104637.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 'Black Mamba (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/110/68/561/11068561_20220929205543.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 '다시 만난 세계 (Into The New World) (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/112/13/260/11213260_20230329183440.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 '으르렁 (Growl) (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/113/44/275/11344275_20231013152656.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 'Psycho (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/114/53/968/11453968_20240328134509.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 'Boom Boom Bass (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/115/92/535/11592535_20240912150728.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Playlist",
+     "text": "'첫 눈 (Orchestra Ver.)'과 함께 들을, SM CLASSICS의 연말 추천 플레이리스트"
+    },
+    {
+     "type": "p",
+     "text": "연말을 더욱 특별하게 만들어 줄 음악은 참 많죠. 익숙한 노래를 다시 찾아 듣는 것도 좋고, 평소 즐겨 듣지 않았던 음악에 귀를 기울여 보는 것도 좋은 방법입니다. 이번 '첫 눈 (Orchestra Ver.)'을 시작으로, 연말의 분위기를 한층 풍성하게 채워줄 SM CLASSICS의 추천 음악을 함께 들어보는 건 어떨까요?"
     },
     {
      "type": "h",
      "label": "",
-     "text": "#AI 음원의 월간차트 1위 등극🤖"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c5/25d/imgUrl20261202021757808.jpg"
+     "text": "#Ryuichi Sakamoto 'Merry Christmas Mr. Lawrence'"
     },
     {
      "type": "p",
-     "text": "머무르의 '꿈꾸던 어른이 되었나요?'가 11월 월간차트 정상을 차지했습니다. 사람이 아닌 AI가 부른 곡이 월간차트 1위에 오른 것은 이번이 처음인데요. 6월 23일 발매된 이 곡은 숏폼 콘텐츠의 BGM으로 활용되며 주목받기 시작했습니다.\n\n이 곡은 9월 15일 일간차트 100위로 첫 진입한 이후 꾸준히 순위가 상승했으며, 11월 13일 일간차트 1위에 오른 뒤 줄곧 정상을 지키고 있습니다. 11월 스트리밍은 전월 대비 61.95% 증가했고요. AI 음원의 차트 석권을 둘러싼 갑론을박이 이어지는 가운데, 이 곡의 흥행세는 연말까지 지속될 것으로 보입니다."
+     "text": "Ryuichi Sakamoto의 대표곡 중 하나인 이 곡은 영화 '전장의 크리스마스' 삽입곡으로 전쟁 속 포로수용소를 배경으로 한 영화에서 적이었던 두 사람이 나눈 마지막 인사가 곡의 제목이 되었습니다. 피아노, 트리오, 오케스트라 버전 등 여러 가지 버전의 사이에서 원곡만이 주는 절제와 여백이 돋보이는 음악이라 잔잔한 겨울밤에 잘 어울리는 곡입니다."
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/112/49/363/11249363_20230522145855.jpg"
     },
     {
      "type": "h",
      "label": "",
-     "text": "#리마인과 함께 뛰는 RESCENE (리센느)의 질주💓"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/28/b25/imgUrl20261202021807004.jpg"
+     "text": "#Bill Evans Trio 'Waltz for Debby (take 1) (Alternate Take)'"
     },
     {
      "type": "p",
-     "text": "11월 3일, 네 번째 미니앨범 [PULSE]과 함께 RESCENE (리센느)가 컴백했습니다. 역주행 이후 처음 선보이는 미니앨범으로, 7월 발매한 싱글 'Pretty Girl'에 이어 또 한 번 눈에 띄는 성과를 거두었는데요. 타이틀곡 'With'는 발매 당일 19시 TOP100 1위에 올랐으며, 발매 이후 줄곧 일간차트 5위권을 유지하며 월간차트 3위에 안착했습니다.\n\n수록곡 '백화요란 (Inside Out)' 역시 월간차트 10위에 오르며 타이틀곡 못지않은 인기를 보여주었는데요. 이외 수록곡인 'Finest Thing', 'MEME', 'Dragon'까지 앨범 전곡이 TOP100에 이어 월간차트 진입에 성공했습니다. 이들은 [PULSE]를 통해 11월 한 달간 600만 회 이상의 스트리밍을 기록했습니다."
+     "text": "Bill Evans가 어린 조카 데비를 위해 쓴 곡으로, 오늘은 오리지널 앨범에 수록된 'Take 2'가 아닌, 재발매판에 보너스 트랙으로 만날 수 있는 'Take 1'을 추천하고 싶습니다. 같은 곡이지만 라이브의 또 다른 매력으로 들을 수 있는 것이 재즈라는 장르의 매력이기도 하죠. 객석의 분위기까지 전해지는 현장감도 놓칠 수 없습니다. 잔잔한 왈츠 리듬과 함께 겨울 저녁의 여유를 즐겨보세요!"
     },
     {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/6f/2c6/imgUrl20261202021813963.jpg"
-    },
-    {
-     "type": "p",
-     "text": "신보의 흥행은 기존 발매곡의 성적에도 긍정적인 영향을 미친 것으로 보입니다. 컴백과 함께 기존 발매곡의 스트리밍이 증가하며 월간차트에서도 순위 상승이 나타났기 때문입니다. 'Runaway'는 전월 대비 28계단 상승한 27위, 'Pinball'은 무려 40계단 상승한 43위를 기록했습니다. 신보와 기존 발매곡의 고른 흥행에 힘입어, 11월 월간차트는 100곡 중 10곡이 RESCENE (리센느)의 향기로 채워졌습니다. 11월 한 달간, 총 1억 931만 회의 스트리밍이 만든 기록이었습니다."
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm/album/images/010/33/371/1033371.jpg"
     },
     {
      "type": "h",
      "label": "",
-     "text": "#역주행과 급상승, 신곡들의 신규 진입📈"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f8/4fe/imgUrl20261202021824892.jpg"
+     "text": "#Claude Thornhill 'Snowfall'"
     },
     {
      "type": "p",
-     "text": "2013년 발매곡, 베스티의 '연애의 조건(Love Options)'이 역주행을 이어가고 있습니다. 인기에 힘입어 10월 31일 MBC '쇼! 음악중심'을 시작으로 11년 만에 4인 완전체로 음악방송 무대에 복귀하기도 했죠. 음악방송 복귀와 함께 차트에서도 상승세를 이어갔으며, 11월 월간차트에서는 전월 대비 63계단 상승한 7위에 안착했습니다."
+     "text": "1941년 Claude Thornhill이 쓴 피아노 곡을 재즈 오케스트라로 편곡한 곡입니다. 오케스트라로 눈을 그려내는 점이 '첫 눈 (Orchestra Ver.)'과 맞닿아 있어 선곡하였는데요, 다만 이 곡의 눈은 반짝이며 춤추기보다 소리 없이 내려앉는다는 점에서 그 매력이 드러납니다. 느긋한 템포에 클라리넷과 프렌치 호른이 움직이고 그 위로 피아노가 맑게 울리며 눈송이가 하나씩 내려앉는 듯한 장면, 눈이 쌓인 뒤의 고요를 즐겨보세요!"
     },
     {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f9/157/imgUrl20261202021903097.jpg"
-    },
-    {
-     "type": "p",
-     "text": "또 다른 역주행의 주인공으로 진영 (GOT7)의 '외사랑 (feat. 최유리)'이 있습니다. 지난 6월 최유리의 '생각을 멈추다 보면'이 진영 (GOT7)과의 듀엣 영상을 계기로 역주행한 데 이어, 두 사람이 함께한 또 다른 곡이 차트에 이름을 올린 것인데요. 지난 5월 발매된 이 곡은 11월 2일 TOP100에 처음 진입했습니다. 진영 (GOT7)이 주연을 맡은 드라마 '100일의 거짓말'의 흥행, 그리고 첫 단독 콘서트 개최 등 연기와 음악을 넘나드는 활약 속에서 기존 발매곡까지 재조명받으며 11월 월간차트 86위에 등극할 수 있었습니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/bb/33d/imgUrl20261202021908943.jpg"
-    },
-    {
-     "type": "p",
-     "text": "앞서 언급한 RESCENE (리센느)의 신곡 외에도 11월 월간차트에 새롭게 모습을 드러낸 신곡들이 많았죠? 10월 26일 발매된 아일릿(ILLIT)의 '체포하겠어'는 전작 'It's Me'에 이어 중독성 있는 후렴구로 주목받았는데요. '취뽀하겠어', '최초합하겠어' 등 가사를 활용한 다양한 밈이 확산되며 인기를 얻었습니다. 발매 3일 만에 일간차트 10위에 진입한 이후 최고 2위까지 순위를 끌어올렸으며, 11월 월간차트 4위에 안착했네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e2/ff5/imgUrl20261202022213822.jpg"
-    },
-    {
-     "type": "p",
-     "text": "Crush의 '삐그덕 (Feat. 아이유)'은 아이유와의 컬래버레이션에 이어, 조이 (JOY)와의 듀엣으로 다시 한번 화제를 모았습니다. 발매 이후 일간차트 50~80위권을 오가던 이 곡은 11월 11일 조이 (JOY)와의 듀엣 영상 공개를 기점으로 가파른 상승세를 보였는데요. 영상 공개 직전인 11월 10일 67위에서 공개 3일 만에 19위로 올라서며 20위권에 진입했습니다. 월말까지 꾸준한 인기를 이어간 덕분에, 월간차트에서도 24위에 이름을 올렸네요."
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/090/32/803/9032803_20250520141711.jpg"
     },
     {
      "type": "h",
      "label": "",
-     "text": "#해외차트는 지금 캐럴앓이 중🎄"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e8/c75/imgUrl20261202021937843.jpg"
+     "text": "#Libera 'Carol of the Bells'"
     },
     {
      "type": "p",
-     "text": "11월 해외 차트에서는 한발 앞서 크리스마스 분위기를 느낄 수 있었습니다. 월간차트 100곡 중 10곡이 캐럴로, 이 중 9곡이 새롭게 차트에 진입했기 때문입니다.\n\n명불허전 대표 캐럴인 Mariah Carey의 'All I Want for Christmas Is You'는 단숨에 3위로 진입했으며, Sia의 'Snowman'은 전월 대비 52계단 상승하며 6위에 안착했습니다. 이외에도 Ariana Grande의 'Santa Tell Me', Wham!의 'Last Christmas' 등 매년 사랑받는 캐럴들이 속속 차트에 모습을 드러냈어요. 크리스마스가 있는 12월에는 캐럴의 차트 내 존재감이 더욱 커질 것으로 보입니다."
+     "text": "어디선가 한 번쯤 들어봤을 법한 익숙한 선율의 'Carol of the Bells'. 다양한 버전으로 사랑받는 곡이지만, 추워질 때면 리베라 소년 합창단의 음악을 플레이리스트에 넣으며 '연말이 다가왔구나'하고 실감합니다. 맑은 종소리처럼 청아하게 울려 퍼지는 합창과 점차 웅장해지는 하모니가 겨울의 설렘을 한층 짙게 만들어줍니다."
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm/album/images/020/40/288/2040288.jpg"
     },
     {
      "type": "h",
      "label": "",
-     "text": "#해외차트에 신규진입한 단 하나의 곡 🩰"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f2/394/imgUrl20261202021943421.jpg"
+     "text": "#Remedios 'Childhood Days (From 'Love Letter' Soundtrack)'"
     },
     {
      "type": "p",
-     "text": "이외 해외차트에 신규 진입한 곡이 딱 1곡 있었으니, 바로 ADÉLA의 'Nicole Kidman'입니다. 해외 월간차트에서 63위로 첫 진입했는데요. 이 곡은 9월 4일 발매한 첫 정규앨범 [PRIMA]에서 나온 싱글로, 숏폼을 중심으로 인기를 얻고 있습니다.\n\nADÉLA는 KATSEYE를 탄생시킨 글로벌 걸그룹 오디션 'The Debut: Dream Academy'에서 먼저 모습을 보인 가수입니다. 흥미로운 점이 있다면, 그녀가 팝 세계의 변방이라 할 수 있는 슬로바키아 국적의 아티스트라는 것이죠. 음악보다 발레 경력을 먼저 쌓으며 일찍이 세계지도 이곳저곳에서 거주했다는 점도 특이점입니다.\n\n앨범의 첫 싱글 'Ain't in LA'의 가사는 그래서 나올 수 있었습니다. 이 곡에는 '멋진 사람들이 꼭 LA에 있는 것은 아니'라는 보통의 사람들을 향한 응원의 메시지가 담겨 있는데요. 이것이 소셜미디어에서 자신이 살고 있는 지역에 대한 애정을 드러내는 긍정적인 밈으로 퍼지며 뜨거운 반응이 따랐습니다.\n\n이어 발매한 후속 싱글 'Nicole Kidman'은 배우 니콜 키드먼을 언급하고 여성적인 자신감을 표현하며 또 한 번 화제를 모았는데요. 실제 니콜 키드먼이 이 곡을 샤라웃한 영상까지 퍼지며 곡의 인기 역시 날개를 달 수 있었습니다. 이제 ADÉLA는 주목할만한 신예가 아닌 글로벌 팝스타로 확고하게 자리를 굳혔습니다."
+     "text": "하얀 설경으로 기억되는 영화 '러브레터'의 사운드트랙 중 한 곡입니다.  영화가 어린 시절의 풋풋한 사랑을 오래 비추는 회상 장면으로 사랑받는 만큼, 이 곡 또한 지나간 시간을 하나씩 꺼내보게 하는데요. 한 해를 천천히 되짚어보며 다음 해를 준비해 보는 것은 어떨까요?"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm/album/images/021/75/244/2175244.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/30/678/imgUrl20261202045528981.jpg"
+    },
+    {
+     "type": "p",
+     "text": "ⓒ 구본숙(Koo Bon Sook), 사진제공(서울시립교향악단)"
+    },
+    {
+     "type": "p",
+     "text": "최고와 최고가 만나 만들어가는 컬래버레이션, 앞으로도 계속될 SM CLASSICS와 서울시립교향악단의 프로젝트 많은 기대 부탁드립니다♥️"
+    }
+   ]
+  },
+  {
+   "seq": 17429,
+   "date": "2026.12.04",
+   "title": "윈터 이즈 커밍! 겨울을 반기는 플레이리스트☃️💿",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17429",
+   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/d0/4dd/202612021427294847.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "윈터 이즈 커밍! 겨울을 반기는 플레이리스트☃️💿"
+    },
+    {
+     "type": "p",
+     "text": "12월, 어느덧 한 해의 끝자락에 다다랐습니다. 제법 시린 바람에 두꺼운 외투를 여미게 되는 날씨가 앞으로 이어질 텐데요. 도톰한 이불을 꺼내고 난방기기도 재정비하며 월동 준비를 마쳤다면, 이제 음악으로 겨울을 맞이할 차례죠. 추운 계절이면 어김없이 생각나는 겨울 스테디송부터 낭만적인 시즌 K팝까지. 겨울이 왔음을 온몸으로 느끼게 해 줄 플레이리스트를 준비했어요. 멜론이 추천하는 음악과 함께 설레는 겨울을 시작해 보세요💿"
     },
     {
      "type": "h",
      "label": "",
-     "text": "Outro"
+     "text": "☃️겨울을 기다리며 아껴둔 멜로디"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/5d/191/20261202131420922.jpg"
     },
     {
      "type": "p",
-     "text": "AI 음원의 차트 석권부터 역주행 열풍, 인기 아티스트들의 컴백, 한발 앞서 찾아온 캐럴, 해외차트의 변화까지. 돌아보니 다채로운 이슈로 가득했던 11월이었습니다. 올해의 마지막을 장식할 12월 월간차트에서는 또 어떤 음악들이 사랑 받을까요? 내년에 나올 데이터를 기대하며, 잊지 못할 노래들과 함께하는 연말 보내시기 바랍니다. 😉"
+     "text": "고소한 냄새로 발길을 붙잡는 붕어빵과 군고구마처럼 추운 계절에 더욱 소중하게 느껴지는 것들이 있죠. 반짝 누릴 수 있는 소소한 즐거움을 손꼽아 기다리며 봄, 여름, 가을부터 설레는 마음으로 동전을 모으곤 합니다. 비슷한 마음으로 차곡차곡 모아 아껴온 팝을 소개할게요. 포근하고 잔잔한 선율과 기분 좋게 흐르는 리듬. 겨울이 오면 꺼내 들으려 꾸렸으니, 소중한 사람과 함께 감상해요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🍵따뜻한 목소리에 한기가 사르르"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/69/bee/202612021303074715.jpg"
+    },
+    {
+     "type": "p",
+     "text": "손끝에 스치는 공기마저 차갑고, 숨을 내쉴 땐 하얀 입김이 피어나는 겨울. 추위에 몸도 마음도 괜스레 움츠러들기 마련입니다. 깊게 스민 겨울의 한기를 포근한 목소리로 녹여보는 건 어떨까요? 따뜻한 라테 한 잔을 마시는 듯한 감미로운 노래를 듣다 보면 어느새 마음 한구석까지 온기가 차오를 거예요. 버스 안에서, 카페에 앉아서, 혹은 가벼운 산책을 즐길 때 편안하게 감상하기 좋은 국내 아티스트들의 곡을 모아봤어요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "❄️코끝이 찡, 듣는 겨울"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/19/f84/20261202130330132.jpg"
+    },
+    {
+     "type": "p",
+     "text": "겨울만의 차가움을 사랑한다면, 이 플레이리스트를 재생해요. 따뜻한 실내를 벗어나 문을 여는 찰나, 훅 끼쳐오는 겨울 향기를 닮았습니다. 시리지만 청명한 공기, 털모자와 목도리 사이 빼꼼 나온 두 뺨에 닿는 차가운 바람이 그대로 느껴질 팝 트랙을 준비했죠. 거리를 거닐며 듣다 보면 어느새 코끝이 찡해지는 겨울의 맛을 제대로 만끽할 수 있을 거예요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🧣겨울이 살포시 내려앉은 K팝"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e3/f27/202612021312239104.jpg"
+    },
+    {
+     "type": "p",
+     "text": "아이돌 음악을 즐겨 듣는다면 그냥 지나치기 아쉬운 플레이리스트예요. 익숙한 타이틀곡 뒤에 숨겨진 수록곡 중에도 차가운 계절의 분위기를 담아낸 보석 같은 음악들이 있거든요. 외출을 준비하며 가볍게 틀어두거나, 창밖 풍경을 바라보며 드라이브를 즐길 때 잘 어울립니다. 발라드, 얼터너티브 R&B, 미디엄 템포 등 장르도 다채로우니 취향 따라 골라 듣는 재미도 쏠쏠하죠."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🗻음악 타고 도착한 눈 내린 일본"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/58/d7c/202612021304385300.jpg"
+    },
+    {
+     "type": "p",
+     "text": "창밖으로 흩날리는 눈송이를 바라보며 J팝을 감상하다 보면, 익숙한 풍경은 어느새 눈이 소복이 쌓인 일본으로 느껴질지도 몰라요. 한 번쯤 들어봤을 익숙한 멜로디부터 한국에서 리메이크되어 사랑받았던 원곡, 반가운 우리나라 아티스트의 일본어 곡까지. 추운 계절과 유난히 잘 어울리는 노래들을 한데 모았습니다. 햇빛 받은 눈처럼 찬란한 사운드를 따라가며 나만의 작은 겨울 여행을 시작해 보는 건 어떠세요?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🕯️추억은 노래에 실려 두둥실"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/a0/421/202612021305025641.jpg"
+    },
+    {
+     "type": "p",
+     "text": "'함께 있단 이유로 행복했었던~', '난 네가 좋은 걸 Love you forever~'. 가사 한 소절만 봐도 노래가 바로 떠오르는 K-캐럴이죠? 매년 겨울이면 거리 곳곳에 울려 퍼지던 노래들이 어느덧 세상에 나온 지 20년이 훌쩍 넘었다고 해요. 마지막으로 소개할 플레이리스트에는 90년대부터 2010년대 초반, 우리의 겨울을 수놓았던 추억의 노래들을 모았어요. 익숙한 멜로디에 귀를 기울이며 잠시 그 시절로 돌아가 보세요. 그날의 풍경, 감정, 어렴풋한 계절의 온도까지. 잊고 있던 기억 하나가 살며시 미소를 데려올지도 모르죠."
+    },
+    {
+     "type": "p",
+     "text": "지금을 온전히 즐기는 것만큼 행복한 일이 또 있을까요? 본격적인 겨울이 시작되는 이 시점, 멜론이 추천하는 플레이리스트와 함께 차가운 바람마저 겨울만의 낭만으로 느껴보세요. 여러분에게 겨울 하면 가장 먼저 떠오르는 노래는 무엇인가요? 함께 나누고 싶은 곡이 있다면 댓글로 살며시 들려주세요☃️💿"
+    }
+   ]
+  },
+  {
+   "seq": 17428,
+   "date": "2026.12.04",
+   "title": "Mark Lee (마크리) Studio Album [WINDMILL] 자켓 현장 비하인드",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17428",
+   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/2d/403/202612021417506100.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "Mark Lee (마크리) Studio Album [WINDMILL] 자켓 현장 비하인드"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e1/ce7/imgUrl20261202100123620.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Album",
+     "text": "Mark Lee (마크리) Studio Album [WINDMILL]"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/133/15233133_20261202162428.jpg"
+    },
+    {
+     "type": "p",
+     "text": "바람은 눈에 보이지 않지만, 다른 것을 움직이게 함으로써 그 존재를 드러낸다. 이 사실을 깨닫게 해준 것이 바로 [WINDMILL]이다. 눈앞에 보이지 않아도 실제로 움직이고, 작용하고, 존재하듯이 이 앨범도 그런 존재가 되기를 바라는 마음으로 만들었다. 선한 바람의 힘과 존재를 알리는 [WINDMILL]이 되기를 소망하며."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "TRACKLIST"
+    },
+    {
+     "type": "h",
+     "label": "Story",
+     "text": "[WINDMILL] 자켓 촬영 현장 비하인드"
+    },
+    {
+     "type": "p",
+     "text": "Mark Lee (마크리) [WINDMILL] 자켓 촬영 현장에 멜론 가족 여러분을 초대합니다!"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f9/107/imgUrl20261202100138113.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/9b/de9/imgUrl20261202100144861.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/db/189/imgUrl20261202100149682.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c0/3fd/imgUrl20261202100153915.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/98/341/imgUrl20261202100158026.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1c/5d4/imgUrl20261202100229484.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/bf/608/imgUrl20261202100237646.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f6/68b/imgUrl20261202100243918.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/48/285/imgUrl20261202100248973.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/11/857/imgUrl20261202100253399.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/0b/e70/imgUrl20261202100258292.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f3/f62/imgUrl20261202100302538.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/17/c70/imgUrl20261202100306622.jpg"
+    },
+    {
+     "type": "h",
+     "label": "From Mark Lee (마크리)",
+     "text": "To Melon"
+    }
+   ]
+  },
+  {
+   "seq": 17415,
+   "date": "2026.12.03",
+   "title": "당신에게 올해의 아티스트는?",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17415",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/80/4e9/imgUrl20261130055731518.png/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "당신에게 올해의 아티스트는?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "숨은 명곡, 세상은 모른다. 트랙제로는 안다"
+    },
+    {
+     "type": "p",
+     "text": "멜론이 작정하고 만든 숨은 명곡 발굴 프로젝트. 멜론 트랙제로 2.0\n\n트랙제로는 숨겨진 명곡과 아티스트를 발굴하는 프로젝트입니다. 매주 전문위원들이 엄선한 플레이리스트를 통해, 리스너들에게는 숨은 보석 같은 음악을 선물하고, 뮤지션들에게는 다시 날개를 달 수 있는 기회를 줄 것입니다."
+    },
+    {
+     "type": "h",
+     "label": "Story",
+     "text": "당신에게 올해의 아티스트는?"
+    },
+    {
+     "type": "p",
+     "text": "어느덧 한 해가 지나갑니다. 시간 참 빠르다는 생각도 들고, 각자 연말을 맞이하는 마음가짐도 다를 것이며 저마다 추구하는 온도도 다르겠죠. 이맘때쯤이면 연말 결산이라는 것을 합니다. 그렇지만 꼽고 싶은 음악은 너무 많은걸요. 그래서 전문위원들에게 각자만의 올해의 아티스트를 한 명만 꼽아달라고 해보았습니다. 여러분에게 올해의 아티스트는 누구인가요? 이 중에 있을지도 모르겠네요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "01. SUMIN (수민)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/6e/0ba/imgUrl20261130105720840.jpg"
+    },
+    {
+     "type": "p",
+     "text": "SUMIN (수민)의 음악은 언제나 익숙한 세계를 낯설게 바라보는 시선이 살아 존재한다. 그것은 도시의 낯선 풍경이기도 하고 새로운 세상을 향한 기묘한 환상이기도 하다. 알앤비와 소울을 뿌리 삼아 전자음악과 힙합, 팝의 경계를 유영하는 그는 장르의 문법에 순응하기보다 자신만의 언어로 소리를 재배열한다. 대담한 실험정신과 다큐멘터리 혹은 드라마처럼 적나라한 감정들을 거쳐 최근 [dinnermode]에 이르기까지, SUMIN (수민)의 감정과 음악은 더욱 섬세하고 유연한 감각으로 진화해 왔다. 그의 음악에서 사랑은 때로 장난스럽고, 슬픔은 경쾌한 리듬 위에서 자유로운 춤을 춘다. 상반된 감정과 질감이 충돌하는 순간조차 하나의 아름다운 조화로 빚어내는 SUMIN (수민)의 뛰어남. SUMIN (수민)의 음악은 정해진 답을 찾아가는 일이 아니라, 삶의 모순과 불완전함을 끌어안으며 끊임없이 새로운 가능성을 발명해 낸다. SUMIN (수민)의 다음 이야기는 어떤 초월을 이뤄낼까. (조혜림 전문위원)"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "02. 림킴 (김예림)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/2b/54d/imgUrl20261130105731391.jpg"
+    },
+    {
+     "type": "p",
+     "text": "굉장히 긴 시간이 지나 정규 음반을 냈다는 것만으로도 흥미롭지만 나는 림킴 (김예림)이라는 음악가가 적절한 시기에, 적절한 팝 음악을 들고나와서 굉장히 반갑고 고맙게 생각한다. 에너지가 강하게 끓어 올랐던 시간을 지나, 이번에는 음악가 본연의 음색과 정서를 느낄 수 있는 곡으로 채웠고 그 과정에서 여러 고민이 있었지만, 좋은 결과로 이어진 듯하다. 좀 더 좋은 평가를 받아도 될 것 같다고 생각할 정도다. 대중적인 음악이라는 의미로, 혹은 한국 음악 시장 내 대중음악이라는 의미로 팝이 쓰이기는 하나, 나는 장르적 의미에서 이번 정규가 가진 팝의 색채가 좋다고 느꼈다. 얼터너티브한 변주도, 림킴 (김예림)의 음색을 십분 살린 편곡도. 그의 여정을 알면 더욱 매료되겠지만, 그렇지 않더라도 자신 있게 추천할 수 있다. (박준우 전문위원)"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "03. 놀이도감"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/84/5ff/imgUrl20261203011709076.jpg"
+    },
+    {
+     "type": "p",
+     "text": "음악가는 자신의 음악을 잘하면 된다. 그 일에 역할이나 책임은 없다. 그런데 놀이도감은 대한민국의 건강한 신(scene)을 생각한다. 동료 음악가들을 위한 작은 연대. 실리카겔의 멤버이자 솔로 뮤지션으로서 그간 경험하고 목도한 것이 동력이 된 듯하다. 구체적인 계획이 있는 것은 아니었지만 그와의 인터뷰에서 어떤 선언이 들렸다. 앞으로 놀이도감은 어떤 행보를 보일까. 물론, 음악가는 자신의 음악을 잘하면 될 일이다. 놀이도감은 이번 앨범 [TRUTHBUSTER] 정교한 사운드를 선보인다. 특히 편곡이 기가 막히다. 듣는 이들의 예상을 요리조리 뒤집는 능력. 그것을 노골적으로 자랑하지 않고 태연하게 혹은 은밀하게 풀어내는 재주가 있다. 놀이도감의 음악은 그래서 재밌다. (변고은 전문위원)"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "04. 강지원 (Kangziwon)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/62/422/imgUrl20261130105749259.jpg"
+    },
+    {
+     "type": "p",
+     "text": "올 상반기에 발표된 강지원 (Kangziwon)의 첫 정규 앨범을 듣고 '근래 이렇게 시작부터 끝까지 자신이 하고 싶었던 음악을 한눈팔지 않고 기세 좋게 담아낸 앨범도 드물었지만, 감각적인 멜로디와 사운드, 스트링 편곡까지 디테일 하나하나 만족스럽지 않은 부분이 없는 앨범도 오랜만이었다'라고 썼었다. 그리고 4개월 뒤 발매된 EP [but be odd now?]를 접하고, 첫 앨범에서 느꼈던 만족이 일회적인 것이 아니었다는 사실이 기뻤다. 강지원 (Kangziwon)의 음악을 분류(해야) 한다면 팝이라고 할 수 있다. 팝이라는 단어가 막연한 대중성이 아니라 자신만의 색깔을 지닌 채 대중을 향하는 지향을 뜻한다면 강지원 (Kangziwon)의 음악이야말로 팝이고, 강지원 (Kangziwon)만의 팝이다. 흔한 인디팝의 유행 속에서 강지원 (Kangziwon)의 음악이 품고 있는 특별함은 쉽게 드러난다. 하지만, 뛰어난 음악적 센스를 자랑하거나 전시하지 않는다. 오히려 소박한 일상의 반짝거리는 감각을 표현하는 쪽에 가깝다. 그래서 특별하고 또 보편적이다. 무엇보다 한 해에 이렇게 완성도 높은 앨범 두 장을 발표한 성실함이 반갑다. 재능과 감각, 거기에 성실함까지 더한 신인이라니. (박정용 전문위원)"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "05. 조월"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/0d/21d/imgUrl20261204100448198.jpg"
+    },
+    {
+     "type": "p",
+     "text": "차별화를 지향하는 인디 안에서도 전통적인 노래 구조를 벗어나는 형식적 실험은 드물다. 조월은 포스트록 경력자답게 집요한 반복과 긴 호흡의 점층을 중심에 놓고 팝의 경험과 구별되는 색다른 음악적 쾌감을 안긴다. 단순히 형식적 특별함만 있는 것은 아니다. 전자음악적인 질감과 손맛 가득한 어쿠스틱 베이스를 한 데 엮는 자유로운 발상, 신비로운 물속 세계 같은 초현실적 분위기와 멜로디도 아름답고 이색적이다. 그가 있어 한국 인디신이 더 다양하고 멋져진 것 같아 고마움을 느낀 한 해였다.\n\n많은 음악 팬들이 올해의 앨범 중 하나로 꼽는 [건강한 사회의 일원] 앨범에 조월이 공동 프로듀서로 참여했다. 특히 인상적이었던 브라스 사용 아이디어를 조월이 제안했다고 한다. 해파처럼 포크, 팝 기반으로 내향적 음악을 만드는 이들에게 흔한 편성이 아니기에 신선했다. 한국 인디 음악 전반을 기준으로도 스트링, 신시사이저만큼 많이 쓰이는 소리가 아니라 멋진 차별화가 되었다. 그의 브라스 아이디어가 아니었다면 '건강한 사회의 일원'은 지금보다는 평범하게 들렸을 것이다. (이대화 전문위원)"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "06. 제4집단"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/7e/a5a/imgUrl20261130105811095.jpg"
+    },
+    {
+     "type": "p",
+     "text": "제4집단이란 이름은 과거에 이미 한 번 호명된 적이 있다. 1970년대 한국 미술계에 전위를 꿈꾸며 등장했던 제4집단은 짧은 기간 강렬한 인상을 남기고 타의에 의해 해체당했다. 그리고 분야는 다르지만 선배들의 이름을 잇는 것으로 정체성을 분명히 한 새로운 제4집단이 등장했다. 새로운 형식의 음악을 꿈꾸며 당대의 사회와 분리되지 않은 예술을 지향하는 이 밴드는 [제4집단 현대정신건강의학보고서]라는 앨범을 통해 현대인의 정신 건강, 즉 압박, 강박, 불안, 우울, 공황, 편집 같은 현대인의 부정적인 감정 상태를 소리로서 표현한다. 프로그레시브 록과 사이키델릭 록, 전자음악을 결합해 만든 독특한 음악은 제4집단의 오랜 고민과 확고한 지향을 통해 완성됐다. 이런 음악이 있음으로써 그래도 한국 대중음악에 다양성이란 표현을 쓸 수 있는 것이다. 비록 11월이 되어서야 한 장의 정규 앨범을 발표했지만, 이 한 장의 앨범이 너무나 강렬해 기꺼이 '올해의 아티스트' 자리에 올린다. (김학선 전문위원)"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "07. NOVASIA"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/cf/d3c/imgUrl20261130105821725.jpg"
+    },
+    {
+     "type": "p",
+     "text": "전통과 퓨전. 국악은 오랫동안 이 두 가지 구분을 중심으로 이야기되어 왔다. 전통을 지키는 음악과 다른 장르와 결합한 음악으로 나누는 것이다. 하지만 장르는 음악을 설명하는 이름인 동시에 음악에 경계를 긋는 일이기도 하다. 경계가 생기면 구분이 시작되고, 구분은 고립을 낳는다. 그리고 고립된 영역 안에서도 새로운 음악은 끊임없이 만들어진다. 이러한 변화가 오랜 시간에 걸쳐 일어나는 곳이 월드뮤직 신(scene)이다. 국악 역시 이런 관점에서 바라볼 수 있는 월드뮤직의 한 부분이다.\n기타를 연주한다고 모두 포크 음악이 되는 것은 아니듯, 국악기를 사용한다고 해서 반드시 국악이라는 장르로 묶어야 하는 것도 아니다. 악기는 음악을 만드는 도구일 뿐, 음악의 경계를 결정하는 기준은 아니기 때문이다.\n내가 올해의 아티스트로 주목하고 싶은 팀은 국악기를 즐겨 사용하지만, 그렇다고 국악이라는 장르 안에 가두기 어려운 신인 NOVASIA다.\n\nNOVASIA는 어쿠스틱하고 에스닉한 감각을 바탕으로 자신들만의 색깔을 담은 전자음악을 선보이는 여성 듀오다. 독특한 스타일링과 신비로운 분위기의 뮤직비디오로도 눈길을 끌었다. 국악을 전공한 두 연주자가 프로듀싱과 연주를 함께 하며 끊임없이 곡을 만들고, 여기저기 무대를 찾아다니며 자신들만의 경력을 쌓아가고 있다.\n'UWEU'는 이들의 데뷔곡이다. 반복적인 멜로디와 가야금의 전자적인 음색이 어우러진다. 작은 클럽 하나를 통째로 어디론가 데려가는 듯한 이들의 음악과 분위기를 처음 접했을 때, 국악이 아직 풀어내지 못한 어떤 감각을 이들이 자신들만의 방식으로 풀어갈 수 있지 않을까 하는 기대를 품었다.\n\n최근에 발표한 '춤추'는 그동안 선보였던 전자음악과는 결이 다른 보컬 곡이다. 서정적인 가사와 멜로디가 중심을 이룬다. 오래된 내레이션에 이어 로우파이하게 가공된 가야금 소리가 어우러져 아련한 사랑의 기억을 떠올리게 한다. 알토 플루트의 대선율은 가냘픈 주선율과 대비되는 묵직하고 남성적인 음색으로 곡에 묘한 긴장감을 더한다. (하림 전문위원)"
+    },
+    {
+     "type": "p",
+     "text": "여러분만의 올해의 아티스트는 누구인가요? 마음에 드는 곡도 있으신지 궁금합니다. 트랙제로는 다음 주에도 재미있는 주제로 찾아오겠습니다!"
+    },
+    {
+     "type": "p",
+     "text": "(정리: 박준우 전문위원)"
+    },
+    {
+     "type": "h",
+     "label": "Playlist",
+     "text": "올해의 아티스트"
     }
    ]
   },
@@ -893,211 +1388,6 @@ export const MAGAZINE = {
    ]
   },
   {
-   "seq": 17408,
-   "date": "2026.12.01",
-   "title": "EXO 새로운 유닛 출격! EXO-KASE 첫 미니 앨범 [Waking Up The City]",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17408",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/d4/a96/imgUrl20261127100247851.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/e9/48e/imgUrl20261127100412146.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "EXO 새로운 유닛 출격! EXO-KASE 첫 미니 앨범 [Waking Up The City]"
-    },
-    {
-     "type": "p",
-     "text": "역대급 '비주얼 퍼포먼스'를 선사할 EXO의 새로운 유닛, EXO-KASE의 첫 번째 미니 앨범 [Waking Up The City]가 드디어 공개되었습니다!\n\nEXO-KASE은 1994년생 동갑내기 카이 (KAI)와 세훈 (SEHUN)이 뭉친 유닛인데요! 팬들 사이에서도 '94즈'라는 애칭으로 불리며 오랜 시간 뜨거운 사랑을 받아온 조합인 만큼, 두 사람이 보여줄 완벽한 케미스트리에 많은 기대가 모였습니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/57/636/imgUrl20261127100429201.jpg"
-    },
-    {
-     "type": "p",
-     "text": "K팝 신에 새로운 감각을 일깨울 첫 미니 앨범 [Waking Up The City]에서는 익숙한 공간의 질서를 뒤흔들 이들의 여유와 포부를 한껏 느낄 수 있는데요. EXO-KASE은 '비주얼 퍼포먼스 유닛'의 정수를 보여줄 댄스곡을 시작으로 아프로비츠, 하우스 기반의 팝, R&B 그리고 네오 소울까지 폭넓은 장르에 도전하며 듣고 보는 재미를 모두 잡았습니다. 여기에, 강렬한 카리스마의 '핫가이' 카이 (KAI)와 시크한 매력의 '쿨가이' 세훈 (SEHUN) 각자의 스타일을 녹여낸 솔로곡까지 수록되며 한층 다채로운 트랙리스트를 완성했죠!\n\n자, 그렇다면 독보적인 시너지로 잠든 도시를 깨울 EXO-KASE의 [Waking Up The City]를 지금 바로 만나볼까요?\n\n*멜론 가족분들에게만 특별히 공개하는 독점 이미지도 준비되어 있으니 끝까지 놓치지 마세요!"
-    },
-    {
-     "type": "h",
-     "label": "Album",
-     "text": "EXO-KASE [Waking Up The City - The 1st Mini Album]"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/21/688/15221688_20261130171218.jpg"
-    },
-    {
-     "type": "p",
-     "text": "타이틀곡 'Waking Up The City'는 거친 디스토션 베이스 리프와 폭발적인 드럼, 힙합 프로덕션이 돋보이는 댄스곡입니다. 스스로 한계를 깨고 자신의 세계를 새롭게 넓혀가겠다는 의지를 도시의 새벽이 깨어나는 모습에 빗대어 표현한 가사는 마치 한 편의 영화를 떠올리게 합니다.\n\nEXO-KASE의 데뷔를 선명히 각인시킬 퍼포먼스 역시 놓칠 수 없죠! 카이 (KAI)와 세훈 (SEHUN)의 압도적인 피지컬을 활용한 카리스마 넘치는 안무는 물론, 케미스트리를 느낄 수 있는 페어 댄스부터 댄스 브레이크까지! 눈을 뗄 수 없는 퍼포먼스가 준비되어 있으니까요. 뮤직비디오와 앞으로 공개될 다양한 무대도 꼭 함께 감상해 보세요!"
-    },
-    {
-     "type": "p",
-     "text": "EXO-KASE의 대체불가한 에너지로 잠든 감각을 깨웠다면, 이제는 관능적인 무드의 'Up & Gone'을 만나볼 차례입니다. 아프로비츠 기반의 댄서블한 그루브가 리듬감을 살리고, 상대를 사로잡은 뒤 한여름 밤의 꿈처럼 사라져 버리는 이야기가 담긴 가사는 짙은 여운을 선사합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/40/299/imgUrl20261127100502397.jpg"
-    },
-    {
-     "type": "p",
-     "text": "분위기는 이어지는 두 곡에서 반전됩니다. 청량한 프로덕션과 리드미컬한 훅이 돋보이는 'Cream'은 서로 다른 이들이 이루는 대비와 조화를 '아인슈페너'에 비유해 듣는 재미를 더했고요. 아르페지오 신스와 감각적인 드럼이 어우러진 R&B 장르의 '1 of them ones'는 사랑에 온전히 빠져든 화자의 솔직한 감정을 부드럽게 풀어냈습니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/70/2eb/imgUrl20261127100512423.jpg"
-    },
-    {
-     "type": "p",
-     "text": "이제, 분위기부터 장르까지 상반된 매력을 담은 솔로곡이 나란히 등장합니다. 카이 (KAI)의 '핫'하고 도발적인 매력이 돋보이는 'Dirty On Me'는 다크한 무드의 R&B 곡으로, 서로를 향한 끌림 속에서 밀고 당기는 두 사람의 아슬아슬한 모습을 그려냈고요. 세훈 (SEHUN)의 '쿨'하고 힙한 에너지를 담은 'Everybody Move'는 여유로운 랩 플로우를 통해 복잡한 생각과 고민은 내려두고 지금 이 순간을 즐기자는 자유로운 메시지를 전합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/4e/787/imgUrl20261127100522819.jpg"
-    },
-    {
-     "type": "p",
-     "text": "마지막 트랙 'Wonder'는 그루비한 드럼과 소울풀한 코드 진행 위로 편안하면서도 리듬감 있는 보컬이 흐르는 네오 소울 곡입니다. 상대를 향한 호감과 궁금증이 느껴지는 애정 어린 질문들이 가사 곳곳에 녹아들며 앨범의 끝을 기분 좋게 장식하죠!"
-    },
-    {
-     "type": "h",
-     "label": "Spotlight Interview",
-     "text": "EXO-KASE의 스포트라이트 인터뷰"
-    },
-    {
-     "type": "p",
-     "text": "EXO-KASE이 전하는 [Waking Up The City]의 Spotlight 순간들, 영상에서 확인해 보세요!"
-    },
-    {
-     "type": "h",
-     "label": "Q.",
-     "text": "유닛 결성부터 [Waking Up The City] 앨범 준비까지, 가장 Spotlight 하고 싶은 순간이 있다면?"
-    },
-    {
-     "type": "p",
-     "text": "카이 (KAI): 곡 선정부터 뮤직비디오 촬영까지, 콘서트를 포함한 많은 스케줄을 겸하면서 했어요. 바쁜 일정 속에서도 많은 회의를 통해 준비했던 게 기억나는데요. 그중에서도 가장 Spotlight를 비춰주고 싶은 건 '뮤직비디오에서 춤췄을 때'가 아닌가 싶습니다!"
-    },
-    {
-     "type": "h",
-     "label": "Q.",
-     "text": "서로에 대해 누구보다 잘 아는 94즈! 상대방의 가장 핫하고 쿨한 매력을 Spotlight 해본다면?"
-    },
-    {
-     "type": "p",
-     "text": "세훈 (SEHUN): 사실 많은 EXO-L 분들이 저희에게 차갑고 뜨거운 매력이 있다고 말씀해 주셔서 저도 찾아봤는데요. '뭐가 있을까?' 생각하다가도 무대 영상을 보면 그런 느낌이 진짜로 있는 것 같더라고요. 그래서 저희의 매력이 이번 앨범을 통해 여러분에게 더 다가가기를 기대해 보겠습니다. 많이 사랑해 주세요!"
-    },
-    {
-     "type": "p",
-     "text": "이 외에도 타이틀곡 'Waking Up The City'의 안무 포인트와 EXO-KASE의 케미스트리를 엿볼 수 있는 이야기들이 준비되어 있으니, 인터뷰 영상을 끝까지 확인해 주세요!"
-    },
-    {
-     "type": "h",
-     "label": "Music Wave",
-     "text": "EXO-KASE과 이야기 나누고 싶다면?"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/4c/ac2/imgUrl20261127100614984.jpg"
-    },
-    {
-     "type": "p",
-     "text": "🩶 12월 1일 화요일 18시 30분! EXO-KASE과 [Waking Up The City] 함께 들어요!\n\n[Waking Up The City] 발매를 기념하여, EXO-KASE이 특별한 시간을 준비했습니다. 멜론 뮤직웨이브에서 EXO-KASE과 실시간으로 이야기 나누고, EXO-L에게 보내는 음성 메시지와 함께 사인 폴라로이드 당첨의 기회도 놓치지 마세요!"
-    },
-    {
-     "type": "h",
-     "label": "Exclusive Photo",
-     "text": "Wild waking up the city"
-    },
-    {
-     "type": "p",
-     "text": "새로운 감각을 일깨울 EXO-KASE의 상반되는 에너지를 독점 이미지와 함께 만나 보세요!"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#카이 (KAI)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/76/7f6/imgUrl20261127100638056.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/e3/acd/imgUrl20261127100644247.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/3f/14f/imgUrl20261127100654626.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/f9/d38/imgUrl20261127100659759.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#세훈 (SEHUN)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/fe/ec1/imgUrl20261127100710145.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/19/50e/imgUrl20261127100715429.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/fe/7ad/imgUrl20261127100721511.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/fc/df0/imgUrl20261127100727356.jpg"
-    },
-    {
-     "type": "p",
-     "text": "*더 많은 이미지가 보고 싶으시다면, EXO-KASE 아티스트 채널 포토/스토리 탭을 확인해 주세요!"
-    },
-    {
-     "type": "h",
-     "label": "From EXO-KASE",
-     "text": "To Melon"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#카이 (KAI)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/af/b77/imgUrl20261127100741920.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/f6/dc1/imgUrl20261127100747500.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#세훈 (SEHUN)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/52/c97/imgUrl20261127100753201.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/24/bc4/imgUrl20261127100758699.jpg"
-    },
-    {
-     "type": "p",
-     "text": "EXO-KASE으로서 '핫가이' 카이 (KAI)와 '쿨가이' 세훈 (SEHUN)이 선보일 익숙하면서도 새로운 케미스트리 많은 기대 부탁드리고요! 우리의 일상을 단숨에 뒤흔들 [Waking Up The City]와 함께 에너지 넘치는 하루 보내시길 바랍니다🔥"
-    }
-   ]
-  },
-  {
    "seq": 17425,
    "date": "2026.11.30",
    "title": "온갖 장르가 선사하는 도파민 파티. 'GTA 6' OST",
@@ -1241,150 +1531,6 @@ export const MAGAZINE = {
     {
      "type": "p",
      "text": "물론 게임에 흐르는 레트로 무드에는 Justice의 공만 있지는 않습니다. 여전히 우리 시대에 함께 호흡하는 전설, The Rolling Stones의 기타리스트 Keith Richards가 연주하는 찐득한 블루스 트랙 'Bright Lights, Big City'도 있으며, 퓨전 재즈 필을 한껏 담은, 각 세대의 재즈 뮤지션 Stanley Clarke, Yussef Dayes, Robert Glasper의 협업곡 'Overtown Lights' 역시 귀합니다. 게임 음악에 이들이 모였다는 게 놀라울 정도네요."
-    }
-   ]
-  },
-  {
-   "seq": 17406,
-   "date": "2026.11.30",
-   "title": "태연 (TAEYEON)의 목소리로 특별해지는 순간, 정규 4집 [Unspecial]",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17406",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/b8/b33/imgUrl20261124111828810.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/ee/67e/imgUrl20261124111943641.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "태연 (TAEYEON)의 목소리로 특별해지는 순간, 정규 4집 [Unspecial]"
-    },
-    {
-     "type": "p",
-     "text": "'믿고 듣는 보컬리스트' 태연 (TAEYEON)이 정규 4집 [Unspecial]로 돌아왔습니다!\n\n정규 4집 [Unspecial]은 넘쳐나는 것들과 익숙함 속에서 특별한 순간들을 찾아가는 과정을 기록한 앨범인데요. 거창한 메시지 대신 담백하게 풀어낸 일상적이고 개인적인 고백들이 태연 (TAEYEON)만의 섬세한 표현력과 만나, 각자의 이야기로 스며들며 무감각했던 일상의 해상도를 높여줄 예정입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/74/66f/imgUrl20261124111952624.jpg"
-    },
-    {
-     "type": "p",
-     "text": "이번 앨범에는 감미롭고 세밀한 멜로디가 돋보이는 R&B 타이틀곡 'Unspecial'을 비롯해 총 12곡이 수록되었는데요. 세련된 무드의 House Pop, 모던한 감각의 PopSoul, 편안하게 듣기 좋은 Bedroom Pop, 그리고 깊은 여운을 남기는 Alternative R&B까지 다채로운 장르를 통해 현재 태연 (TAEYEON)이 지닌 음악적 색채와 깊어진 감성을 오롯이 담아냈다고 합니다.\n\n뿐만 아니라, 앞서 공개된 'The Unspecial' 트레일러를 통해 태연 (TAEYEON)만의 서정적인 정서를 섬세하게 그려내기도 했는데요!"
-    },
-    {
-     "type": "p",
-     "text": "'누구에게나 시작은 있다. 끝도 마찬가지일까'\n\n태연 (TAEYEON)의 차분한 내레이션으로 시작된 영상에는 돌을 별이라 부르던 순수한 시절부터 모든 것이 익숙해진 현재까지의 기록이 담겼습니다. 시간의 흐름을 따라 달라지는 마음을 감각적인 비주얼로 담아내며 앨범에 대한 기대감을 한층 끌어올렸죠.\n\n그럼, 무심코 흘려보내던 평범한 순간들을 특별하게 물들일 태연 (TAEYEON)의 정규 4집 [Unspecial]\n그 깊고 진솔한 이야기 속으로 함께 들어가 볼까요?\n\n*멜론 가족분들에게만 특별히 공개하는 독점 이미지도 준비되어 있으니 끝까지 놓치지 마세요!"
-    },
-    {
-     "type": "h",
-     "label": "Album",
-     "text": "태연 (TAEYEON) [Unspecial - The 4th Album]"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/14/061/15214061_20261127143922.jpg"
-    },
-    {
-     "type": "p",
-     "text": "앨범의 포문을 여는 타이틀곡 'Unspecial'은 감미로운 기타 선율과 섬세한 멜로디가 어우러진 R&B 곡입니다. 익숙해진 일상 속 옅어진 설렘과 권태를 마주하는 순간을 노래하며, 태연 (TAEYEON)의 깊이 있는 보컬이 곡의 쓸쓸한 정서를 더욱 선명하게 그려냅니다."
-    },
-    {
-     "type": "p",
-     "text": "묵직한 드럼과 편안한 기타가 장난스러운 분위기를 내는 'In My Head'는 좋아하는 마음을 숨긴 채 태연한 척 연기하는 모습을 귀엽게 풀어낸 곡입니다. 소울풀한 코드 진행을 기반으로 모던하게 이어지는 'No Rules'에서는 완벽함을 강요하는 규칙에서 벗어나 자유를 즐기겠다는 다짐을 담아냈죠.\n\n이어서 경쾌한 드럼과 부드러운 신스, 로맨틱한 멜로디가 귀를 사로잡는 'Only Lover'에서는 사랑하는 이에게 특별한 존재가 되고 싶은 마음을 달콤한 목소리로 풀어내 사랑스러움을 보여주고요. 안정감 있는 드럼과 따뜻한 기타 연주로 공간감을 채운 R&B 팝 곡 'Floating'을 통해, 보이지 않아도 일상을 지탱해 주는 사랑의 소중함을 노래합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/86/835/imgUrl20261124112037165.jpg"
-    },
-    {
-     "type": "p",
-     "text": "묵직한 베이스와 보컬 하모니가 세련된 조화를 이루는 'Taxi'에서는 우연히 마주한 비현실적 존재를 통해 내면의 환상을 직면하는 순간이 펼쳐집니다. 이어서 Lo-fi 한 질감에 메탈릭한 색채를 더한 얼터너티브 팝 'WDYLM'은 있는 그대로의 나를 사랑해 주는 상대를 통해 스스로를 사랑하는 법을 배워가는 과정을 노래한 곡이죠.\n\n따뜻한 악기들이 차곡차곡 쌓여 여운을 남기는 R&B 곡 'Toothache'의 가사에는 아픔마저 익숙해져 이별을 미루는 아이러니가 치통에 빗대어 표현되어 있습니다. 힘 있는 드럼과 경쾌한 기타가 어우러진 'Cheers'는 잡을 수 없는 가능성을 아쉬워하기보다 지금 함께하는 현재를 축복하자고 외치는 연인의 이야기를 들려주고요. 이어지는 팝 발라드 'Hear Me Out'에서는 호소력 짙은 피아노와 강한 킥 드럼 위로 태연 (TAEYEON)의 폭발적인 가창력이 터져 나오며 오랫동안 삼켜온 진심을 뒤늦게 전합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/61/8b8/imgUrl20261124112049455.jpg"
-    },
-    {
-     "type": "p",
-     "text": "어쿠스틱 기타가 중심이 되는 미디엄 템포 R&B 곡 'Parachute'에는 나를 잃지 않기 위해 선택하는 이별이 낙하산에 비유되어 있고요. 대미를 장식하는 업템포 Synth Pop 'Nobody's Baby'는 속도감 있는 신스 베이스와 태연 (TAEYEON)의 보컬이 쾌감을 선사하는 곡으로, 누구의 것도 아닌 온전한 나 자신으로 자유롭게 나아가겠다는 의지가 돋보입니다."
-    },
-    {
-     "type": "h",
-     "label": "Spotlight",
-     "text": "태연 (TAEYEON)의 스포트라이트 인터뷰"
-    },
-    {
-     "type": "p",
-     "text": "태연 (TAEYEON)이 전하는 정규 4집 [Unspecial]의 Spotlight 순간들, 영상에서 확인해 보세요!"
-    },
-    {
-     "type": "h",
-     "label": "Q.",
-     "text": "타이틀곡 'Unspecial'에서 가장 Spotlight 하고 싶은 Verse가 있다면?"
-    },
-    {
-     "type": "p",
-     "text": "태연 (TAEYEON): 첫 소절입니다.\n\n'잘 자 그 말에\n\n달리 붙일 말이 없대\n\n요즘따라 적당해진\n\n대화와 최소한의 안부'"
-    },
-    {
-     "type": "h",
-     "label": "Q.",
-     "text": "이번 앨범에서 가장 Spotlight 하고 싶은 수록곡은?"
-    },
-    {
-     "type": "p",
-     "text": "태연 (TAEYEON): 전곡 다 애착이 가요. 지금의 무드와, 제가 현재 좋아하는 스타일의 곡들을 모두 담은 앨범이기 때문에 모든 곡을 Spotlight 하고 싶습니다."
-    },
-    {
-     "type": "p",
-     "text": "이 외에도 리스너들의 일상을 Special하게 만들어 줄 태연 (TAEYEON)의 꿀팁이 궁금하다면, 인터뷰 영상을 끝까지 확인해 주세요!"
-    },
-    {
-     "type": "h",
-     "label": "Exclusive Photo",
-     "text": "TAEYEON's Special Moment"
-    },
-    {
-     "type": "p",
-     "text": "언제나 Special한 태연 (TAEYEON)의 독점 이미지를 만나보세요!"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/db/d27/imgUrl20261124112258585.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/77/cda/imgUrl20261124112303373.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/95/b72/imgUrl20261124112308570.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/f8/200/imgUrl20261124112312946.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/2b/898/imgUrl20261124112317854.jpg"
-    },
-    {
-     "type": "h",
-     "label": "From 태연 (TAEYEON)",
-     "text": "To Melon"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/c5/92f/imgUrl20261124112328129.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/11/d0/278/imgUrl20261124112332617.jpg"
-    },
-    {
-     "type": "p",
-     "text": "익숙함 속에서 특별한 순간들을 찾는 과정을 기록한 태연 (TAEYEON)의 정규 4집 [Unspecial]\n\n담백한 고백과 깊어진 감성이 고스란히 담긴 이번 앨범도 많이 사랑해 주시고요! 무심코 지나쳤던 평범한 하루들이 태연 (TAEYEON)의 음악과 함께 더욱 특별하게 빛나길 바랍니다. ♥️"
     }
    ]
   },
@@ -1597,84 +1743,6 @@ export const MAGAZINE = {
     {
      "type": "p",
      "text": "방탄소년단이 보이콧하며 국내에도 잘 알려진 아시안 팝 퍼포머 부문. 그럼에도 불구하고 강행되어 이번이 첫 시상을 치를 예정인데요. 해당 부문에 오른 K-Pop 그룹은 스타쉽의 선후배 그룹인 IVE (아이브)와 KiiiKiii (키키)였습니다. 각각 'BANG BANG'과 '404 (New Era)'로 후보에 올랐네요.\n\n외에도 제이팝 아티스트 LiSA의 'YES', 메탈 장르를 들려주는 일본의 아이돌 BABYMETAL이 미국 밴드 Polyphia의 참여로 함께한 'Sunset Kiss', 필리핀 보이그룹 SB19의 'VISA'와 같은 국가의 걸그룹 BINI의 'Unang Kilig'이 후보에 올랐습니다. 생소한 이름들이 많다면 아래 링크를 통해 만나 보시기 바랍니다."
-    }
-   ]
-  },
-  {
-   "seq": 17403,
-   "date": "2026.11.26",
-   "title": "BIGBANG (빅뱅) '기립 (GiiiRIP)' 발매 기념 멜론 매거진",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17403",
-   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/52/de6/202611231149471907.png/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "BIGBANG (빅뱅) '기립 (GiiiRIP)' 발매 기념 멜론 매거진"
-    },
-    {
-     "type": "p",
-     "text": "멜론 가족 여러분, 안녕하세요!\nCOSMOS를 향한 음악적 여정을 새롭게 이어가고 있는 BIGBANG (빅뱅), 그리고 모두를 또 한 번 놀라게 한 디지털 싱글 '기립 (GiiiRIP)'. 그 특별한 이야기를 지금 바로 멜론 매거진에서 만나보세요."
-    },
-    {
-     "type": "h",
-     "label": "Single",
-     "text": "BIGBANG (빅뱅) Digital Single '기립 (GiiiRIP)'"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/63/8fd/202611241439453584.jpg"
-    },
-    {
-     "type": "p",
-     "text": "독보적인 아우라로 전 세계를 뒤흔드는 BIGBANG (빅뱅). 과감한 시도를 거듭하며 폭발적인 반향을 일으켜 온 이들은 현재에 안주하지 않고 더 큰 우주를 향해 거침없이 나아간다. 각자의 음악 세계를 확장해 나간 세 사람은 다시 하나로 모여, 한층 완벽해진 호흡과 음악을 향한 변함없는 열정을 보여준다. 새로운 트랙 '기립 (GiiiRIP)'은 이들의 존재감을 넘어 압도적인 영향력을 증명한다.\n\nBIGBANG (빅뱅)은 등장하는 순간마다 자연스럽게 펼쳐지는 광경과 어김없이 쏟아지는 반응을 자신감 넘치는 시선으로 바라보며, 이를 한층 더 대담하게 재해석한다. 스스로를 설명하거나 증명하지 않아도 되는 이들에게 기립은 특별한 상황이 아닌, 존재만으로도 자연스레 일어나는 현상이다.\n\n더욱 거대한 차원을 향해 나아가는 BIGBANG (빅뱅) 앞에 펼쳐질 '기립 (GiiiRIP)'. 새로움을 창조하는 여정 속에 혼돈이 가득할지라도, 그마저도 자신만의 우주로 만들어내며 더 거대한 파장을 제시한다."
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/151/85/441/15185441_20261120095643.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "TRACKLIST"
-    },
-    {
-     "type": "p",
-     "text": "1. 기립 (GiiiRIP)\nLyrics by G-DRAGON, TEDDY, TAEYANG, Alexander Tidebrink, Dan Dare, Chad Hugo, Pharrell Williams\nComposed by G-DRAGON, TEDDY, Jumpa, Alexander Tidebrink, Dan Dare, Chad Hugo, Pharrell Williams\nArranged by Jumpa, Alexander Tidebrink, Mondee, Dan Dare, TEDDY\n\n'GiiiRIP' contains interpolations from 'Milkshake' written by C. Hugo and Pharrell Williams. Published by Universal Music – Careers (BMI), EMI Blackwood Music Inc. (BMI), and Waters of Nazareth Publishing (GMR).\n\n타격감 있는 비트와 강렬한 신스 사운드 위로 자신을 향한 확신의 메시지를 전하는 '기립 (GiiiRIP)'. 직관적인 리듬과 반복적인 훅이 강한 중독성을 자아내는 트랙이다. 하이톤의 리드미컬한 멜로디와 무게감 있는 저음 파트의 대비가 긴장감을 고조시키고, 폭발적인 에너지의 드롭 훅으로 이어져 곡의 입체적인 매력을 완성한다.\n\n지금까지 걸어온 독보적인 행보부터 현재의 위상, 무대에서의 압도적인 존재감까지 아우르는 '기립 (GiiiRIP)'은 한계를 초월한 이들 앞에 변함없이 이어질 기립의 순간들을 예고한다."
-    },
-    {
-     "type": "h",
-     "label": "Exclusive Photo",
-     "text": "'기립 (GiiiRIP)' 멜론 독점 포토"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/37/471/202611251520414728.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/dd/db0/20261125152045885.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/5c/f09/202611251520493138.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/81/079/202611251520531644.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/67/ba9/202611251520568283.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/11/58/4af/202611251521001283.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Official MV",
-     "text": "BIGBANG (빅뱅) '기립 (GiiiRIP)'"
     }
    ]
   }
