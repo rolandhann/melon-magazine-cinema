@@ -1,7 +1,234 @@
 // fetch_magazine.py 가 자동으로 만든 파일입니다. 직접 고치지 말고 스크립트를 다시 실행하세요.
 export const MAGAZINE = {
- "fetchedAt": "2026-12-10 10:17",
+ "fetchedAt": "2026-12-11 11:30",
  "articles": [
+  {
+   "seq": 17441,
+   "date": "2026.12.11",
+   "title": "tripleS (트리플에스) Aura 'Dream Drip' M/V 촬영 현장",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17441",
+   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/15/aaa/202612101033358908.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "tripleS (트리플에스) Aura 'Dream Drip' M/V 촬영 현장"
+    },
+    {
+     "type": "p",
+     "text": "안녕하세요, 멜론 가족 여러분! tripleS (트리플에스) Aura 'Dream Drip'의 M/V 촬영 현장을 소개합니다!"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "tripleS (트리플에스) Aura 'Dream Drip'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/153/59/867/15359867_20261210160726.jpg"
+    },
+    {
+     "type": "p",
+     "text": "tripleS (트리플에스)의 최초 발라드 유닛 Aria에 이은 두번째 발라드 유닛 Aura가 싱글 'Dream Drip'을 공개한다.\n\ntripleS (트리플에스) Aura는 이번에도 팬들의 투표로 완성된 윤서연, 주빈, 박시온, 서아로 구성되어 이미 월드투어 'Andless'에서 싱글 'Dream Drip'을 선공개하며 팬들의 호평을 받았다.\n\n따스함이 필요한 이 겨울. tripleS (트리플에스) Aura의 발라드 곡으로 따뜻한 온기가 전해지길 바라며."
+    },
+    {
+     "type": "h",
+     "label": "Official Photo",
+     "text": "tripleS (트리플에스) Aura 'Dream Drip'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e3/c48/202612081827553015.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/27/a7a/20261208182803622.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/06/4fd/202612101010421466.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/10/ca0/202612081828105553.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/17/c5f/202612081828152296.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/9c/8b5/202612081828202805.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/97/e07/20261208182823811.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/5a/d2d/202612081828272158.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/fd/778/202612081828313561.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/4b/c54/202612081828359992.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Official MV",
+     "text": "tripleS (트리플에스) Aura 'Dream Drip'"
+    },
+    {
+     "type": "h",
+     "label": "Story",
+     "text": "tripleS (트리플에스) Aura 'Dream Drip' M/V 촬영 현장"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/8b/809/202612081828585069.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/35/284/202612081829029018.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/fd/0df/202612081829085718.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e0/b79/202612081829138148.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/9b/478/202612081829207050.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/ce/815/202612081829233114.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/86/842/202612081829276808.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/13/8bd/202612081829319915.jpg"
+    },
+    {
+     "type": "h",
+     "label": "From tripleS (트리플에스) Aura",
+     "text": "To Melon"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/db/f55/202612081829357173.jpg"
+    }
+   ]
+  },
+  {
+   "seq": 17430,
+   "date": "2026.12.11",
+   "title": "연말 약속은 이 플레이리스트와 함께!😎🎄",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17430",
+   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/2d/16c/202612080923377241.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "연말 약속은 이 플레이리스트와 함께!😎🎄"
+    },
+    {
+     "type": "p",
+     "text": "한 해를 마무리하는 시간이 눈 깜짝할 새 찾아왔습니다. 고생했다며 서로를 격려하고, 오랜만에 얼굴 한번 보자며 약속이 하나둘 늘어나는 시기죠. 캐롤부터 재즈, 힙합, R&B, 댄스까지. 소중한 사람들과 보내는 연말을 더욱 특별하게 만들어 줄 플레이리스트를 소개합니다. 멜론이 추천하는 음악과 함께 추억으로 반짝이는 연말 보내세요!🎄"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🪞설레는 외출 준비 중 텐션 충전"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/84/605/202612080924159833.jpg"
+    },
+    {
+     "type": "p",
+     "text": "막상 외출하기 귀찮아 침대에서 뒹굴뒹굴하다가도 이 플레이리스트를 재생하는 순간, 어느새 벌떡 일어나게 될지도 몰라요. 산타가 초인종을 누를 것만 같은 흥겨운 음악에 절로 몸이 들썩이죠. 말끔히 씻고 좋아하는 옷을 골라 입은 뒤, 향긋한 향수까지 칙 뿌려주면 외출 준비 완료. 거울 앞에 선 한껏 꾸민 내 모습에 마음은 더 들뜨고, 신나는 음악에 발걸음마저 경쾌해집니다. 왠지 오늘은 좋은 일이 생길 것만 같지 않나요?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "👣새하얀 거리에 새겨지는 힙한 발자국"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/ff/07a/202612080924493413.jpg"
+    },
+    {
+     "type": "p",
+     "text": "알록달록 물들었던 단풍이 모두 떨어져서일까요? 겨울날의 거리는 눈이 내리지 않아도 새하얗게 느껴질 때가 있습니다. 조금 쓸쓸해 보인다면 국내 힙합·R&B 트랙을 모아둔 플레이리스트를 재생해 보세요. 휑하게 느껴졌던 거리도 어느새 몽글몽글한 분위기로 물들 테니까요. 힙한 리듬을 타고 걷다 보면 어느새 약속 장소에 도착해 있을 거예요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "☕핫초코 홀짝이며 듣는 겨울 재즈"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e4/67b/202612080925195179.jpg"
+    },
+    {
+     "type": "p",
+     "text": "서둘러 추위를 피해 카페 문을 열면, 짤랑이는 종소리와 함께 훈훈한 온기가 시린 몸과 마음을 포근하게 감싸줍니다. 따뜻한 음료를 홀짝이며 창밖을 바라볼 때 잔잔한 BGM이 곁들여진다면 더할 나위 없겠죠? 이럴 땐 듣기만 해도 달콤하고 따스해지는 재즈 플레이리스트가 제격입니다. 소중한 사람과 한 쪽씩 이어폰을 나눠 끼고 말없이 음악을 감상하며 낭만적인 시간을 보내도 좋아요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🌃반짝이는 도시의 밤을 달리며"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/46/b6d/202612080925424270.jpg"
+    },
+    {
+     "type": "p",
+     "text": "오후 6시만 되어도 어느새 어둑어둑해지는 겨울. 하지만 도시는 잠들지 않고 저마다의 불빛으로 반짝입니다. 화려한 야경은 드라이브할 때 더욱 아름답게 느껴지곤 하는데요. 차분한 겨울밤의 드라이브에 어울리는 감성 힙합·R&B 노래들로 플레이리스트를 꾸렸으니, 창밖 풍경을 감상하며 함께 흥얼거려 보세요. 수채화처럼 번지는 도시의 불빛과 달빛이 내려앉은 물결, 그 풍경에 자연스레 스며든 나 자신까지 한 폭의 그림처럼 완성되죠."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🪩파티 분위기 끌어올릴 팝"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/d5/998/202612080926176547.jpg"
+    },
+    {
+     "type": "p",
+     "text": "친한 친구들과 연말 파티를 위해 모였다면 음악부터 틀어야죠. 선곡은 이 플레이리스트 하나로 충분합니다. 시끌벅적하게 농담을 주고받거나, 갑자기 리듬을 타며 춤을 추거나, 함께 먹을 요리를 준비할 때도 흥을 돋워줄 팝송을 가득 담았거든요. 익숙한 멜로디가 흘러나오면 절로 따라 부르게 되고, 어느새 방 안은 웃음소리와 음악으로 가득해집니다. 이날만큼은 어릴 때처럼 시간 가는 줄 모르고 신나게 놀기로 해요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🥂음악과 함께 깊어지는 이야기"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/20/421/202612080926446221.jpg"
+    },
+    {
+     "type": "p",
+     "text": "어느덧 하루가 저물 무렵, 한껏 높였던 볼륨을 낮추고 조금은 느긋한 음악으로 분위기를 전환해요. 너무 신나지도, 그렇다고 지나치게 진지하지도 않은 음악이 공간을 감각적으로 채워주죠. 곡의 그루브에 천천히 젖어 들 때쯤이면 그동안 나누지 못했던 진솔한 이야기들이 하나둘 흘러나옵니다. 별것 아닌 농담에 함께 웃다가도 문득 진지한 속마음을 털어놓게 되는 시간. 잔을 기울이며 좋아하는 사람들과 오래도록 기억에 남을 밤을 만들어 보세요."
+    },
+    {
+     "type": "p",
+     "text": "연말에는 평소보다 유난히 시간이 빠르게 흐르는 듯합니다. 미뤄뒀던 약속들로 달력을 채우고, 반가운 얼굴들과 웃고 떠들다 보면 하루가 금세 지나가곤 하죠. 그 순간마다 멜론 플레이리스트와 함께한다면 짧고 평범한 순간도 오래 기억에 남을 것 같은데요. 여러분의 연말을 아름답게 장식할 노래는 무엇인가요? 나만의 연말 음악이 있다면 댓글로 소개해 주세요!😎🎄"
+    }
+   ]
+  },
   {
    "seq": 17440,
    "date": "2026.12.10",
@@ -1581,208 +1808,6 @@ export const MAGAZINE = {
     {
      "type": "p",
      "text": "최고와 최고가 만나 만들어가는 컬래버레이션, 앞으로도 계속될 SM CLASSICS와 서울시립교향악단의 프로젝트 많은 기대 부탁드립니다♥️"
-    }
-   ]
-  },
-  {
-   "seq": 17429,
-   "date": "2026.12.04",
-   "title": "윈터 이즈 커밍! 겨울을 반기는 플레이리스트☃️💿",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17429",
-   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/d0/4dd/202612021427294847.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "윈터 이즈 커밍! 겨울을 반기는 플레이리스트☃️💿"
-    },
-    {
-     "type": "p",
-     "text": "12월, 어느덧 한 해의 끝자락에 다다랐습니다. 제법 시린 바람에 두꺼운 외투를 여미게 되는 날씨가 앞으로 이어질 텐데요. 도톰한 이불을 꺼내고 난방기기도 재정비하며 월동 준비를 마쳤다면, 이제 음악으로 겨울을 맞이할 차례죠. 추운 계절이면 어김없이 생각나는 겨울 스테디송부터 낭만적인 시즌 K팝까지. 겨울이 왔음을 온몸으로 느끼게 해 줄 플레이리스트를 준비했어요. 멜론이 추천하는 음악과 함께 설레는 겨울을 시작해 보세요💿"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "☃️겨울을 기다리며 아껴둔 멜로디"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/5d/191/20261202131420922.jpg"
-    },
-    {
-     "type": "p",
-     "text": "고소한 냄새로 발길을 붙잡는 붕어빵과 군고구마처럼 추운 계절에 더욱 소중하게 느껴지는 것들이 있죠. 반짝 누릴 수 있는 소소한 즐거움을 손꼽아 기다리며 봄, 여름, 가을부터 설레는 마음으로 동전을 모으곤 합니다. 비슷한 마음으로 차곡차곡 모아 아껴온 팝을 소개할게요. 포근하고 잔잔한 선율과 기분 좋게 흐르는 리듬. 겨울이 오면 꺼내 들으려 꾸렸으니, 소중한 사람과 함께 감상해요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "🍵따뜻한 목소리에 한기가 사르르"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/69/bee/202612021303074715.jpg"
-    },
-    {
-     "type": "p",
-     "text": "손끝에 스치는 공기마저 차갑고, 숨을 내쉴 땐 하얀 입김이 피어나는 겨울. 추위에 몸도 마음도 괜스레 움츠러들기 마련입니다. 깊게 스민 겨울의 한기를 포근한 목소리로 녹여보는 건 어떨까요? 따뜻한 라테 한 잔을 마시는 듯한 감미로운 노래를 듣다 보면 어느새 마음 한구석까지 온기가 차오를 거예요. 버스 안에서, 카페에 앉아서, 혹은 가벼운 산책을 즐길 때 편안하게 감상하기 좋은 국내 아티스트들의 곡을 모아봤어요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "❄️코끝이 찡, 듣는 겨울"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/19/f84/20261202130330132.jpg"
-    },
-    {
-     "type": "p",
-     "text": "겨울만의 차가움을 사랑한다면, 이 플레이리스트를 재생해요. 따뜻한 실내를 벗어나 문을 여는 찰나, 훅 끼쳐오는 겨울 향기를 닮았습니다. 시리지만 청명한 공기, 털모자와 목도리 사이 빼꼼 나온 두 뺨에 닿는 차가운 바람이 그대로 느껴질 팝 트랙을 준비했죠. 거리를 거닐며 듣다 보면 어느새 코끝이 찡해지는 겨울의 맛을 제대로 만끽할 수 있을 거예요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "🧣겨울이 살포시 내려앉은 K팝"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e3/f27/202612021312239104.jpg"
-    },
-    {
-     "type": "p",
-     "text": "아이돌 음악을 즐겨 듣는다면 그냥 지나치기 아쉬운 플레이리스트예요. 익숙한 타이틀곡 뒤에 숨겨진 수록곡 중에도 차가운 계절의 분위기를 담아낸 보석 같은 음악들이 있거든요. 외출을 준비하며 가볍게 틀어두거나, 창밖 풍경을 바라보며 드라이브를 즐길 때 잘 어울립니다. 발라드, 얼터너티브 R&B, 미디엄 템포 등 장르도 다채로우니 취향 따라 골라 듣는 재미도 쏠쏠하죠."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "🗻음악 타고 도착한 눈 내린 일본"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/58/d7c/202612021304385300.jpg"
-    },
-    {
-     "type": "p",
-     "text": "창밖으로 흩날리는 눈송이를 바라보며 J팝을 감상하다 보면, 익숙한 풍경은 어느새 눈이 소복이 쌓인 일본으로 느껴질지도 몰라요. 한 번쯤 들어봤을 익숙한 멜로디부터 한국에서 리메이크되어 사랑받았던 원곡, 반가운 우리나라 아티스트의 일본어 곡까지. 추운 계절과 유난히 잘 어울리는 노래들을 한데 모았습니다. 햇빛 받은 눈처럼 찬란한 사운드를 따라가며 나만의 작은 겨울 여행을 시작해 보는 건 어떠세요?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "🕯️추억은 노래에 실려 두둥실"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/a0/421/202612021305025641.jpg"
-    },
-    {
-     "type": "p",
-     "text": "'함께 있단 이유로 행복했었던~', '난 네가 좋은 걸 Love you forever~'. 가사 한 소절만 봐도 노래가 바로 떠오르는 K-캐럴이죠? 매년 겨울이면 거리 곳곳에 울려 퍼지던 노래들이 어느덧 세상에 나온 지 20년이 훌쩍 넘었다고 해요. 마지막으로 소개할 플레이리스트에는 90년대부터 2010년대 초반, 우리의 겨울을 수놓았던 추억의 노래들을 모았어요. 익숙한 멜로디에 귀를 기울이며 잠시 그 시절로 돌아가 보세요. 그날의 풍경, 감정, 어렴풋한 계절의 온도까지. 잊고 있던 기억 하나가 살며시 미소를 데려올지도 모르죠."
-    },
-    {
-     "type": "p",
-     "text": "지금을 온전히 즐기는 것만큼 행복한 일이 또 있을까요? 본격적인 겨울이 시작되는 이 시점, 멜론이 추천하는 플레이리스트와 함께 차가운 바람마저 겨울만의 낭만으로 느껴보세요. 여러분에게 겨울 하면 가장 먼저 떠오르는 노래는 무엇인가요? 함께 나누고 싶은 곡이 있다면 댓글로 살며시 들려주세요☃️💿"
-    }
-   ]
-  },
-  {
-   "seq": 17428,
-   "date": "2026.12.04",
-   "title": "Mark Lee (마크리) Studio Album [WINDMILL] 자켓 현장 비하인드",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17428",
-   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/2d/403/202612021417506100.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "Mark Lee (마크리) Studio Album [WINDMILL] 자켓 현장 비하인드"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e1/ce7/imgUrl20261202100123620.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Album",
-     "text": "Mark Lee (마크리) Studio Album [WINDMILL]"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/33/133/15233133_20261202162428.jpg"
-    },
-    {
-     "type": "p",
-     "text": "바람은 눈에 보이지 않지만, 다른 것을 움직이게 함으로써 그 존재를 드러낸다. 이 사실을 깨닫게 해준 것이 바로 [WINDMILL]이다. 눈앞에 보이지 않아도 실제로 움직이고, 작용하고, 존재하듯이 이 앨범도 그런 존재가 되기를 바라는 마음으로 만들었다. 선한 바람의 힘과 존재를 알리는 [WINDMILL]이 되기를 소망하며."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "TRACKLIST"
-    },
-    {
-     "type": "h",
-     "label": "Story",
-     "text": "[WINDMILL] 자켓 촬영 현장 비하인드"
-    },
-    {
-     "type": "p",
-     "text": "Mark Lee (마크리) [WINDMILL] 자켓 촬영 현장에 멜론 가족 여러분을 초대합니다!"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f9/107/imgUrl20261202100138113.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/9b/de9/imgUrl20261202100144861.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/db/189/imgUrl20261202100149682.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c0/3fd/imgUrl20261202100153915.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/98/341/imgUrl20261202100158026.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1c/5d4/imgUrl20261202100229484.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/bf/608/imgUrl20261202100237646.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f6/68b/imgUrl20261202100243918.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/48/285/imgUrl20261202100248973.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/11/857/imgUrl20261202100253399.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/0b/e70/imgUrl20261202100258292.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f3/f62/imgUrl20261202100302538.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/17/c70/imgUrl20261202100306622.jpg"
-    },
-    {
-     "type": "h",
-     "label": "From Mark Lee (마크리)",
-     "text": "To Melon"
     }
    ]
   }
