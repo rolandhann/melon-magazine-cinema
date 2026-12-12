@@ -1,7 +1,105 @@
 // fetch_magazine.py 가 자동으로 만든 파일입니다. 직접 고치지 말고 스크립트를 다시 실행하세요.
 export const MAGAZINE = {
- "fetchedAt": "2026-12-11 11:30",
+ "fetchedAt": "2026-12-12 11:47",
  "articles": [
+  {
+   "seq": 17445,
+   "date": "2026.12.11",
+   "title": "한 눈에 보는 12월 둘째 주 빌보드 소식",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17445",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/50/a22/imgUrl20261209044557802.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "금주의 빌보드 소식",
+     "text": "2026년 12월 둘째 주"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1f/e95/imgUrl20261209044547961.jpg"
+    },
+    {
+     "type": "p",
+     "text": "빌보드 소식을 한 큐에 알아보는 시간!\n\n이번 주 빌보드를 뜨겁게 달군 핫 이슈들,\n그리고 전 세계인들이 주목하는\n빌보드 메인 차트 순위까지\n\n한 주간 주목할 만한 빌보드 소식들을\n짧고 굵게 정리해 드립니다.\n본문을 읽으며 추가해 둔 관련 음악들도\n함께 감상해 보세요!"
+    },
+    {
+     "type": "h",
+     "label": "3 HOT ISSUES",
+     "text": "한 주간 어떤 이슈가 있었을까?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- 크리스마스의 여왕, 왕좌를 되찾다"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/71/81e/imgUrl20261209044956735.jpg"
+    },
+    {
+     "type": "p",
+     "text": "크리스마스를 앞두고 HOT 100에도\n본격적인 시즌송 열풍이 불어왔습니다.\nMariah Carey의\n'All I Want for Christmas Is You'가\n지난주 2위에서 1위로 올라서\n통산 23주째 왕좌를 차지했는데요.\n과연 올겨울 Mariah Carey가\nElla Langley의 HOT 100 역대 최장\n1위 기록인 30주에 얼마나 근접할 수\n있을지 귀추가 주목됩니다.\n\n이번 주 TOP 10은 단 한 곡을 제외하고\n모두 크리스마스 시즌송으로 채워졌습니다.\n지난주까지 통산 30주간 1위를 기록한\nElla Langley의 'Choosin' Texas'는\n7위로 밀려났지만, 유일한 비시즌송으로\nTOP 10에 이름을 올렸습니다.\n\nBobby Helms의 'Jingle Bell Rock'이\n2위에 안착한 가운데,\nWHAM!의 'Last Christmas'와\nBrenda Lee의\n'Rockin' Around The Christmas Tree'가\n각각 3위와 4위를 차지하며\n오랜 세월 사랑받아 온 캐럴 명곡들의\n저력을 확인할 수 있었습니다.\n\n비교적 최근에 탄생한 시즌송들도\n전통적인 캐럴 못지않은 인기를\n누리고 있는데요.\nAriana Grande의 'Santa Tell Me'와\nKelly Clarkson의\n'Underneath The Tree'가 각각\n6위와 8위에 자리했으며,\nOlivia Rodrigo의\n'take me home (4 christmas)' 역시\n79위에서 53위로 순위를 끌어올리며\n세대를 아우르는 캐럴 경쟁에\n합류했습니다.\n\n시즌송 사이에서 반가운 얼굴도\n만나볼 수 있었습니다.\nCarly Rae Jepsen의\n'Run Away With Me'가\n게임 'GTA6'에 삽입된 것을 계기로\n이번 주 89위에\n처음으로 이름을 올렸는데요.\n2015년 발매된 앨범 [Emotion]의\n오프닝 트랙으로 발매 당시에는\nHOT 100 진입에\n성공하지 못했던 작품입니다.\n그런 의미에서 11년 만에 이뤄낸 첫 차트인은\n더욱 뜻깊은 성과라 할 수 있겠네요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- Pink Floyd, 역사적인 1,000주"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d1/6aa/imgUrl20261209045025222.jpg"
+    },
+    {
+     "type": "p",
+     "text": "게임 음악의 흥행이 앨범 차트에서도\n계속되고 있습니다.\nGTA6의 사운드트랙\n[Grand Theft Auto VI: The Album]이\n2주 연속 1위를 차지했는데요.\n게임을 통해 접한 음악이 실제 음원 소비로\n이어지면서 게임과 음악 산업의\n시너지를 보여주고 있습니다.\n\n크리스마스 시즌의 영향 역시\n피해 갈 수 없었습니다.\nBing Crosby의 [Ultimate Christmas]가\n8위에서 3위로 뛰어올랐으며,\nMichael Buble의 [Christmas]도\n5위에 안착했습니다.\n이들을 비롯한 크리스마스 앨범들이\nTOP 10의 절반을 차지했네요.\n\n시즌 앨범들의 공세 속에서도\nNoah Kahan의 [The Great Divide]는\n6위에서 4위로 두 계단 전진하며\n꾸준한 인기를 입증했습니다.\n\n또한 빌보드 역사에 남을\n기념비적인 기록도 탄생했습니다.\nPink Floyd의 명반\n[The Dark Side Of The Moon]이\n123위에 자리하며 Billboard 200 역사상\n최초로 통산 1,000주 차트인이라는\n대기록을 달성했는데요.\n1973년 발매 이후 반세기가 넘는 시간 동안\n세대를 거듭하며 사랑받아 온 작품의\n변함없는 가치를 실감하게 합니다.\n\n신보 중에서는 푸에르토리코 출신의\n래퍼 Anuel AA가 발표한\n[Real Hasta La Muerte II]가\n가장 높은 순위인 16위로 진입했습니다.\n다섯 번째 정규 앨범으로,\n라틴 트랩과 레게톤을 기반으로 한\n총 23곡이 수록되어 있는데요.\n이번 작품으로 Top Latin Albums에서도\n5년 만에 1위를 차지하며\n성공적인 컴백을 알렸습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- Olivia Rodrigo와 돌아온 겨울 강자들"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d8/e4b/imgUrl20261209045356076.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이번 주 아티스트 차트에서는\nOlivia Rodrigo가 1위를 탈환했습니다.\n정규 앨범의 장기 흥행에 더해\n크리스마스 시즌송까지 인기를 얻으며\n다시 한번 가장 높은 자리에 올랐네요.\n\nAriana Grande 역시\n기존 발표곡들의 꾸준한 인기와\n크리스마스 시즌송의 활약에 힘입어\n5위로 순위를 높였습니다.\n\n그외 상위권 아티스트들의 순위에는\n큰 변화가 없는 가운데,\n크리스마스 시즌을 대표하는\n아티스트들의 약진이 눈에 띄는데요.\n\nNat King Cole이 열 계단을 뛰어올라\n7위에 이름을 올렸으며,\n싱글 차트 1위를 탈환한 Mariah Carey와\n매년 겨울 앨범 차트에서 활약하는\nMichael Buble도 각각 9위와 10위로\nTOP 10에 합류했습니다.\n\n싱글과 앨범을 아우르는 시즌송의 인기가\n아티스트 차트에도 반영되면서\n크리스마스가 가까워질수록\n상위권 구도에도 적잖은 변화가\n나타날 것으로 보입니다."
+    },
+    {
+     "type": "h",
+     "label": "빌보드 메인 차트 순위",
+     "text": "전 세계를 뒤흔든 곡, 앨범, 아티스트?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- HOT 100 차트 (싱글 차트)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ad/19a/imgUrl20261209045106143.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- Billboard 200 차트 (앨범 차트)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/9c/360/imgUrl20261209045112455.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- Artist 100 차트 (아티스트 차트)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/7f/e6f/imgUrl20261209045119368.jpg"
+    }
+   ]
+  },
   {
    "seq": 17441,
    "date": "2026.12.11",
@@ -311,374 +409,6 @@ export const MAGAZINE = {
     {
      "type": "album",
      "src": "https://cdnimg.melon.co.kr/cm2/album/images/151/47/123/15147123_20261110171114.jpg"
-    }
-   ]
-  },
-  {
-   "seq": 17438,
-   "date": "2026.12.10",
-   "title": "2026 트랙제로 연말결산 1, 전문위원 선정 19곡",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17438",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/2c/124/imgUrl20261208043008842.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "2026 트랙제로 연말결산 1, 전문위원 선정 19곡"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "숨은 명곡, 세상은 모른다. 트랙제로는 안다"
-    },
-    {
-     "type": "p",
-     "text": "멜론이 작정하고 만든 숨은 명곡 발굴 프로젝트. 멜론 트랙제로 2.0\n\n트랙제로는 숨겨진 명곡과 아티스트를 발굴하는 프로젝트입니다. 매주 전문위원들이 엄선한 플레이리스트를 통해, 리스너들에게는 숨은 보석 같은 음악을 선물하고, 뮤지션들에게는 다시 날개를 달 수 있는 기회를 줄 것입니다."
-    },
-    {
-     "type": "h",
-     "label": "Story",
-     "text": "2026 트랙제로 연말결산 1, 전문위원 선정 19곡"
-    },
-    {
-     "type": "p",
-     "text": "2026년이 시작된 지 엊그제 같은데 벌써 12월, 연말입니다. 올해 국내 음악 씬도 참 다채로웠는데요. '트랙제로' 전문위원들이 올해 소개된 곡 중 19개의 트랙을 선정했습니다. 가능성을 제시한 신인부터 자기 증명에 성공한 베테랑까지, 2026년 반드시 기억해야 할 음악을 지금 만나 보세요!"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "01. 해파 '건강한 사회의 일원'"
-    },
-    {
-     "type": "p",
-     "text": "첫 번째 트랙은 해파의 '건강한 사회의 일원'입니다. '올해 들었던 곡 중 가장 인상 깊은 곡으로 인생의 반복과 고단함, 그리고 나아감에 대해 다시금 생각하게 하는 계기를 만들어준다. 당연한 목표가 누군가에겐 얼마나 버거운 과제인가. 정상성을 강요하는 사회의 언어를 반복하며, 평범하게 살아가기 위해 자신을 연기해야 하는 현대인의 불안과 소외를 서늘한 풍자로 드러내지만 명랑하고 경쾌한 사운드와 힘찬 해파의 목소리로 이 사회를 살아낼 힘을 얻는다.'라며 조혜림 전문위원이 선곡했습니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ce/0c7/imgUrl20261208045102858.jpg"
-    },
-    {
-     "type": "p",
-     "text": "'희망 없음에 대한 자구책으로 노래를 만드는 싱어송라이터'. 2018년 '유재하 음악경연대회'에서 수상하며 활동을 시작한 해파는 지금까지 두 장의 정규작을 완성했는데요. 특히 올해 발표한 [건강한 사회의 일원]은 평단의 호평이 잇달았습니다. '내가 무엇을 원하는지, 어떤 사람이 되고 싶은지조차 헷갈리는 혼란 속에서' 농담을 건네는 음반이지요. 건강하지 않은 사회의 또 다른 일원으로서 참 공감이 가는 작품입니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "02. 김심야 '9 Out of 10'"
-    },
-    {
-     "type": "p",
-     "text": "'일단 전자음악이다. FRNK, 250, Mount XLR 등의 프로듀서진이 참여한 앨범 [도그마]는 김심야라는 캐릭터를 완벽하게 이해한 사람들이 건설한 세계다. 그 세계의 입구에는 '도그마는 피지컬계와 디지털계에 공존한다(앨범 소개글 인용)'는 안내문이 있을 것이다. 이토록 정교한 [도그마]에서 김심야는 순수 피지컬로 승부한다. 그의 목소리와 신념엔 거추장스러운 소리 따윈 없다.' 변고은 전문위원이 선곡한 노래는 '9 Out of 10'입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ed/a7f/imgUrl20261208045110827.jpg"
-    },
-    {
-     "type": "p",
-     "text": "김심야는 프로듀서 FRNK와 듀오 XXX를 결성, [LANGUAGE], [SECOND LANGUAGE]를 통해 작가주의적인 작품을 선보였습니다. 목에 금목걸이를 거는 대신, 날카로운 쇠맛 래핑을 펼쳐내지요. 사운드적으로 독창적인 시도를 하는 데 거리낌이 없는데요. 그 결과 2026년 약 6년 만의 정규 2집 [도그마]를 발표, '피치포크' 7.7점으로 국내 힙합 앨범 중 역대 최고 평점을 기록했습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "03. 김도언 '녹색과 분홍색'"
-    },
-    {
-     "type": "p",
-     "text": "이어서 이대화 전문위원의 추천 곡, 김도언의 '녹색과 분홍색'을 소개합니다. '호평받은 전작 [Damage]를 듣고 전자음악을 시작했다는 신인의 이야기를 들은 적이 있다. 레이블 사운드 서플라이 서비스는 이제 한국 전자음악의 유독 선망받는 레이블이 되었다. [Damage] 이후 여러 성장들이 있었고 그것들이 겹쳐 기대감을 만들어냈다. 그리고 김도언은 그 기대를 뛰어넘는 신작을 내놓았다. 특히 '녹색과 분홍색'은 잘 통제된 랜덤을 듣는 듯 안정적이면서도 예측불허해 숙련도와 실험성을 고루 갖춘 김도언의 뛰어난 음악 감각을 잘 보여준다. 사운드 못지않게 멜로디가 빛을 발하는 '스톰'도 추천한다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/a6/500/imgUrl20261208045117507.jpg"
-    },
-    {
-     "type": "p",
-     "text": "프로듀서 김도언이 4년 만에 두 번째 정규작을 발표했습니다. '녹색과 분홍색'이 수록된 [SLAPSTICK]. 슬랩스틱은 과장된 움직임과 소리, 타이밍, 충돌과 예상치 못한 상황을 중심으로 한 코미디 장르입니다. 김도언은 '컴퓨터 키보드나 마우스, 컨트롤러를 만지는 작은 물리적 움직임으로 펑 터지는 과장된 소리를 만들어 사람들에게 일종의 연출이나 환시를 보여준다는 점에서 슬랩스틱과 유사하다고 생각했다.'는데요. 유희적이면서도 자조적인 음반, 분명 여러분에게 새로운 경험이 될 겁니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "04. 염소의 뿔 개의 심장 '구의 증명'"
-    },
-    {
-     "type": "p",
-     "text": "네 번째 트랙은 조혜림 전문위원이 추천한 염소의 뿔 개의 심장의 '구의 증명'입니다. '소설 '구의 증명'이 떠오르며 지독하게 아픈 애정과 채워지지 않는 관계의 굶주림에 대해 생각하게 한다. 이 곡의 사랑은 때로 삶을 지탱하는 힘이자 존재를 무너뜨리는 고통이다. 죽음조차 갈라놓지 못할 지독한 애착과 상실의 감각을 처연한 언어로 그려낸 염소의 뿔 개의 심장. 사랑이 구원이자 저주가 되는 역설, 그 끝에서조차 놓지 못하는 마음이 깊은 잔상을 남기는 이 곡은 올해 들은 곡 중에 가장 애잔하고 애틋하며 고독하다.'라는 코멘트를 남겼네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f1/2cd/imgUrl20261208045124444.jpg"
-    },
-    {
-     "type": "p",
-     "text": "염소의 뿔 개의 심장은 이재경, 이종서로 구성된 듀오입니다. 팀명은 악마를 연상시키는 염소의 뿔과 소설 '개의 심장'을 조합했지요. 정말 작정하고 만든 이름이구나 싶은데요. '나약한 사람끼리 뭉쳐서 외치는 아우성이 설득력 있을 거라고 확신했다'고요. 온통 서늘한 노랫말은 그래서 위로를 전합니다. 연말까지 몇 개의 라이브가 잡혀 있으니 공연장에서 만나보시는 걸 추천합니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "05. DeVita 'Amen'"
-    },
-    {
-     "type": "p",
-     "text": "계속해서 DeVita의 Amen을 소개합니다. '찬송가는 아니고 R&B의 범위도 넘어선 듯하다. 장르적으로 규명되지 않는다. 신선하다. 앨범 전반을 이렇게 채운 음악인은 글쎄, 국내에는 분명 없을 것이다. 가사는 개인적 고뇌와 종교적 신념이 추상적으로 얽혀 있는데 판타지 소설의 어느 구절처럼 받아들여도 좋을 일이다.'라며 변고은 전문위원이 선곡했네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e8/ff3/imgUrl20261208045131382.jpg"
-    },
-    {
-     "type": "p",
-     "text": "DeVita는 EP [CRÈME]로 데뷔한 싱어송라이터입니다. 수록곡 'EVITA!'는 2021 '한국대중음악상' 최우수 알앤비&소울 노래, 올해의 신인 부문 후보에 오르며 평단의 호평을 받았는데요. 이름은 영화 'Cinema Paradiso'의 주인공 Salvatore Di Vita와, 아르헨티나 전 영부인 Eva Peron의 애칭 Evita에서 따왔습니다. 자신의 음악이 듣는 사람들에게 삶의 영감이 되길 바라며 지은 활동명이라고요. 최근 발표한 [The Tree is Burning]은 그의 첫 정규작입니다. 종교적인 앨범이기에 사실 발표하는 데 부담이 있었다고 합니다. 하지만 스스로는 만들 수밖에 없었던, 그래서 기록으로 남기는 게 중요했다고요. 진입 장벽이 높지만 감각적인 작품임은 확신합니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "06. 최정윤 '(아무것도) 하기 싫어'"
-    },
-    {
-     "type": "p",
-     "text": "'간결하면서도 매력적인 멜로디, 군더더기 없는 편곡까지 최정윤의 매력에 시부야계의 미덕을 더했다. 정규 앨범 자체가 가진 에너지가 집중되어 발현되는, 좋은 의미로서의 타이틀곡.' 다음 노래는 박준우 전문위원이 추천한 최정윤의 '(아무것도) 하기 싫어'입니다. 2026년 발표한 앨범 [그러나 즐겁게 살고 싶다]에 수록된 곡입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e7/073/imgUrl20261208045138616.jpg"
-    },
-    {
-     "type": "p",
-     "text": "싱어송라이터 최정윤은 '트랙제로'에서 여러 번 소개된 음악인입니다. 플루트로 입시를 준비하다가 한 달 전 전공을 바꿔 돌연 버클리 음대에 입학한 독특한 이력이 있지요. 지금까지 한 장의 정규작과 여러 싱글을 발표했는데요. 매력 포인트는 귀를 사로잡는 멜로디와 맑은 음색. 좋은 팝 앨범을 만드는 창작자입니다. [그러나 즐겁게 살고 싶다]에는 그의 장점이 잘 담겨 있습니다. 음반의 이름은 무라카미 하루키의 동명 에세이에서 따왔다고요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "07. 녹이녹 '여름방학'"
-    },
-    {
-     "type": "p",
-     "text": "이어서 김학선 전문위원이 선곡한 녹이녹의 '여름방학'을 소개합니다. '3분짜리 곡에 포스트 록의 매력을 다 담아냈다. 포스트 록의 전형을 따르면서도 또 기존의 포스트 록과는 다른 형식으로 새로움을 보여준다. 좋은 곡과 라이브의 에너지 모두를 갖고 있는 2026년의 신인.'"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d4/ff8/imgUrl20261208045149550.jpg"
-    },
-    {
-     "type": "p",
-     "text": "2026 '올해의 헬로루키'에 선정되었던 밴드 녹이녹. 2016년 개인 작업물로 시작해 사적인 감정을 기록해 오다 2023년 첫 공연을 시작합니다. 이후 팀으로 발전해 현재 4인조 체제를 갖췄는데요. 포스트 록, 특히 2000~2010년대 국내 포스트 록에 대한 애정이 깊습니다. 최근 [내 옷은 냄새가 없다.]를 발표하며 '지나간 뒤에야 의미를 갖게 되는 우리 모두의 순간들'을 기록했는데요. 가사가 없는 인스트루멘탈 밴드지만 연주만으로 충분한 서사를 만들어냅니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "08. 기쿠하시 '소공녀'"
-    },
-    {
-     "type": "p",
-     "text": "8번째 트랙은 기쿠하시의 '소공녀'입니다. 기쿠하시는 중학생 때 처음 밴드를 접하고 줄곧 음악인이 되고 싶었답니다. 하지만 부끄러움이 많은 탓에 주변에는 알리지 못했다고요. 비밀스럽게 꿈꾸고 노래를 만들다 2023년 본격적으로 음악의 길을 걷게 됩니다. 기쿠하시는 소설 속 두 인물의 이름을 우연히 조합한 것으로 본인에겐 아직 어색한 활동명이라고요. 현재까지 두 장의 정규작과 싱글을 발표했는데 최근 작품은 [새로운 컴퓨터를 사는 기분].  음악적인 소개는 조혜림 전문위원의 코멘트로 대신합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c9/e2e/imgUrl20261208045156663.jpg"
-    },
-    {
-     "type": "p",
-     "text": "'들을 때마다 가슴이 벅차오른다. 고조되는 리듬과 부서지는 사운드, 독보적으로 나른하게 속삭이는 목소리는 기쿠하시를 다시 한번 더 주목할 수밖에 없게 만든다. 영하의 서울, 고단한 청춘의 밤을 담담하게 응시한다. 가난과 외로움, 반복되는 좌절 속에서도 끝내 진심을 포기하지 않는 마음. 차가운 현실의 풍경 위로 번지는 쓸쓸한 선율은, 영화보다 더 영화 같은 삶의 애틋함이 가득하다.'"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "09. PEEPPEEP 'Onatrip'"
-    },
-    {
-     "type": "p",
-     "text": "다음 트랙은 PEEPPEEP의 'Onatrip'입니다. '한 번만 들어도 따라 흥얼거릴 수 있는 노래를 만든다는 것. 이것은 엄청난 잠재력이고 가능성이다. 그래서 난 PEEPPEEP의 미래를 내다본다.'라며 김학선 전문위원이 추천했네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/3b/439/imgUrl20261208045205050.jpg"
-    },
-    {
-     "type": "p",
-     "text": "PEEPPEEP는 베이스/보컬과 기타로 구성된 2인조 밴드입니다. 거친(?) 외형과 달리 미니멀하면서도 세밀한 음악을 선보입니다. 빈티지 사운드를 기반으로 하지만 특정 장르를 고집하지 않는다고요. 이것저것 다양한 시도를 하는 중인데 느긋하지만 지루하지 않고, 건조한 듯하지만 쿨(cool)합니다. 김학선 전문위원의 말처럼 곡을 쓰는 재능이 뛰어난 신인입니다. 언젠가 큰 무대에서 만나게 될지도요!"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "10. Moruka '52Hertz Whale'"
-    },
-    {
-     "type": "p",
-     "text": "이번엔 이대화 전문위원의 선곡 Moruka의 52Hertz Whale입니다. '전자음악 쪽 음악가나 관계자들을 만날 때 Moruka에 대한 호평은 대부분 공감되곤 했다. 매체가 적고 시장이 좁아 화제작이 만들어지기 쉽지 않은 구조임에도 Moruka의 데뷔 앨범이 일으킨 작은 파장은 씬 여기저기에 널리 퍼졌다. 클럽 전자음악의 파워, 클럽을 벗어난 전자음악의 감각적인 사운드 양쪽이 모두 훌륭한 점이 특히 매력적이다.'라는 코멘트를 받았네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c8/cf5/imgUrl20261208045212209.jpg"
-    },
-    {
-     "type": "p",
-     "text": "Moruka는 2024년부터 언더그라운드 클럽 씬에서 활동한 DJ, 프로듀서입니다. 전직은 무용수. 그래서 자신의 음악으로 누군가 춤추길 바랍니다. 공격적이면서도 아름다운 댄스 뮤직을 선보이는데 2026년 [My Fingerprints]를 발표하며 다양한 서브 장르를 엮어냅니다. '파괴적인 베이스 라인, 극한의 왜곡을 더한 글리치가 펼쳐지다가 찾아오는 기묘한 평온함'으로 말이죠. 소리를 크게, 집중해서 듣는 걸 추천합니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "11. haihm 'Parallel Continuum'"
-    },
-    {
-     "type": "p",
-     "text": "'음악 한 곡에 10분이라는 시간을 내기 어려운 시대이지만, 꼭 10분을 집중해야만 얻을 수 있는 감동이 있다. 이 곡이 그렇다.' 박정용 전문위원의 선곡은 haihm의 'Parallel Continuum'입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/af/6eb/imgUrl20261208045222495.jpg"
-    },
-    {
-     "type": "p",
-     "text": "어린 시절 클래식 피아노를 공부했던 haihm은 잘츠부르크 모차르테움 국립음대에서 피아노 연주/퍼포먼스를 전공했습니다. 이후 전자음악에 빠져 현재까지 세 장의 정규작을 발표했는데요. 재즈부터 전통음악, 클래식까지 장르를 가리지 않으며 현대미술가, 안무가와도 작업을 해왔습니다. 심지어 인공지능과 협업하기도 했죠. '눈으로 느껴지는 사운드를 만드는데 관심이 있고, 그 사운드가 만들어내는 에너지에 중점을 두고 작업하고 있다'는데요. 최근 발표한 [FLOW FORM]은 수년간 여러 무대에서 펼쳤던 사운드를 모아 연결한 작품입니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "12. 우지원 '벼랑에서'"
-    },
-    {
-     "type": "p",
-     "text": "'첫 문장이 유명한 문학들이 있다. 작품을 읽을 이유가 명확히 제시되는 순간인데, 우지원의 곡이 그러하다. '당신을 바랄수록 내가 싫어 죽겠네'라고 노래하는 이의 사연이 궁금하지 않은가. 하물며 문장을 내뱉은 음색 또한 기가 막히다. 공기를 가르고 소리가 귀를 파고든다.' 변고은 전문위원의 선곡은 우지원의 '벼랑에서'입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/33/471/imgUrl20261208045229524.jpg"
-    },
-    {
-     "type": "p",
-     "text": "싱어송라이터 우지원은 2016년 듀오 헤일로 데뷔했습니다. 이후 오디션 프로그램을 통해 대중의 주목을 받았고 2021년 싱글 'Heroine'으로 솔로 활동을 시작합니다. EP [Just Dream], [Army of Me]로 자신의 가능성을 드러냈고 2023년 첫 정규작 [새삼스레]로 그 역량을 입증합니다. 그리고 2026년 발표된 [여기가 집이라는 믿음]. 흑해에서, 마트에서, 교회에서… 11개의 장소를 배경으로 이야기가 펼쳐집니다. 한 번 들으면 쉬이 잊기 어려운 음색으로 뛰어난 몰입감을 선사하는데요. 마치 소설 낭독 같기도 합니다. 문학적인 작품을 좋아하신다면 더욱 추천합니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "13. 양양 '지금만 있어'"
-    },
-    {
-     "type": "p",
-     "text": "'올해 초 정규 음반을 발표한 뒤, 음반 활동 대신 또다시 먼 곳으로 여행을 떠났던 양양의 노래 '지금만 있어'를 다시 리스트에 올린다. 노래의 가사처럼 지금 이 순간에 충실하겠다는 마음이 그를 여행자로 만드는 건 아닐까 생각한다. 이 노래를 듣고 누군가 새로운 곳으로 떠날 용기를 얻는다면 그것 또한 반가운 일이다. 최근 복귀 소식이 전해진 가운데, 매력적인 컴필레이션 앨범을 만들어온 우리들의 만춘에도 그를 초대해 두 곡을 수록했다고 한다. 양양의 새로운 노래가 궁금하다면 함께 찾아 들어보아도 좋겠다.' 하림 전문위원의 추천 곡은 양양의 '지금만 있어'입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/9d/2e4/imgUrl20261208045238056.jpg"
-    },
-    {
-     "type": "p",
-     "text": "양양은 2000년 [고! 고!]로 정식 데뷔한 싱어송라이터입니다. 세상의 모습을 [시시콜콜한 이야기]로 기록했고, [사랑의 노래]로 내면의 감정을 풀어냈습니다. 어쿠스틱 사운드를 기반으로 포근한 목소리가 더해진 음악을 선보이는데요. 2025년 정규작 [길만 따라가십시오]를 발표하며 안부를 전했습니다. 참, 반갑습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "14. 쓰다 (Xeuda) '봄이 오면'"
-    },
-    {
-     "type": "p",
-     "text": "다음 노래도 하림 전문위원이 선곡했네요. '지난 1월, 쓰다 (Xeuda)의 '봄이 오면'을 신곡으로 소개한 적이 있다. 지난겨울 춘천으로 이사한 쓰다 (Xeuda)는 자신이 떠나온 곳에 남겨둔 사람들에게 안부를 전하듯 '봄이 오면'을 발표했다. 멀리 떨어져 있어도 서로의 계절을 궁금해하고, 다시 만날 날을 기다리는 마음이 담긴 노래였다. 그사이 쓰다 (Xeuda)는 프랑스 공연 투어를 다녀왔다고 한다. 여기저기에서 그의 목소리를 찾는 사람들이 조금씩 늘어가고 있다는 소식도 반갑다. 한 해 동안 노래가 새로운 사람들을 만나고, 낯선 곳으로 건너가며 조금씩 자기만의 길을 만들어간 셈이다. 다시 겨울이다. 한 해의 시작에 봄을 기다리며 들었던 노래를 이제는 한 해의 끝에서 다시 꺼내 듣는다. 계절은 돌고 돌아 다시 봄을 데려오고, 노래도 그렇게 사람들 사이를 돌고 도는 것이 아닐까. 올겨울에도 이 노래와 함께 다시 봄을 기다려본다.'"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/53/8a5/imgUrl20261208045245380.jpg"
-    },
-    {
-     "type": "p",
-     "text": "쓰다 (Xeuda)는 2019년 EP [남겨진 것들]로 정식 데뷔한 싱어송라이터입니다. 그간 꾸준히, 완성도 있는 음악을 선보였는데요. 2024년 발표한 [사랑의 말을 가르쳐주세요]와 동명의 수록곡으로 2025 '한국대중음악상' 최우수 포크 음반, 노래 부문에 노미네이트 되며 '포크의 원형을 어긋남 없이 충실하게 구현했다.'라는 평가를 받았습니다. 외견상 담백하지만 깊은 울림을 전하는 음악가인데요. 봄이 오기 전 겨울에도 어울리는 음악이 아닐까 합니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "15. Maggie's Garden 'With You'"
-    },
-    {
-     "type": "p",
-     "text": "'온갖 붐과 트렌드가 들락날락하는 시장에 조용히 찾아온 자연을 향하는 음악. 들을수록 곁에 두고 싶어지는 노래.' 박정용 전문위원이 추천한 곡은 Maggie's Garden의 'With You'입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/49/8d7/imgUrl20261208045253675.jpg"
-    },
-    {
-     "type": "p",
-     "text": "부산과 서울, 대도시에서 생활하던 슬한과 도희는 언제나 자연과 가까워지고 싶었답니다. 록과 전자음악을 기반으로 활동해 왔지만 마음속에 무언가 다른 것을 찾고 있었죠. 만들고 싶은 소리가 겹친다는 것을 알게 된 둘은 함께 밴드를 결성합니다. 팀 이름은 Maggie's Garden. 두 사람이 좋아하는 밥 딜런과 비틀즈의 노래 제목에서 따왔습니다. 포크의 영역에서 자연을 닮은 음악을 완성했고, 가드닝 팝이라 명명했다네요. 근처의 공원을 산책할 때, 공원의 벤치에 앉아 흔들리는 나무를 바라볼 때, 분주함들의 사이에서 잠깐 머무르며 듣기 좋은 음악입니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "16. Bump2Soul 'Skunk (feat. Cory Wong)'"
-    },
-    {
-     "type": "p",
-     "text": "계속해서 박정용 위원의 선곡입니다. Bump2Soul의 'Skunk (feat. Cory Wong)'. '빈틈없이 뛰어난 연주라는 표현이 언제부턴가 평가절하되는 세태에 경종을 울리는 기가 막히는 연주가 주는 흥분. 라이브에서의 에너지는 음원을 훌쩍 뛰어넘는다.'라며 코멘트를 받았네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/37/34c/imgUrl20261208045300470.jpg"
-    },
-    {
-     "type": "p",
-     "text": "Bump2Soul은 펑크(funk), 소울, R&B, 컨템퍼러리 재즈 등을 선보이는 5인조 밴드입니다. 2023년 [Groove Odyssey]를 발표했고 최근엔 2집 [Bump2's]를 선보였습니다. 긴박하고 쫄깃하게, 때로는 여유 있는 연주를 선보이는데 국내에선 참 듣기 힘든 음악인 것 같습니다. 이런 장르적 다양성이 분명 신(Scene)을 풍성하게 만들 테지요. Bump2Soul의 행보를 응원합니다!"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "17. 박지은 'Can i come close to you?'"
-    },
-    {
-     "type": "p",
-     "text": "다음 곡은 박지은의 'Can i come close to you?'입니다. '한글 가사로도 이렇게나 좋은 재즈 팝이 나올 수 있다. 좋은 연주로 만든 아름다운 분위기, 그리고 편안하게 들을 수 있는 보컬까지 많은 걸 갖추고 있는 곡.'이라며 박준우 전문위원이 코멘트를 남겼네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f4/9d6/imgUrl20261208045308367.jpg"
-    },
-    {
-     "type": "p",
-     "text": "노래하는 플루티스트. 2021년 첫 싱글 [You Are You]로 데뷔한 박지은은 여러 클럽 무대와 페스티벌에서 관객들과 만나고 있습니다. 주로 자기 수용, 자기애를 표현했는데 최근 발표한 'Can i come close to you?'의 주제는 사랑입니다. 마음 안에 머물러 있던 설렘을 고백하는 노래라고요. 달달한 사랑 음악이 필요하신 분들께 추천합니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "18. YEIN 'Knocking On The Door'"
-    },
-    {
-     "type": "p",
-     "text": "'얼터너티브함이란 한국에서 소구 되기 쉽지 않은 영역이다. 그래서 어렵지 않음에도 어렵게 느껴지고는 한다. 하지만 YEIN의 앨범은 여러 장르의 결이 중첩되어도 결국 YEIN으로 귀결된다. 그래서 어렵지 않다.' 박준우 전문위원의 선곡 'Knocking On The Door'를 소개합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e5/466/imgUrl20261208045316076.jpg"
-    },
-    {
-     "type": "p",
-     "text": "곡은 YEIN의 [Everything Is A Cycle]의 타이틀입니다. 앨범의 성격을 대변하는 트랙 중 하나인데요. 2015년 '밤, 바람'으로 데뷔했으니 10여 년 만에 첫 정규작입니다. 그간 여러 싱글과 EP, OST에서 기대를 모았는데 드디어 풀랭스 음반이지요. 드림팝부터 록 밴드의 형태까지, 장르적으로 다양한 흔적이 보이는데 무심한 듯, 혹은 매혹적인 연출을 해냅니다. 여러모로 매력적인 아티스트 YEIN, 그의 이름을 기억해 주세요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "19. Leaveourtears 'cocoon'"
-    },
-    {
-     "type": "p",
-     "text": "마지막 트랙은 Leaveourtears의 'cocoon'입니다. '자신이 무엇을 좋아하고 어떤 것을 지향하는지 명확히 알고 있는 이가 만들어낸 아름다운 노이즈. 크게 들을 때 그 지향은 더 또렷해진다.'라며 김학선 전문위원이 선곡했네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/17/7bf/imgUrl20261208045325478.jpg"
-    },
-    {
-     "type": "p",
-     "text": "최근 국내 인디 씬에 슈게이즈 성향의 음악인이 여럿 등장했는데요. Leaveourtears는 그 대표 주자 중 하나입니다. 1인조 밴드로 치밀한 폭발, 시끄럽지만 외로운, 그리고 아름다움을 추구합니다. 2024년 첫 정규작 [soft meltdown]을 발표했고 이듬해 페스티벌 무대에 섰습니다. 올해는 EP [vivid pillow]와 싱글 'anything'을 발표했는데 폼이 정말 좋습니다! 내년에도 좋은 성과를 내지 않을까 싶네요."
-    },
-    {
-     "type": "p",
-     "text": "연말 결선으로 준비한 19곡, 어떠셨나요? 2026년을 대표할 만한 음악들이지요? 내년에도 장르적으로 풍성하고, 깊이 있는 음악 씬이 되길 바라며 '트랙제로'도 계속해서 함께하겠습니다. 그럼 다음 주제로 다시 만나요!"
-    },
-    {
-     "type": "p",
-     "text": "(정리: 변고은 전문위원)"
-    },
-    {
-     "type": "h",
-     "label": "Playlist",
-     "text": "2026 연말결산 1"
     }
    ]
   },
@@ -1531,283 +1261,104 @@ export const MAGAZINE = {
    ]
   },
   {
-   "seq": 17434,
+   "seq": 17435,
    "date": "2026.12.04",
-   "title": "우리가 사랑했던 '첫 눈'을 오케스트라로 듣는다면, '첫 눈 (Orchestra Ver.)' 공개!",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17434",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/db/fcc/imgUrl20261204105810489.jpg/melon/quality/90/optimize",
+   "title": "한 눈에 보는 12월 첫째 주 빌보드 소식",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17435",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/92/8a6/imgUrl20261203110042647.jpg/melon/quality/90/optimize",
    "blocks": [
     {
      "type": "h",
-     "label": "Special",
-     "text": "우리가 사랑했던 '첫 눈'을 오케스트라로 듣는다면"
+     "label": "금주의 빌보드 소식",
+     "text": "2026년 12월 첫째 주"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/0f/02b/imgUrl20261203110115374.jpg"
     },
     {
      "type": "p",
-     "text": "겨울이 되면 어김없이 다시 찾게 되는 노래, EXO의 '첫 눈'이 오케스트라 버전으로 새롭게 돌아왔습니다. SM CLASSICS와 서울시립교향악단이 함께한 싱글 '첫 눈 (Orchestra Ver.)'이 공개되었는데요! 익숙한 멜로디가 관현악의 선율을 만나 겨울의 정취를 한층 더 따뜻하게 전해줍니다."
+     "text": "빌보드 소식을 한 큐에 알아보는 시간!\n\n이번 주 빌보드를 뜨겁게 달군 핫 이슈들,\n그리고 전 세계인들이 주목하는\n빌보드 메인 차트 순위까지\n\n한 주간 주목할 만한 빌보드 소식들을\n짧고 굵게 정리해 드립니다.\n본문을 읽으며 추가해 둔 관련 음악들도\n함께 감상해 보세요!"
     },
     {
      "type": "h",
-     "label": "Single",
-     "text": "서울시립교향악단 '첫 눈 (Orchestra Ver.)'"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/363/15237363_20261203154319.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Official MV",
-     "text": "서울시립교향악단 '첫 눈 (Orchestra Ver.)'"
-    },
-    {
-     "type": "h",
-     "label": "첫 눈",
-     "text": "겨울이 오면 떠오르는 첫 노래, 새로운 옷을 입다"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/20/2d6/imgUrl20261202042834040.jpg"
-    },
-    {
-     "type": "p",
-     "text": "원곡 '첫 눈'은 2013년 공개된 EXO의 [겨울 스페셜 앨범 '12월의 기적 (Miracles In December)'] 앨범 수록곡입니다. 첫눈이 내리는 날, 지난 사랑을 떠올리며 재회를 바라는 애틋한 마음을 담았죠. 몇 년 전부터 겨울 차트를 역주행하며 많은 사람들에게 익숙한 대표 겨울 시즌송으로 자리 잡았습니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/76/1e0/imgUrl20261202042839414.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1b/5f4/imgUrl20261202042843714.jpg"
-    },
-    {
-     "type": "p",
-     "text": "이번에 공개된 '첫 눈 (Orchestra Ver.)'은 '더 많은 사람이 함께 즐길 수 있는 음악'을 만들고자 하는 마음에서 출발했습니다. 세대와 취향을 넘어 음악으로 마음을 나누기 좋은 연말, 매년 겨울 자연스럽게 떠오르는 '첫 눈'은 더없이 좋은 곡이죠. 원곡을 아는 팬에게는 반가움을, 클래식 팬에게는 새로운 음악적 경험을 선사합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/5d/337/imgUrl20261202042848287.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/9a/769/imgUrl20261202042853173.jpg"
-    },
-    {
-     "type": "p",
-     "text": "EXO의 '첫 눈'이 겨울마다 역주행하며 사랑받는 대표적인 K-POP이라면, 클래식 음악에도 특히 겨울이 되면 더욱 많은 사람들이 찾는 곡이 있지 않을까요?\n\n이번 편곡은 이러한 계절적 공감대에서 출발해, 겨울을 대표하는 클래식 작품인 차이콥스키의 '호두까기 인형'을 도입부에 샘플링했습니다. 크리스마스와 겨울을 떠올리게 하는 선율을 통해 곡의 시작부터 계절감을 전달하고, 원곡 '첫 눈'과 클래식 음악이 만나는 특별한 순간을 만들어 냈습니다.\n\n또한 원곡의 멜로디는 그대로 살리면서 첼레스타, 글로켄슈필, 차임처럼 맑고 투명한 음색의 악기를 곳곳에 배치했는데요. 특히 첼레스타는 차이콥스키의 '호두까기 인형' 중 '사탕요청의 춤', 영화 '해리포터'의 '헤드위그의 테마'처럼 신비롭고 반짝이는 분위기를 표현할 때 인상적으로 쓰이는 악기입니다. 이번 편곡에서도 첼레스타의 영롱한 음색은 마치 눈송이가 반짝이며 흩날리는 듯한 겨울의 분위기를 표현하기에 잘 어울립니다. 여기에 글로켄슈필과 차임의 청아한 울림이 더해져 겨울 동화 속 한 장면을 소리로 그려내는 듯하죠. 익숙한 '첫 눈'에 겨울 클래식의 정취와 오케스트라 사운드가 더해져 또 다른 매력의 음악으로 다시 태어났습니다."
-    },
-    {
-     "type": "h",
-     "label": "SM CLASSICS",
-     "text": "서울시향과 쌓아 온 시간"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ae/ba5/imgUrl20261202042900937.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/86/7e3/imgUrl20261202042932198.jpg"
-    },
-    {
-     "type": "p",
-     "text": "ⓒ 구본숙(Koo Bon Sook), 사진제공(서울시립교향악단)"
-    },
-    {
-     "type": "p",
-     "text": "SM CLASSICS는 SM의 클래식 & 재즈 음악 전문 레이블입니다.\n\nK-POP을 다양한 음악 IP를 오케스트라와 재즈 등 새로운 형태로 확장하며 SM엔터테인먼트의 음악 IP 확장의 대표적인 사례로 손꼽히고 있는데요, 서울시립교향악단과의 컬래버레이션을 비롯해 지금까지 15곡 이상의 오케스트라 버전 음원과 뮤직비디오를 공개하기도 했습니다.\n\n또한 작년을 시작으로 서울시립교향악단, 빈 심포니, 타일랜드 필하모닉 오케스트라, 메트로폴리탄 페스티벌 오케스트라 등 국내외 오케스트라들과 협력하여 K-POP 오케스트라 콘서트 'SM CLASSICS LIVE'를 전 세계 여러 도시에서 개최해, 익숙한 K-POP을 클래식 음악의 매력으로 새롭게 경험할 수 있는 기회를 만들어 가고 있습니다.\n\n서울시향과는 2020년 MOU 체결 이후, SM의 음악을 오케스트라 버전으로 편곡해 음원과 공연을 통해 꾸준히 선보여 왔는데요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/07/70f/imgUrl20261202042940231.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/66/0e3/imgUrl20261202042923046.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/78/98d/imgUrl20261202042957612.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/b6/79a/imgUrl20261202043001989.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d9/40f/imgUrl20261202043006548.jpg"
-    },
-    {
-     "type": "p",
-     "text": "ⓒ 구본숙(Koo Bon Sook), 사진제공(서울시립교향악단)"
-    },
-    {
-     "type": "p",
-     "text": "첫 협업곡인 Red Velvet (레드벨벳)의 '빨간 맛 (Red Flavor)' 이후, 소녀시대 (GIRLS' GENERATION)의 '다시 만난 세계 (Into The New World)', RIIZE의 'Boom Boom Bass', EXO의 '으르렁 (Growl)', aespa의 'Black Mamba' 등 세대와 장르를 넘나드는 곡들이 오케스트라의 언어로 재탄생했습니다. 이번 신곡 '첫 눈 (Orchestra Ver.)' 또한 이 흐름의 연장선에 있습니다."
-    },
-    {
-     "type": "h",
-     "label": "Official MV",
-     "text": "서울시립교향악단 '다시 만난 세계 (Into The New World) (Orchestra Ver.)'"
-    },
-    {
-     "type": "h",
-     "label": "Single",
-     "text": "서울시립교향악단, 박인영 '빨간 맛 (Orchestra Ver.) - SM STATION'"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/104/62/862/10462862_20200717154640.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Single",
-     "text": "서울시립교향악단, 박인영 '하루의 끝 (Orchestra Ver.) - SM STATION'"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/104/66/924/10466924_20200724153042.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Single",
-     "text": "서울시립교향악단 'Feel My Rhythm (Orchestra Ver.)'"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/109/94/617/10994617_20220630104637.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Single",
-     "text": "서울시립교향악단 'Black Mamba (Orchestra Ver.)'"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/110/68/561/11068561_20220929205543.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Single",
-     "text": "서울시립교향악단 '다시 만난 세계 (Into The New World) (Orchestra Ver.)'"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/112/13/260/11213260_20230329183440.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Single",
-     "text": "서울시립교향악단 '으르렁 (Growl) (Orchestra Ver.)'"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/113/44/275/11344275_20231013152656.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Single",
-     "text": "서울시립교향악단 'Psycho (Orchestra Ver.)'"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/114/53/968/11453968_20240328134509.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Single",
-     "text": "서울시립교향악단 'Boom Boom Bass (Orchestra Ver.)'"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/115/92/535/11592535_20240912150728.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Playlist",
-     "text": "'첫 눈 (Orchestra Ver.)'과 함께 들을, SM CLASSICS의 연말 추천 플레이리스트"
-    },
-    {
-     "type": "p",
-     "text": "연말을 더욱 특별하게 만들어 줄 음악은 참 많죠. 익숙한 노래를 다시 찾아 듣는 것도 좋고, 평소 즐겨 듣지 않았던 음악에 귀를 기울여 보는 것도 좋은 방법입니다. 이번 '첫 눈 (Orchestra Ver.)'을 시작으로, 연말의 분위기를 한층 풍성하게 채워줄 SM CLASSICS의 추천 음악을 함께 들어보는 건 어떨까요?"
+     "label": "3 HOT ISSUES",
+     "text": "한 주간 어떤 이슈가 있었을까?"
     },
     {
      "type": "h",
      "label": "",
-     "text": "#Ryuichi Sakamoto 'Merry Christmas Mr. Lawrence'"
-    },
-    {
-     "type": "p",
-     "text": "Ryuichi Sakamoto의 대표곡 중 하나인 이 곡은 영화 '전장의 크리스마스' 삽입곡으로 전쟁 속 포로수용소를 배경으로 한 영화에서 적이었던 두 사람이 나눈 마지막 인사가 곡의 제목이 되었습니다. 피아노, 트리오, 오케스트라 버전 등 여러 가지 버전의 사이에서 원곡만이 주는 절제와 여백이 돋보이는 음악이라 잔잔한 겨울밤에 잘 어울리는 곡입니다."
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/112/49/363/11249363_20230522145855.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#Bill Evans Trio 'Waltz for Debby (take 1) (Alternate Take)'"
-    },
-    {
-     "type": "p",
-     "text": "Bill Evans가 어린 조카 데비를 위해 쓴 곡으로, 오늘은 오리지널 앨범에 수록된 'Take 2'가 아닌, 재발매판에 보너스 트랙으로 만날 수 있는 'Take 1'을 추천하고 싶습니다. 같은 곡이지만 라이브의 또 다른 매력으로 들을 수 있는 것이 재즈라는 장르의 매력이기도 하죠. 객석의 분위기까지 전해지는 현장감도 놓칠 수 없습니다. 잔잔한 왈츠 리듬과 함께 겨울 저녁의 여유를 즐겨보세요!"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm/album/images/010/33/371/1033371.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#Claude Thornhill 'Snowfall'"
-    },
-    {
-     "type": "p",
-     "text": "1941년 Claude Thornhill이 쓴 피아노 곡을 재즈 오케스트라로 편곡한 곡입니다. 오케스트라로 눈을 그려내는 점이 '첫 눈 (Orchestra Ver.)'과 맞닿아 있어 선곡하였는데요, 다만 이 곡의 눈은 반짝이며 춤추기보다 소리 없이 내려앉는다는 점에서 그 매력이 드러납니다. 느긋한 템포에 클라리넷과 프렌치 호른이 움직이고 그 위로 피아노가 맑게 울리며 눈송이가 하나씩 내려앉는 듯한 장면, 눈이 쌓인 뒤의 고요를 즐겨보세요!"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/090/32/803/9032803_20250520141711.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#Libera 'Carol of the Bells'"
-    },
-    {
-     "type": "p",
-     "text": "어디선가 한 번쯤 들어봤을 법한 익숙한 선율의 'Carol of the Bells'. 다양한 버전으로 사랑받는 곡이지만, 추워질 때면 리베라 소년 합창단의 음악을 플레이리스트에 넣으며 '연말이 다가왔구나'하고 실감합니다. 맑은 종소리처럼 청아하게 울려 퍼지는 합창과 점차 웅장해지는 하모니가 겨울의 설렘을 한층 짙게 만들어줍니다."
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm/album/images/020/40/288/2040288.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "#Remedios 'Childhood Days (From 'Love Letter' Soundtrack)'"
-    },
-    {
-     "type": "p",
-     "text": "하얀 설경으로 기억되는 영화 '러브레터'의 사운드트랙 중 한 곡입니다.  영화가 어린 시절의 풋풋한 사랑을 오래 비추는 회상 장면으로 사랑받는 만큼, 이 곡 또한 지나간 시간을 하나씩 꺼내보게 하는데요. 한 해를 천천히 되짚어보며 다음 해를 준비해 보는 것은 어떨까요?"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm/album/images/021/75/244/2175244.jpg"
+     "text": "- 30주 대기록, 캐럴의 거센 추격"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/30/678/imgUrl20261202045528981.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/94/37b/imgUrl20261203110226637.jpg"
     },
     {
      "type": "p",
-     "text": "ⓒ 구본숙(Koo Bon Sook), 사진제공(서울시립교향악단)"
+     "text": "Ella Langley의 'Choosin' Texas'가\n통산 30주 1위라는\n또 하나의 이정표를 세웠습니다.\nHOT 100 최장 1위 기록을\n30주까지 늘린 가운데,\n이를 위협할 강력한 경쟁자가\n등장했는데요.\n\n바로 크리스마스 시즌의 주인공,\nMariah Carey입니다.\n'All I Want for Christmas Is You'가\n2위까지 치고 올라오며\n과연 올겨울 자신의 종전 기록을 넘어\n최장 1위 타이틀까지 되찾을 수 있을지\n관심이 모아지네요.\n\n그 뒤를 이어\nWHAM!의 'Last Christmas'가 3위,\nBobby Helms의\n'Jingle Bell Rock'이  4위,\nBrenda Lee의\n'Rockin' Around The Christmas Tree'가\n5위에 자리하며 본격적인\n캐럴 시즌의 시작을 알렸습니다.\n\nAndy Williams의\n'It's The Most Wonderful Time Of\nThe Year' 역시 7위로,\nAriana Grande의 'Santa Tell Me'는\n9위로 도약했는데요.\n어느덧 TOP 10의 여섯 자리를\n크리스마스 명곡들이 채웠습니다.\n\n시즌 음악의 활약 속에서도\n눈여겨볼 만한 곡이 있습니다.\nJustice의\n'Flower In A Hurricane\n(feat. Tame Impala, SZA,\nKing Gizzard & The Lizard Wizard)'은\n45위에서 11위로 수직 이동했는데요.\nGTA6 OST 앨범의 수록곡으로,\nTOP 10 진입을 목전에 두고 있습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- GTA6, 음악 시장도 접수"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/37/665/imgUrl20261203110219456.jpg"
     },
     {
      "type": "p",
-     "text": "최고와 최고가 만나 만들어가는 컬래버레이션, 앞으로도 계속될 SM CLASSICS와 서울시립교향악단의 프로젝트 많은 기대 부탁드립니다♥️"
+     "text": "이번 주 앨범 차트의 주인공은\n게임 사운드트랙이었습니다.\n바로 GTA6의 OST 앨범,\n[Grand Theft Auto VI: The Album]이\n1위로 데뷔한 것인데요.\n힙합부터 팝, 일렉트로닉, 컨트리까지\n다채로운 장르의 음악을 담아\n흥행에 성공하며\n게임 사운드트랙 최초로\n빌보드 200 1위를 달성했습니다.\n\nK-POP의 활약도 돋보였습니다.\n투모로우바이투게더의 미니 9집\n[PERFECT STORM]이 3위로\n차트에 이름을 올렸는데요.\n타이틀곡 'Angel Bite'를 비롯한\n총 여섯 곡을 통해\n현실의 무게와 변화에 대한 열망을\n마주한 청춘의 이야기를 풀어냈습니다.\n\n싱글 차트에 이어 앨범 차트에서도\n크리스마스 분위기가 무르익고 있습니다.\nBing Crosby의 [Ultimate Christmas]가\n21위에서 8위로 급상승했고,\nMichael Buble의 [Christmas]도\n17위에서 9위로 순위를 끌어올리며\n시즌 앨범들이 TOP 10에\n하나둘 모습을 드러내기 시작했네요.\n\n이 밖에도 애틀랜타 출신 래퍼\nYFN Lucci의 신보\n[everything i said i am. /\neverything she said she is.]가\n14위로 첫 진입했습니다.\n총 27곡으로 구성된 더블 앨범으로,\n자신의 삶과 내면에 대한 성찰부터\n사랑과 관계에 관한 이야기까지\n폭넓은 주제를 다루고 있는데요.\nFuture, Quavo, Rod Wave 등\n유명 래퍼들이 참여해\n앨범의 완성도를 더했습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- Morgan Wallen의 1위 탈환"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1c/aaf/imgUrl20261203110202433.jpg"
+    },
+    {
+     "type": "p",
+     "text": "출처 | Morgan Wallen 공식 SNS"
+    },
+    {
+     "type": "p",
+     "text": "아티스트 차트에서는\nMorgan Wallen이 지난주 2위에서\n다시 1위로 복귀했습니다.\n상위권의 구도가 비교적 안정적인 가운데\nTaylor Swift가 10위에서 5위로\n다섯 계단을 뛰어올랐는데요.\n새 앨범을 발표한 투모로우바이투게더도\n8위로 재진입하며\nTOP 10 경쟁에 합류했습니다.\n\n10위권 밖에서는 크리스마스 시즌의\n영향이 뚜렷하게 나타나고 있습니다.\nMariah Carey가 31위에서 13위로,\nMichael Buble이 37위에서 14위로\n나란히 큰 폭의 순위 변화를 보였는데요.\n매년 이맘때면 찾아 듣게 되는\n두 아티스트의 음악이 올해도\n어김없이 사랑받고 있습니다.\n\n크리스마스가 가까워질수록\n시즌 음악의 소비가 늘어나는 만큼,\n다음 주에는 아티스트차트 상위권에도\n새로운 변화가 찾아올지 기대됩니다."
+    },
+    {
+     "type": "h",
+     "label": "빌보드 메인 차트 순위",
+     "text": "전 세계를 뒤흔든 곡, 앨범, 아티스트?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- HOT 100 차트 (싱글 차트)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/30/5d3/imgUrl20261203110155030.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- Billboard 200 차트 (앨범 차트)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/eb/cad/imgUrl20261203110148516.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "- Artist 100 차트 (아티스트 차트)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ef/dc0/imgUrl20261203110142525.jpg"
     }
    ]
   }
