@@ -1,105 +1,7 @@
 // fetch_magazine.py 가 자동으로 만든 파일입니다. 직접 고치지 말고 스크립트를 다시 실행하세요.
 export const MAGAZINE = {
- "fetchedAt": "2026-12-12 11:47",
+ "fetchedAt": "2026-12-13 09:32",
  "articles": [
-  {
-   "seq": 17445,
-   "date": "2026.12.11",
-   "title": "한 눈에 보는 12월 둘째 주 빌보드 소식",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17445",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/50/a22/imgUrl20261209044557802.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "금주의 빌보드 소식",
-     "text": "2026년 12월 둘째 주"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1f/e95/imgUrl20261209044547961.jpg"
-    },
-    {
-     "type": "p",
-     "text": "빌보드 소식을 한 큐에 알아보는 시간!\n\n이번 주 빌보드를 뜨겁게 달군 핫 이슈들,\n그리고 전 세계인들이 주목하는\n빌보드 메인 차트 순위까지\n\n한 주간 주목할 만한 빌보드 소식들을\n짧고 굵게 정리해 드립니다.\n본문을 읽으며 추가해 둔 관련 음악들도\n함께 감상해 보세요!"
-    },
-    {
-     "type": "h",
-     "label": "3 HOT ISSUES",
-     "text": "한 주간 어떤 이슈가 있었을까?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 크리스마스의 여왕, 왕좌를 되찾다"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/71/81e/imgUrl20261209044956735.jpg"
-    },
-    {
-     "type": "p",
-     "text": "크리스마스를 앞두고 HOT 100에도\n본격적인 시즌송 열풍이 불어왔습니다.\nMariah Carey의\n'All I Want for Christmas Is You'가\n지난주 2위에서 1위로 올라서\n통산 23주째 왕좌를 차지했는데요.\n과연 올겨울 Mariah Carey가\nElla Langley의 HOT 100 역대 최장\n1위 기록인 30주에 얼마나 근접할 수\n있을지 귀추가 주목됩니다.\n\n이번 주 TOP 10은 단 한 곡을 제외하고\n모두 크리스마스 시즌송으로 채워졌습니다.\n지난주까지 통산 30주간 1위를 기록한\nElla Langley의 'Choosin' Texas'는\n7위로 밀려났지만, 유일한 비시즌송으로\nTOP 10에 이름을 올렸습니다.\n\nBobby Helms의 'Jingle Bell Rock'이\n2위에 안착한 가운데,\nWHAM!의 'Last Christmas'와\nBrenda Lee의\n'Rockin' Around The Christmas Tree'가\n각각 3위와 4위를 차지하며\n오랜 세월 사랑받아 온 캐럴 명곡들의\n저력을 확인할 수 있었습니다.\n\n비교적 최근에 탄생한 시즌송들도\n전통적인 캐럴 못지않은 인기를\n누리고 있는데요.\nAriana Grande의 'Santa Tell Me'와\nKelly Clarkson의\n'Underneath The Tree'가 각각\n6위와 8위에 자리했으며,\nOlivia Rodrigo의\n'take me home (4 christmas)' 역시\n79위에서 53위로 순위를 끌어올리며\n세대를 아우르는 캐럴 경쟁에\n합류했습니다.\n\n시즌송 사이에서 반가운 얼굴도\n만나볼 수 있었습니다.\nCarly Rae Jepsen의\n'Run Away With Me'가\n게임 'GTA6'에 삽입된 것을 계기로\n이번 주 89위에\n처음으로 이름을 올렸는데요.\n2015년 발매된 앨범 [Emotion]의\n오프닝 트랙으로 발매 당시에는\nHOT 100 진입에\n성공하지 못했던 작품입니다.\n그런 의미에서 11년 만에 이뤄낸 첫 차트인은\n더욱 뜻깊은 성과라 할 수 있겠네요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Pink Floyd, 역사적인 1,000주"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d1/6aa/imgUrl20261209045025222.jpg"
-    },
-    {
-     "type": "p",
-     "text": "게임 음악의 흥행이 앨범 차트에서도\n계속되고 있습니다.\nGTA6의 사운드트랙\n[Grand Theft Auto VI: The Album]이\n2주 연속 1위를 차지했는데요.\n게임을 통해 접한 음악이 실제 음원 소비로\n이어지면서 게임과 음악 산업의\n시너지를 보여주고 있습니다.\n\n크리스마스 시즌의 영향 역시\n피해 갈 수 없었습니다.\nBing Crosby의 [Ultimate Christmas]가\n8위에서 3위로 뛰어올랐으며,\nMichael Buble의 [Christmas]도\n5위에 안착했습니다.\n이들을 비롯한 크리스마스 앨범들이\nTOP 10의 절반을 차지했네요.\n\n시즌 앨범들의 공세 속에서도\nNoah Kahan의 [The Great Divide]는\n6위에서 4위로 두 계단 전진하며\n꾸준한 인기를 입증했습니다.\n\n또한 빌보드 역사에 남을\n기념비적인 기록도 탄생했습니다.\nPink Floyd의 명반\n[The Dark Side Of The Moon]이\n123위에 자리하며 Billboard 200 역사상\n최초로 통산 1,000주 차트인이라는\n대기록을 달성했는데요.\n1973년 발매 이후 반세기가 넘는 시간 동안\n세대를 거듭하며 사랑받아 온 작품의\n변함없는 가치를 실감하게 합니다.\n\n신보 중에서는 푸에르토리코 출신의\n래퍼 Anuel AA가 발표한\n[Real Hasta La Muerte II]가\n가장 높은 순위인 16위로 진입했습니다.\n다섯 번째 정규 앨범으로,\n라틴 트랩과 레게톤을 기반으로 한\n총 23곡이 수록되어 있는데요.\n이번 작품으로 Top Latin Albums에서도\n5년 만에 1위를 차지하며\n성공적인 컴백을 알렸습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Olivia Rodrigo와 돌아온 겨울 강자들"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d8/e4b/imgUrl20261209045356076.jpg"
-    },
-    {
-     "type": "p",
-     "text": "이번 주 아티스트 차트에서는\nOlivia Rodrigo가 1위를 탈환했습니다.\n정규 앨범의 장기 흥행에 더해\n크리스마스 시즌송까지 인기를 얻으며\n다시 한번 가장 높은 자리에 올랐네요.\n\nAriana Grande 역시\n기존 발표곡들의 꾸준한 인기와\n크리스마스 시즌송의 활약에 힘입어\n5위로 순위를 높였습니다.\n\n그외 상위권 아티스트들의 순위에는\n큰 변화가 없는 가운데,\n크리스마스 시즌을 대표하는\n아티스트들의 약진이 눈에 띄는데요.\n\nNat King Cole이 열 계단을 뛰어올라\n7위에 이름을 올렸으며,\n싱글 차트 1위를 탈환한 Mariah Carey와\n매년 겨울 앨범 차트에서 활약하는\nMichael Buble도 각각 9위와 10위로\nTOP 10에 합류했습니다.\n\n싱글과 앨범을 아우르는 시즌송의 인기가\n아티스트 차트에도 반영되면서\n크리스마스가 가까워질수록\n상위권 구도에도 적잖은 변화가\n나타날 것으로 보입니다."
-    },
-    {
-     "type": "h",
-     "label": "빌보드 메인 차트 순위",
-     "text": "전 세계를 뒤흔든 곡, 앨범, 아티스트?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- HOT 100 차트 (싱글 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ad/19a/imgUrl20261209045106143.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Billboard 200 차트 (앨범 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/9c/360/imgUrl20261209045112455.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Artist 100 차트 (아티스트 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/7f/e6f/imgUrl20261209045119368.jpg"
-    }
-   ]
-  },
   {
    "seq": 17441,
    "date": "2026.12.11",
@@ -1261,104 +1163,383 @@ export const MAGAZINE = {
    ]
   },
   {
-   "seq": 17435,
+   "seq": 17434,
    "date": "2026.12.04",
-   "title": "한 눈에 보는 12월 첫째 주 빌보드 소식",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17435",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/92/8a6/imgUrl20261203110042647.jpg/melon/quality/90/optimize",
+   "title": "우리가 사랑했던 '첫 눈'을 오케스트라로 듣는다면, '첫 눈 (Orchestra Ver.)' 공개!",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17434",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/db/fcc/imgUrl20261204105810489.jpg/melon/quality/90/optimize",
    "blocks": [
     {
      "type": "h",
-     "label": "금주의 빌보드 소식",
-     "text": "2026년 12월 첫째 주"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/0f/02b/imgUrl20261203110115374.jpg"
+     "label": "Special",
+     "text": "우리가 사랑했던 '첫 눈'을 오케스트라로 듣는다면"
     },
     {
      "type": "p",
-     "text": "빌보드 소식을 한 큐에 알아보는 시간!\n\n이번 주 빌보드를 뜨겁게 달군 핫 이슈들,\n그리고 전 세계인들이 주목하는\n빌보드 메인 차트 순위까지\n\n한 주간 주목할 만한 빌보드 소식들을\n짧고 굵게 정리해 드립니다.\n본문을 읽으며 추가해 둔 관련 음악들도\n함께 감상해 보세요!"
+     "text": "겨울이 되면 어김없이 다시 찾게 되는 노래, EXO의 '첫 눈'이 오케스트라 버전으로 새롭게 돌아왔습니다. SM CLASSICS와 서울시립교향악단이 함께한 싱글 '첫 눈 (Orchestra Ver.)'이 공개되었는데요! 익숙한 멜로디가 관현악의 선율을 만나 겨울의 정취를 한층 더 따뜻하게 전해줍니다."
     },
     {
      "type": "h",
-     "label": "3 HOT ISSUES",
-     "text": "한 주간 어떤 이슈가 있었을까?"
+     "label": "Single",
+     "text": "서울시립교향악단 '첫 눈 (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/37/363/15237363_20261203154319.jpg"
     },
     {
      "type": "h",
-     "label": "",
-     "text": "- 30주 대기록, 캐럴의 거센 추격"
+     "label": "Official MV",
+     "text": "서울시립교향악단 '첫 눈 (Orchestra Ver.)'"
+    },
+    {
+     "type": "h",
+     "label": "첫 눈",
+     "text": "겨울이 오면 떠오르는 첫 노래, 새로운 옷을 입다"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/94/37b/imgUrl20261203110226637.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/20/2d6/imgUrl20261202042834040.jpg"
     },
     {
      "type": "p",
-     "text": "Ella Langley의 'Choosin' Texas'가\n통산 30주 1위라는\n또 하나의 이정표를 세웠습니다.\nHOT 100 최장 1위 기록을\n30주까지 늘린 가운데,\n이를 위협할 강력한 경쟁자가\n등장했는데요.\n\n바로 크리스마스 시즌의 주인공,\nMariah Carey입니다.\n'All I Want for Christmas Is You'가\n2위까지 치고 올라오며\n과연 올겨울 자신의 종전 기록을 넘어\n최장 1위 타이틀까지 되찾을 수 있을지\n관심이 모아지네요.\n\n그 뒤를 이어\nWHAM!의 'Last Christmas'가 3위,\nBobby Helms의\n'Jingle Bell Rock'이  4위,\nBrenda Lee의\n'Rockin' Around The Christmas Tree'가\n5위에 자리하며 본격적인\n캐럴 시즌의 시작을 알렸습니다.\n\nAndy Williams의\n'It's The Most Wonderful Time Of\nThe Year' 역시 7위로,\nAriana Grande의 'Santa Tell Me'는\n9위로 도약했는데요.\n어느덧 TOP 10의 여섯 자리를\n크리스마스 명곡들이 채웠습니다.\n\n시즌 음악의 활약 속에서도\n눈여겨볼 만한 곡이 있습니다.\nJustice의\n'Flower In A Hurricane\n(feat. Tame Impala, SZA,\nKing Gizzard & The Lizard Wizard)'은\n45위에서 11위로 수직 이동했는데요.\nGTA6 OST 앨범의 수록곡으로,\nTOP 10 진입을 목전에 두고 있습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- GTA6, 음악 시장도 접수"
+     "text": "원곡 '첫 눈'은 2013년 공개된 EXO의 [겨울 스페셜 앨범 '12월의 기적 (Miracles In December)'] 앨범 수록곡입니다. 첫눈이 내리는 날, 지난 사랑을 떠올리며 재회를 바라는 애틋한 마음을 담았죠. 몇 년 전부터 겨울 차트를 역주행하며 많은 사람들에게 익숙한 대표 겨울 시즌송으로 자리 잡았습니다."
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/37/665/imgUrl20261203110219456.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/76/1e0/imgUrl20261202042839414.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1b/5f4/imgUrl20261202042843714.jpg"
     },
     {
      "type": "p",
-     "text": "이번 주 앨범 차트의 주인공은\n게임 사운드트랙이었습니다.\n바로 GTA6의 OST 앨범,\n[Grand Theft Auto VI: The Album]이\n1위로 데뷔한 것인데요.\n힙합부터 팝, 일렉트로닉, 컨트리까지\n다채로운 장르의 음악을 담아\n흥행에 성공하며\n게임 사운드트랙 최초로\n빌보드 200 1위를 달성했습니다.\n\nK-POP의 활약도 돋보였습니다.\n투모로우바이투게더의 미니 9집\n[PERFECT STORM]이 3위로\n차트에 이름을 올렸는데요.\n타이틀곡 'Angel Bite'를 비롯한\n총 여섯 곡을 통해\n현실의 무게와 변화에 대한 열망을\n마주한 청춘의 이야기를 풀어냈습니다.\n\n싱글 차트에 이어 앨범 차트에서도\n크리스마스 분위기가 무르익고 있습니다.\nBing Crosby의 [Ultimate Christmas]가\n21위에서 8위로 급상승했고,\nMichael Buble의 [Christmas]도\n17위에서 9위로 순위를 끌어올리며\n시즌 앨범들이 TOP 10에\n하나둘 모습을 드러내기 시작했네요.\n\n이 밖에도 애틀랜타 출신 래퍼\nYFN Lucci의 신보\n[everything i said i am. /\neverything she said she is.]가\n14위로 첫 진입했습니다.\n총 27곡으로 구성된 더블 앨범으로,\n자신의 삶과 내면에 대한 성찰부터\n사랑과 관계에 관한 이야기까지\n폭넓은 주제를 다루고 있는데요.\nFuture, Quavo, Rod Wave 등\n유명 래퍼들이 참여해\n앨범의 완성도를 더했습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Morgan Wallen의 1위 탈환"
+     "text": "이번에 공개된 '첫 눈 (Orchestra Ver.)'은 '더 많은 사람이 함께 즐길 수 있는 음악'을 만들고자 하는 마음에서 출발했습니다. 세대와 취향을 넘어 음악으로 마음을 나누기 좋은 연말, 매년 겨울 자연스럽게 떠오르는 '첫 눈'은 더없이 좋은 곡이죠. 원곡을 아는 팬에게는 반가움을, 클래식 팬에게는 새로운 음악적 경험을 선사합니다."
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1c/aaf/imgUrl20261203110202433.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/5d/337/imgUrl20261202042848287.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/9a/769/imgUrl20261202042853173.jpg"
     },
     {
      "type": "p",
-     "text": "출처 | Morgan Wallen 공식 SNS"
+     "text": "EXO의 '첫 눈'이 겨울마다 역주행하며 사랑받는 대표적인 K-POP이라면, 클래식 음악에도 특히 겨울이 되면 더욱 많은 사람들이 찾는 곡이 있지 않을까요?\n\n이번 편곡은 이러한 계절적 공감대에서 출발해, 겨울을 대표하는 클래식 작품인 차이콥스키의 '호두까기 인형'을 도입부에 샘플링했습니다. 크리스마스와 겨울을 떠올리게 하는 선율을 통해 곡의 시작부터 계절감을 전달하고, 원곡 '첫 눈'과 클래식 음악이 만나는 특별한 순간을 만들어 냈습니다.\n\n또한 원곡의 멜로디는 그대로 살리면서 첼레스타, 글로켄슈필, 차임처럼 맑고 투명한 음색의 악기를 곳곳에 배치했는데요. 특히 첼레스타는 차이콥스키의 '호두까기 인형' 중 '사탕요청의 춤', 영화 '해리포터'의 '헤드위그의 테마'처럼 신비롭고 반짝이는 분위기를 표현할 때 인상적으로 쓰이는 악기입니다. 이번 편곡에서도 첼레스타의 영롱한 음색은 마치 눈송이가 반짝이며 흩날리는 듯한 겨울의 분위기를 표현하기에 잘 어울립니다. 여기에 글로켄슈필과 차임의 청아한 울림이 더해져 겨울 동화 속 한 장면을 소리로 그려내는 듯하죠. 익숙한 '첫 눈'에 겨울 클래식의 정취와 오케스트라 사운드가 더해져 또 다른 매력의 음악으로 다시 태어났습니다."
+    },
+    {
+     "type": "h",
+     "label": "SM CLASSICS",
+     "text": "서울시향과 쌓아 온 시간"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ae/ba5/imgUrl20261202042900937.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/86/7e3/imgUrl20261202042932198.jpg"
     },
     {
      "type": "p",
-     "text": "아티스트 차트에서는\nMorgan Wallen이 지난주 2위에서\n다시 1위로 복귀했습니다.\n상위권의 구도가 비교적 안정적인 가운데\nTaylor Swift가 10위에서 5위로\n다섯 계단을 뛰어올랐는데요.\n새 앨범을 발표한 투모로우바이투게더도\n8위로 재진입하며\nTOP 10 경쟁에 합류했습니다.\n\n10위권 밖에서는 크리스마스 시즌의\n영향이 뚜렷하게 나타나고 있습니다.\nMariah Carey가 31위에서 13위로,\nMichael Buble이 37위에서 14위로\n나란히 큰 폭의 순위 변화를 보였는데요.\n매년 이맘때면 찾아 듣게 되는\n두 아티스트의 음악이 올해도\n어김없이 사랑받고 있습니다.\n\n크리스마스가 가까워질수록\n시즌 음악의 소비가 늘어나는 만큼,\n다음 주에는 아티스트차트 상위권에도\n새로운 변화가 찾아올지 기대됩니다."
+     "text": "ⓒ 구본숙(Koo Bon Sook), 사진제공(서울시립교향악단)"
+    },
+    {
+     "type": "p",
+     "text": "SM CLASSICS는 SM의 클래식 & 재즈 음악 전문 레이블입니다.\n\nK-POP을 다양한 음악 IP를 오케스트라와 재즈 등 새로운 형태로 확장하며 SM엔터테인먼트의 음악 IP 확장의 대표적인 사례로 손꼽히고 있는데요, 서울시립교향악단과의 컬래버레이션을 비롯해 지금까지 15곡 이상의 오케스트라 버전 음원과 뮤직비디오를 공개하기도 했습니다.\n\n또한 작년을 시작으로 서울시립교향악단, 빈 심포니, 타일랜드 필하모닉 오케스트라, 메트로폴리탄 페스티벌 오케스트라 등 국내외 오케스트라들과 협력하여 K-POP 오케스트라 콘서트 'SM CLASSICS LIVE'를 전 세계 여러 도시에서 개최해, 익숙한 K-POP을 클래식 음악의 매력으로 새롭게 경험할 수 있는 기회를 만들어 가고 있습니다.\n\n서울시향과는 2020년 MOU 체결 이후, SM의 음악을 오케스트라 버전으로 편곡해 음원과 공연을 통해 꾸준히 선보여 왔는데요."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/07/70f/imgUrl20261202042940231.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/66/0e3/imgUrl20261202042923046.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/78/98d/imgUrl20261202042957612.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/b6/79a/imgUrl20261202043001989.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d9/40f/imgUrl20261202043006548.jpg"
+    },
+    {
+     "type": "p",
+     "text": "ⓒ 구본숙(Koo Bon Sook), 사진제공(서울시립교향악단)"
+    },
+    {
+     "type": "p",
+     "text": "첫 협업곡인 Red Velvet (레드벨벳)의 '빨간 맛 (Red Flavor)' 이후, 소녀시대 (GIRLS' GENERATION)의 '다시 만난 세계 (Into The New World)', RIIZE의 'Boom Boom Bass', EXO의 '으르렁 (Growl)', aespa의 'Black Mamba' 등 세대와 장르를 넘나드는 곡들이 오케스트라의 언어로 재탄생했습니다. 이번 신곡 '첫 눈 (Orchestra Ver.)' 또한 이 흐름의 연장선에 있습니다."
     },
     {
      "type": "h",
-     "label": "빌보드 메인 차트 순위",
-     "text": "전 세계를 뒤흔든 곡, 앨범, 아티스트?"
+     "label": "Official MV",
+     "text": "서울시립교향악단 '다시 만난 세계 (Into The New World) (Orchestra Ver.)'"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단, 박인영 '빨간 맛 (Orchestra Ver.) - SM STATION'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/104/62/862/10462862_20200717154640.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단, 박인영 '하루의 끝 (Orchestra Ver.) - SM STATION'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/104/66/924/10466924_20200724153042.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 'Feel My Rhythm (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/109/94/617/10994617_20220630104637.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 'Black Mamba (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/110/68/561/11068561_20220929205543.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 '다시 만난 세계 (Into The New World) (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/112/13/260/11213260_20230329183440.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 '으르렁 (Growl) (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/113/44/275/11344275_20231013152656.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 'Psycho (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/114/53/968/11453968_20240328134509.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "서울시립교향악단 'Boom Boom Bass (Orchestra Ver.)'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/115/92/535/11592535_20240912150728.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Playlist",
+     "text": "'첫 눈 (Orchestra Ver.)'과 함께 들을, SM CLASSICS의 연말 추천 플레이리스트"
+    },
+    {
+     "type": "p",
+     "text": "연말을 더욱 특별하게 만들어 줄 음악은 참 많죠. 익숙한 노래를 다시 찾아 듣는 것도 좋고, 평소 즐겨 듣지 않았던 음악에 귀를 기울여 보는 것도 좋은 방법입니다. 이번 '첫 눈 (Orchestra Ver.)'을 시작으로, 연말의 분위기를 한층 풍성하게 채워줄 SM CLASSICS의 추천 음악을 함께 들어보는 건 어떨까요?"
     },
     {
      "type": "h",
      "label": "",
-     "text": "- HOT 100 차트 (싱글 차트)"
+     "text": "#Ryuichi Sakamoto 'Merry Christmas Mr. Lawrence'"
     },
     {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/30/5d3/imgUrl20261203110155030.jpg"
+     "type": "p",
+     "text": "Ryuichi Sakamoto의 대표곡 중 하나인 이 곡은 영화 '전장의 크리스마스' 삽입곡으로 전쟁 속 포로수용소를 배경으로 한 영화에서 적이었던 두 사람이 나눈 마지막 인사가 곡의 제목이 되었습니다. 피아노, 트리오, 오케스트라 버전 등 여러 가지 버전의 사이에서 원곡만이 주는 절제와 여백이 돋보이는 음악이라 잔잔한 겨울밤에 잘 어울리는 곡입니다."
     },
     {
-     "type": "h",
-     "label": "",
-     "text": "- Billboard 200 차트 (앨범 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/eb/cad/imgUrl20261203110148516.jpg"
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/112/49/363/11249363_20230522145855.jpg"
     },
     {
      "type": "h",
      "label": "",
-     "text": "- Artist 100 차트 (아티스트 차트)"
+     "text": "#Bill Evans Trio 'Waltz for Debby (take 1) (Alternate Take)'"
+    },
+    {
+     "type": "p",
+     "text": "Bill Evans가 어린 조카 데비를 위해 쓴 곡으로, 오늘은 오리지널 앨범에 수록된 'Take 2'가 아닌, 재발매판에 보너스 트랙으로 만날 수 있는 'Take 1'을 추천하고 싶습니다. 같은 곡이지만 라이브의 또 다른 매력으로 들을 수 있는 것이 재즈라는 장르의 매력이기도 하죠. 객석의 분위기까지 전해지는 현장감도 놓칠 수 없습니다. 잔잔한 왈츠 리듬과 함께 겨울 저녁의 여유를 즐겨보세요!"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm/album/images/010/33/371/1033371.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#Claude Thornhill 'Snowfall'"
+    },
+    {
+     "type": "p",
+     "text": "1941년 Claude Thornhill이 쓴 피아노 곡을 재즈 오케스트라로 편곡한 곡입니다. 오케스트라로 눈을 그려내는 점이 '첫 눈 (Orchestra Ver.)'과 맞닿아 있어 선곡하였는데요, 다만 이 곡의 눈은 반짝이며 춤추기보다 소리 없이 내려앉는다는 점에서 그 매력이 드러납니다. 느긋한 템포에 클라리넷과 프렌치 호른이 움직이고 그 위로 피아노가 맑게 울리며 눈송이가 하나씩 내려앉는 듯한 장면, 눈이 쌓인 뒤의 고요를 즐겨보세요!"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/090/32/803/9032803_20250520141711.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#Libera 'Carol of the Bells'"
+    },
+    {
+     "type": "p",
+     "text": "어디선가 한 번쯤 들어봤을 법한 익숙한 선율의 'Carol of the Bells'. 다양한 버전으로 사랑받는 곡이지만, 추워질 때면 리베라 소년 합창단의 음악을 플레이리스트에 넣으며 '연말이 다가왔구나'하고 실감합니다. 맑은 종소리처럼 청아하게 울려 퍼지는 합창과 점차 웅장해지는 하모니가 겨울의 설렘을 한층 짙게 만들어줍니다."
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm/album/images/020/40/288/2040288.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "#Remedios 'Childhood Days (From 'Love Letter' Soundtrack)'"
+    },
+    {
+     "type": "p",
+     "text": "하얀 설경으로 기억되는 영화 '러브레터'의 사운드트랙 중 한 곡입니다.  영화가 어린 시절의 풋풋한 사랑을 오래 비추는 회상 장면으로 사랑받는 만큼, 이 곡 또한 지나간 시간을 하나씩 꺼내보게 하는데요. 한 해를 천천히 되짚어보며 다음 해를 준비해 보는 것은 어떨까요?"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm/album/images/021/75/244/2175244.jpg"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ef/dc0/imgUrl20261203110142525.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/30/678/imgUrl20261202045528981.jpg"
+    },
+    {
+     "type": "p",
+     "text": "ⓒ 구본숙(Koo Bon Sook), 사진제공(서울시립교향악단)"
+    },
+    {
+     "type": "p",
+     "text": "최고와 최고가 만나 만들어가는 컬래버레이션, 앞으로도 계속될 SM CLASSICS와 서울시립교향악단의 프로젝트 많은 기대 부탁드립니다♥️"
+    }
+   ]
+  },
+  {
+   "seq": 17429,
+   "date": "2026.12.04",
+   "title": "윈터 이즈 커밍! 겨울을 반기는 플레이리스트☃️💿",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17429",
+   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/d0/4dd/202612021427294847.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "윈터 이즈 커밍! 겨울을 반기는 플레이리스트☃️💿"
+    },
+    {
+     "type": "p",
+     "text": "12월, 어느덧 한 해의 끝자락에 다다랐습니다. 제법 시린 바람에 두꺼운 외투를 여미게 되는 날씨가 앞으로 이어질 텐데요. 도톰한 이불을 꺼내고 난방기기도 재정비하며 월동 준비를 마쳤다면, 이제 음악으로 겨울을 맞이할 차례죠. 추운 계절이면 어김없이 생각나는 겨울 스테디송부터 낭만적인 시즌 K팝까지. 겨울이 왔음을 온몸으로 느끼게 해 줄 플레이리스트를 준비했어요. 멜론이 추천하는 음악과 함께 설레는 겨울을 시작해 보세요💿"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "☃️겨울을 기다리며 아껴둔 멜로디"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/5d/191/20261202131420922.jpg"
+    },
+    {
+     "type": "p",
+     "text": "고소한 냄새로 발길을 붙잡는 붕어빵과 군고구마처럼 추운 계절에 더욱 소중하게 느껴지는 것들이 있죠. 반짝 누릴 수 있는 소소한 즐거움을 손꼽아 기다리며 봄, 여름, 가을부터 설레는 마음으로 동전을 모으곤 합니다. 비슷한 마음으로 차곡차곡 모아 아껴온 팝을 소개할게요. 포근하고 잔잔한 선율과 기분 좋게 흐르는 리듬. 겨울이 오면 꺼내 들으려 꾸렸으니, 소중한 사람과 함께 감상해요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🍵따뜻한 목소리에 한기가 사르르"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/69/bee/202612021303074715.jpg"
+    },
+    {
+     "type": "p",
+     "text": "손끝에 스치는 공기마저 차갑고, 숨을 내쉴 땐 하얀 입김이 피어나는 겨울. 추위에 몸도 마음도 괜스레 움츠러들기 마련입니다. 깊게 스민 겨울의 한기를 포근한 목소리로 녹여보는 건 어떨까요? 따뜻한 라테 한 잔을 마시는 듯한 감미로운 노래를 듣다 보면 어느새 마음 한구석까지 온기가 차오를 거예요. 버스 안에서, 카페에 앉아서, 혹은 가벼운 산책을 즐길 때 편안하게 감상하기 좋은 국내 아티스트들의 곡을 모아봤어요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "❄️코끝이 찡, 듣는 겨울"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/19/f84/20261202130330132.jpg"
+    },
+    {
+     "type": "p",
+     "text": "겨울만의 차가움을 사랑한다면, 이 플레이리스트를 재생해요. 따뜻한 실내를 벗어나 문을 여는 찰나, 훅 끼쳐오는 겨울 향기를 닮았습니다. 시리지만 청명한 공기, 털모자와 목도리 사이 빼꼼 나온 두 뺨에 닿는 차가운 바람이 그대로 느껴질 팝 트랙을 준비했죠. 거리를 거닐며 듣다 보면 어느새 코끝이 찡해지는 겨울의 맛을 제대로 만끽할 수 있을 거예요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🧣겨울이 살포시 내려앉은 K팝"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e3/f27/202612021312239104.jpg"
+    },
+    {
+     "type": "p",
+     "text": "아이돌 음악을 즐겨 듣는다면 그냥 지나치기 아쉬운 플레이리스트예요. 익숙한 타이틀곡 뒤에 숨겨진 수록곡 중에도 차가운 계절의 분위기를 담아낸 보석 같은 음악들이 있거든요. 외출을 준비하며 가볍게 틀어두거나, 창밖 풍경을 바라보며 드라이브를 즐길 때 잘 어울립니다. 발라드, 얼터너티브 R&B, 미디엄 템포 등 장르도 다채로우니 취향 따라 골라 듣는 재미도 쏠쏠하죠."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🗻음악 타고 도착한 눈 내린 일본"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/58/d7c/202612021304385300.jpg"
+    },
+    {
+     "type": "p",
+     "text": "창밖으로 흩날리는 눈송이를 바라보며 J팝을 감상하다 보면, 익숙한 풍경은 어느새 눈이 소복이 쌓인 일본으로 느껴질지도 몰라요. 한 번쯤 들어봤을 익숙한 멜로디부터 한국에서 리메이크되어 사랑받았던 원곡, 반가운 우리나라 아티스트의 일본어 곡까지. 추운 계절과 유난히 잘 어울리는 노래들을 한데 모았습니다. 햇빛 받은 눈처럼 찬란한 사운드를 따라가며 나만의 작은 겨울 여행을 시작해 보는 건 어떠세요?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🕯️추억은 노래에 실려 두둥실"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/a0/421/202612021305025641.jpg"
+    },
+    {
+     "type": "p",
+     "text": "'함께 있단 이유로 행복했었던~', '난 네가 좋은 걸 Love you forever~'. 가사 한 소절만 봐도 노래가 바로 떠오르는 K-캐럴이죠? 매년 겨울이면 거리 곳곳에 울려 퍼지던 노래들이 어느덧 세상에 나온 지 20년이 훌쩍 넘었다고 해요. 마지막으로 소개할 플레이리스트에는 90년대부터 2010년대 초반, 우리의 겨울을 수놓았던 추억의 노래들을 모았어요. 익숙한 멜로디에 귀를 기울이며 잠시 그 시절로 돌아가 보세요. 그날의 풍경, 감정, 어렴풋한 계절의 온도까지. 잊고 있던 기억 하나가 살며시 미소를 데려올지도 모르죠."
+    },
+    {
+     "type": "p",
+     "text": "지금을 온전히 즐기는 것만큼 행복한 일이 또 있을까요? 본격적인 겨울이 시작되는 이 시점, 멜론이 추천하는 플레이리스트와 함께 차가운 바람마저 겨울만의 낭만으로 느껴보세요. 여러분에게 겨울 하면 가장 먼저 떠오르는 노래는 무엇인가요? 함께 나누고 싶은 곡이 있다면 댓글로 살며시 들려주세요☃️💿"
     }
    ]
   }
