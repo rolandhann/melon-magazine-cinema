@@ -1,7 +1,449 @@
 // fetch_magazine.py 가 자동으로 만든 파일입니다. 직접 고치지 말고 스크립트를 다시 실행하세요.
 export const MAGAZINE = {
- "fetchedAt": "2026-12-22 03:12",
+ "fetchedAt": "2026-12-23 02:03",
  "articles": [
+  {
+   "seq": 17459,
+   "date": "2026.12.22",
+   "title": "겨울의 따뜻한 순간을 기록한 문별 (마마무)의 특별한 생일 선물, [BDAY RECORD : 1222]",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17459",
+   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/62/8c0/202612221050427358.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "문별 (마마무) '겨울이 오면 (Our Winter)' MV 촬영 현장"
+    },
+    {
+     "type": "p",
+     "text": "안녕하세요. 멜론 가족 여러분! 매년 생일을 맞아 팬들에게 특별한 추억을 전해온 문별 (마마무)이 올겨울, Special Single Album [BDAY RECORD : 1222]로 여러분을 찾아오게 되었습니다! 이번 싱글은 12월 22일 생일을 기념해 별똥별에게 전하는 한 편의 레코드이자, 겨울의 온기를 오롯이 담아낸 선물 같은 앨범인데요. 문별 (마마무)이 직접 작사와 작곡에 참여해 한층 깊어진 감성을 담아낸 타이틀 곡 '겨울이 오면 (Our Winter)'의 뮤직비디오 촬영 현장으로 함께 가 보실까요?"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "문별 (마마무) Special Single [BDAY RECORD : 1222]"
+    },
+    {
+     "type": "p",
+     "text": "올겨울 마음속에 오래도록 포근한 온기를 남길, [BDAY RECORD : 1222]"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/159/45/544/15945544_20261221171518.jpg"
+    },
+    {
+     "type": "p",
+     "text": "타이틀 곡 '겨울이 오면 (Our Winter)'을 비롯해 생일 기념 영상으로 먼저 공개했던 '흰 눈이 내리던 날 (Make It Christmas)'과 '11:11', 그리고 단독 공연 이후 정식 음원 발매 요청이 쏟아졌던 'Nice 2 meet U'까지, 함께 걸어온 계절의 순간들을 4개의 트랙에 고스란히 기록했습니다."
+    },
+    {
+     "type": "h",
+     "label": "Story",
+     "text": "문별 (마마무) '겨울이 오면 (Our Winter)' MV 촬영 현장"
+    },
+    {
+     "type": "p",
+     "text": "문별 (마마무) Special Single Album의 타이틀 곡 '겨울이 오면 (Our Winter)'은 문별 (마마무)이 직접 작사·작곡에 참여해, 겨울에 느낄 수 있는 따뜻함과 아련한 설렘을 섬세하게 그려낸 곡입니다. 마치 소중한 사람에게 건네는 연말 선물처럼 포근한 무드가 가득 담긴 '겨울이 오면 (Our Winter)'의 MV 촬영 현장으로 함께 가보실까요?"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/bb/9bc/202612221100595400.jpg"
+    },
+    {
+     "type": "p",
+     "text": "저 빨간 우체통에 편지 넣으면 문별 (마마무)한테 닿나요?\n내용: 문별 (마마무) 님, 당신의 귀여움이 대한민국 법에 위배되지는 않지만\n제 심장에는 명백한 불법 침입임을 알려드립니다. (수신인: 별똥별 일동)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/73/c34/202612221102139174.jpg"
+    },
+    {
+     "type": "p",
+     "text": "카메라 감독님: (이 각도는 너무 예술인데...)\n문별 (마마무): (그냥 가만히 서 있었을 뿐)\n별똥별: (옆선 보고 이미 벽치는 중)\n이 컷 찍으신 분 연말에 보너스 꼭 받으셔야 함 진짜로."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/4d/993/202612221102425761.jpg"
+    },
+    {
+     "type": "p",
+     "text": "저 문 너머를 바라보는 문별 (마마무)...\n혹시 택배 기다리는 거면 문 열어주세요 저 지금 문 앞에 서 있거든요 📦\n오늘부터 제 직업은 문별 (마마무) 집 앞 택배기사입니다. (단호)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/cc/73c/202612221103366475.jpg"
+    },
+    {
+     "type": "p",
+     "text": "Q. 겨울이 오면 뭐가 제일 좋아요?\nA. 문별 (마마무) 콧대 위에 내려앉은 햇살이랑\n목도리에 턱끝까지 파묻힌 문별 (마마무) 볼살이요.\n(반박 시 별똥별 아님)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/45/56c/202612221104051966.jpg"
+    },
+    {
+     "type": "p",
+     "text": "창밖에 눈이 내리나... 별똥별이 내리나...\n는 아니고 그냥 문별 (마마무) 미모가 하늘에서 뚝 떨어졌을 뿐.\n하늘색 목도리에 얼굴 반 파묻힌 문별 (마마무) 보니까\n올겨울 보일러 안 틀어도 집 안이 따뜻해짐;;"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/d6/538/202612221104399621.jpg"
+    },
+    {
+     "type": "p",
+     "text": "어떡하지... 나 방금 두 손 모은 문별 (마마무)이랑 눈 마주쳤는데\n오늘부터 내 폰 비번 1222로 바꿔야 할 것 같아...\n아니 누가 겨울에 이렇게 무해하게 귀여우래요 진짜 (유죄)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/d7/4f9/202612221105138791.jpg"
+    },
+    {
+     "type": "p",
+     "text": "경고: 이 사진을 보신 분은 즉시 문별 (마마무)에게 입덕하셔야 합니다.\n안경+니트+턱 괴기 조합은 유죄거든요...\n지금 내 눈앞에 있는 게 문별 (마마무)인지\n겨울 로맨스 영화 주인공인지 분간이 안 감... (이마 탁)"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/95/62e/202612221105366422.jpg"
+    },
+    {
+     "type": "p",
+     "text": "산타 할아버지: 올해 착한 일 많이 한 별똥별한테 무슨 선물 줄까~\n별똥별: 다른 거 필요 없고요 저기 문별 (마마무) 하나만요.\n산타 할아버지: 그건 나도 소장하고 싶어서 안 돼."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/16/4ad/20261222110614960.jpg"
+    },
+    {
+     "type": "p",
+     "text": "빨간 난로 옆에서 캠코더 만지작거리는 문별 (마마무)...\n지금 그 캠코더로 뭐 찍고 있나요?\n혹시 내 심장 저격하는 브이로그인가요?\n맞다면 이미 치명상 입었으니 119 대신 1222 불러주세요 🚑❤️"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/36/28a/20261222110636198.jpg"
+    },
+    {
+     "type": "p",
+     "text": "별 키링 달린 캠코더 들고 웃는 거 진짜 반칙 아니냐고 ㅜㅜ\n바람도 문별 (마마무) 머리카락만 살랑살랑 불어주네...\n저 미소 하나에 별똥별 1222만 명 일동 기절 완료 💫"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/aa/dbe/202612221106522693.jpg"
+    },
+    {
+     "type": "p",
+     "text": "겨울 들판 한가운데 서 있는 롱코트 문별 (마마무)으로 마무리!\n비율도 비주얼도 1222점 만점에 122200점 드립니다 🌟"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "문별 (마마무) Special Single [BDAY RECORD : 1222]"
+    },
+    {
+     "type": "p",
+     "text": "올겨울 가장 따뜻한 선물이 될 문별 (마마무)의 Special Single Album [BDAY RECORD : 1222]!\n12월 22일 오후 6시, 문별 (마마무)이 정성스레 포장해 보낸 타이틀 곡 '겨울이 오면 (Our Winter)'과 4개의 트랙으로 포근한 연말 보내시길 바라며, 많은 사랑과 관심 부탁드립니다! 🎁✨"
+    },
+    {
+     "type": "h",
+     "label": "Official Photo",
+     "text": "문별 (마마무) '겨울이 오면 (Our Winter)'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/dd/866/202612221109355026.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/11/0ce/202612221109398952.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/6d/87d/20261222110942808.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/c0/e37/20261222110945363.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Official MV",
+     "text": "문별 (마마무) '겨울이 오면 (Our Winter)'"
+    },
+    {
+     "type": "h",
+     "label": "From 문별 (마마무)",
+     "text": "To Melon"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/eb/b23/20261222111126170.jpg"
+    }
+   ]
+  },
+  {
+   "seq": 17419,
+   "date": "2026.12.22",
+   "title": "[2026 연말결산] 눈부신 골든 아워를 써 내려간 ATEEZ(에이티즈)의 2026년 Data는?✨",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17419",
+   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/da/798/202612171019409061.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "",
+     "text": "Intro"
+    },
+    {
+     "type": "p",
+     "text": "어느덧 반환점을 돌며 연말의 열기를 더욱 뜨겁게 달구고 있는 멜론 '2026 연말결산'! 올 한 해 우리의 플레이리스트를 채워준 아티스트들의 빛나는 기록을 데이터로 되짚어보는 여정이 계속되고 있습니다.🍈\n\n단순한 순위 나열을 넘어, 수많은 스트리밍 숫자 속에 담긴 아티스트의 값진 성취와 서사를 깊이 있게 조명하는 이번 캠페인. 반환점을 맞이한 네 번째 페이지를 장식할 주인공은 바로 ATEEZ(에이티즈)입니다!\n\n한 해 동안 쉴 틈 없는 음악적 행보로 멜로너들의 플레이리스트를 강렬하게 채워준 ATEEZ(에이티즈)의 압도적인 스트리밍 기록부터, 2026년을 금빛으로 물들인 'GOLDEN HOUR' 시리즈의 성과, 전 세계를 뒤흔든 글로벌 커리어 하이와 팬덤 'ATINY(에이티니)'를 위한 깜짝 선물까지. 데이터 너머에 담긴 ATEEZ(에이티즈)의 찬란한 2026년, 지금 바로 만나보시죠! 🎧✨"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "# 총 7,582만 스트리밍"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/40/988/imgUrl20261215032330120.jpg"
+    },
+    {
+     "type": "p",
+     "text": "2026년 한 해, ATEEZ(에이티즈)는 특유의 강렬한 에너지와 폭넓은 음악적 스펙트럼으로 멜론에서 가파른 상승세를 기록했습니다. 올 한 해 ATEEZ(에이티즈)의 누적 스트리밍 카운트는 총 7,582만 회 이상을 달성했는데요. 이는 2025년 연간 누적 스트리밍인 2,814만 회 이상과 비교해 2.6배 이상 껑충 뛰어오른 수치로, 올해 유독 뜨거웠던 음원 화력을 입증합니다.\n\n청취자 규모 역시 폭발적으로 확장되었습니다. 2025년 56만 명 이상이었던 연간 누적 청취자 수가 2026년에는 171만 명 이상으로 정확히 3배 이상 증가하며, 신규 리스너들의 폭발적인 유입과 한층 두터워진 음악적 파급력을 보여주었죠.\n\n2026년 한 해 동안 가장 많은 사랑을 받은 곡은 'BAD'로, 멜론 일간 TOP100 7위를 기록했으며 총 149만 명 이상의 청취자에게 3,103만 회 이상 재생되며 올해의 대표곡으로 자리매김했습니다. 신곡의 흥행과 더불어 기존 발매곡인 'Ice On My Teeth'는 198만 회 이상, 'WAVE' 189만 회 이상으로  역시 식지 않는 인기를 이어가며 롱런 파워를 과시했습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "# ATEEZ(에이티즈)의 GOLDEN HOUR🏆"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/89/33e/imgUrl20261215032337953.jpg"
+    },
+    {
+     "type": "p",
+     "text": "'GOLDEN HOUR' 시리즈로 완성한 2026년은 ATEEZ(에이티즈)의 열일 행보가 그 어느 때보다 빛난 해였습니다. 2월 발매한 미니 13집 [GOLDEN HOUR : Part.4]를 시작으로 [GOLDEN HOUR : Part.5], 그리고 11월 발매한 미니 15집 [GOLDEN HOUR : Part.6]까지 한 해 동안 무려 세 장의 국내 앨범을 선보이며 자신들만의 찬란한 '골든 아워'를 써 내려갔죠.\n\n특히 2026년 발매된 'GOLDEN HOUR' 시리즈 앨범 중 올해 최다 재생곡인 [GOLDEN HOUR : Part.5]의 타이틀곡 'BAD'와, [GOLDEN HOUR : Part.4] 타이틀곡 'Adrenaline'이 460만회 이상 재생, [GOLDEN HOUR : Part.6]의 선공개곡 'Drip'은 363만 회 이상 재생되는 등 매 컴백마다 한계 없는 음악적 진화를 데이터로 입증했습니다. 여기에 'BAD'의 중독성 강한 포인트 안무가 숏폼 챌린지 열풍을 일으킨 데 이어, 온라인 콘텐츠 속 '9트쫑' 활약으로 유쾌한 매력까지 발산하며 대중적인 화제성을 견인했죠. 이처럼 음원과 퍼포먼스, 다채로운 매력까지 모두 사로잡은 완벽한 한 해를 완성하며 MMA2026에서 베스트 퍼포먼스 남자와 핫트렌드 부문을 수상하는 기쁨도 누렸습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "# 빌보드 200 통산 4회 1위, 멈추지 않는 글로벌 항해🌊"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/75/b97/imgUrl20261215032605357.jpg"
+    },
+    {
+     "type": "p",
+     "text": "멜론 스트리밍 데이터를 넘어, 2026년은 ATEEZ(에이티즈)가 '글로벌 톱 티어' 아티스트로서 새로운 이정표를 세운 해였는데요. 올해에만 두 차례 미국 빌보드 메인 앨범 차트 '빌보드 200' 정상에 오르며 통산 4번째 1위라는 대기록을 달성했고, 2020년대 '톱 10' 최다 진입 그룹 타이틀까지 거머쥐었습니다. 또한 빌보드 '2026 연말 결산 차트'에서도 앨범 판매량 및 월드 앨범 관련 주요 부문 상위권에 이름을 올리며 글로벌 인기를 실감케 했죠.\n\n일본 시장에서도 7월 발매한 싱글 5집 [BAD (Japanese Ver.)]와 11월 미니 15집 [GOLDEN HOUR : Part.6]가 오리콘 및 빌보드 재팬 주요 차트 최상위권을 휩쓸며 막강한 현지 인기를 증명했습니다. 2026년의 눈부신 커리어 하이를 발판 삼아, 다가올 2027년 2월 도쿄와 고베에서 막을 올리는 새 월드투어 'ZERO TO ALL'로 이어질 ATEEZ(에이티즈)와 ATINY의 다음 항해가 더욱 기대됩니다.\n\n* 해당 매거진 내 데이터는 2026. 12. 20. 까지 집계된 데이터를 기반으로 작성되었습니다."
+    },
+    {
+     "type": "h",
+     "label": "Playlist",
+     "text": "2026년의 ATEEZ(에이티즈)"
+    },
+    {
+     "type": "p",
+     "text": "ATEEZ(에이티즈)의 2026년을 대표하는 곡들로 준비된 플레이리스트! 지금 바로 들어보세요.🎧"
+    },
+    {
+     "type": "h",
+     "label": "Video",
+     "text": "멜론 2026 연말결산 - ATEEZ(에이티즈)"
+    },
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "아뭘듣 겨울 스페셜 - ATEEZ(에이티즈)"
+    },
+    {
+     "type": "p",
+     "text": "추운 겨울에 온기를 더해줄 ATEEZ(에이티즈) 여덟 멤버의 음악 취향 가득한 겨울 플레이리스트를 만나 보세요! ☃️"
+    },
+    {
+     "type": "h",
+     "label": "Exclusive Photo",
+     "text": "2026 by ATEEZ(에이티즈)"
+    },
+    {
+     "type": "p",
+     "text": "ATEEZ(에이티즈)에게 2026년은 어떤 한 해였을까요? ATEEZ(에이티즈)가 직접 전하는 2026년을 만나 보세요.📸"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "*홍중"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/7c/67c/imgUrl20261215032655391.jpg"
+    },
+    {
+     "type": "p",
+     "text": "에이티니랑"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/2f/d2d/imgUrl20261215032700879.jpg"
+    },
+    {
+     "type": "p",
+     "text": "같이 보고싶은 하늘!"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "*성화"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/43/c8b/imgUrl20261215032706364.jpg"
+    },
+    {
+     "type": "p",
+     "text": "행복한 하루🍀"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/9c/01b/imgUrl20261215032712694.jpg"
+    },
+    {
+     "type": "p",
+     "text": "가오슝 과일가게!"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "*윤호"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/02/7a9/imgUrl20261215032719559.jpg"
+    },
+    {
+     "type": "p",
+     "text": "MMA티니꼬~~"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/58/e01/imgUrl20261215032727420.jpg"
+    },
+    {
+     "type": "p",
+     "text": "가을이었다..."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "*여상"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/b0/754/imgUrl20261215032738952.jpg"
+    },
+    {
+     "type": "p",
+     "text": "헤헷"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/cc/e86/imgUrl20261215032743838.jpg"
+    },
+    {
+     "type": "p",
+     "text": "친구랑 일본여행에서 놀러갔을 때 찍은 사진"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "*산"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/2d/a3c/imgUrl20261215032754227.jpg"
+    },
+    {
+     "type": "p",
+     "text": "안뇽"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f8/bdf/imgUrl20261215032800810.jpg"
+    },
+    {
+     "type": "p",
+     "text": "서울의 밤"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "*민기"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/23/819/imgUrl20261215032806314.jpg"
+    },
+    {
+     "type": "p",
+     "text": "왜 째려봐?"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/3e/fe1/imgUrl20261215032812015.jpg"
+    },
+    {
+     "type": "p",
+     "text": "곧 크리스마스당"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "*우영"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ad/bc7/imgUrl20261215032821069.jpg"
+    },
+    {
+     "type": "p",
+     "text": "그림자도 같이 브이"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f9/03f/imgUrl20261215032826283.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이쁘다 윤슬"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "*종호"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/0c/11e/imgUrl20261215032831405.jpg"
+    },
+    {
+     "type": "p",
+     "text": "수트입고 찰칵"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/64/b7b/imgUrl20261215032839551.jpg"
+    },
+    {
+     "type": "p",
+     "text": "노을 맛집"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🍯Tip!"
+    },
+    {
+     "type": "p",
+     "text": "오직 멜론에서만! 받을 수 있는 ATEEZ(에이티즈)의 독점 유닛 포토카드는 'ATEEZ(에이티즈)' 팬맺기와 2026 ATEEZ(에이티즈) 또는 ATEEZ(에이티즈) 겨울 아뭘듣 플레이리스트를 많이 들을수록 당첨 확률이 높아집니다👀 이 외에도 2026 연말결산 스탬프 이벤트도 진행중에 있으니, 많은 참여 부탁드려요!"
+    }
+   ]
+  },
   {
    "seq": 17452,
    "date": "2026.12.18",
@@ -180,6 +622,137 @@ export const MAGAZINE = {
     {
      "type": "img",
      "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1d/87e/imgUrl20261216040044321.jpg"
+    }
+   ]
+  },
+  {
+   "seq": 17448,
+   "date": "2026.12.18",
+   "title": "주우재 EP [my seat] 발매 기념 멜론 매거진",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17448",
+   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/eb/33a/202612171107483728.png/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "주우재 EP [my seat] 발매 기념 멜론 매거진"
+    },
+    {
+     "type": "p",
+     "text": "멜론 가족 여러분, 안녕하세요!\n주우재가 첫 EP [my seat]를 발매하며 본격적인 신인가수로서의 첫발을 내디뎠습니다!\n\n다양한 무대에서 자신만의 매력을 보여준 주우재가 이번에 선택한 곳은 바로 녹음 부스 안 마이크 앞이었는데요. 좋아하는 음악을 들으며 쉬어가던 자신의 자리를 이번에는 직접 부른 노래로 채우고, 그 자리를 리스너에게 기꺼이 내어주는 마음을 앨범에 담았습니다.\n\n10CM, 고영배부터 이무진, 최유리, 소수빈, 선우정아까지 국내 대표 싱어송라이터들이 작곡진으로 참여해 앨범의 완성도를 높였습니다. 이무진이 선물한 메인 타이틀곡 '사진사'는 경쾌한 사운드와 귀에 맴도는 후렴 위로 주우재의 산뜻한 보컬이 더해져 사진으로 남겨두고 싶은 청춘의 한 페이지를 그려내고, 소수빈이 주우재를 위해 작사, 작곡한 서브 타이틀곡 '그런 기억쯤으로 남겨두세요'는 담담한 목소리와 풍성하게 번지는 스트링으로 이별 뒤에 남은 애틋함을 전합니다.\n\n처음으로 자신의 노래를 녹음하던 날, 주우재는 어떤 모습이었을까요? 멜론 가족 여러분에게만 특별히 공개하는 [my seat] 녹음 현장 비하인드! 지금 바로 만나러 가보실까요?"
+    },
+    {
+     "type": "h",
+     "label": "Album",
+     "text": "주우재 [my seat]"
+    },
+    {
+     "type": "p",
+     "text": "여기는 원래 제 자리인데요.\n여러분도 한번 앉아보실래요?"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/157/50/515/15750515_20261217160835.jpg"
+    },
+    {
+     "type": "p",
+     "text": "1. I Don't Need A Love Song\nLyrics by 10CM, 고영배 | Composed by 10CM, 고영배 | Arranged by 10CM, 고영배, 이요한\n\n2. 사진사\nLyrics by 초록병본부 | Composed by 초록병본부 | Arranged by 초록병본부\n\n3. 무얼 위해\nLyrics by 최유리 | Composed by 최유리 | Arranged by 문지혁\n\n4. 그런 기억쯤으로 남겨두세요\nLyrics by 소수빈 | Composed by 소수빈 | Arranged by 서동환\n\n5. 내 자리\nLyrics by 선우정아 | Composed by 선우정아 | Arranged by 선우정아"
+    },
+    {
+     "type": "h",
+     "label": "Official Photo",
+     "text": "주우재 [my seat]"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/3e/198/imgUrl20261215055759756.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/76/d3c/imgUrl20261215055803331.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/63/09c/imgUrl20261215055806908.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Official MV",
+     "text": "주우재 '사진사'"
+    },
+    {
+     "type": "h",
+     "label": "Story",
+     "text": "주우재 [my seat] 녹음 현장 비하인드"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/06/ebe/imgUrl20261215055813674.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ea/71e/imgUrl20261215055816801.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/cf/6e5/imgUrl20261215055820837.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/b6/472/imgUrl20261215055824329.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/30/ef7/imgUrl20261215055827712.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/7d/aa4/imgUrl20261215055831366.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/3f/dff/imgUrl20261215055835112.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/5b/a8e/imgUrl20261215055838671.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/fa/3e0/imgUrl20261215055842749.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e9/df5/imgUrl20261215055847548.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/51/c9d/imgUrl20261215055851313.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d4/add/imgUrl20261215055854888.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/3f/d07/imgUrl20261215055901694.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/78/a6c/imgUrl20261215055906370.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/3a/7ed/imgUrl20261215055912065.jpg"
+    },
+    {
+     "type": "h",
+     "label": "From 주우재",
+     "text": "To Melon"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/18/624/imgUrl20261215055943712.jpg"
     }
    ]
   },
@@ -825,103 +1398,6 @@ export const MAGAZINE = {
    ]
   },
   {
-   "seq": 17443,
-   "date": "2026.12.15",
-   "title": "한 사람의 마음을 지키는 소리, 그리고 그 소리의 깊이. 민은경 [십장, 초경]",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17443",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/8f/0d3/imgUrl20261210092516801.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "한 사람의 마음을 지키는 소리, 그리고 그 소리의 깊이. 민은경 [십장, 초경]"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/fd/9c3/imgUrl20261209114953737.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "소리는 시간을 품는다."
-    },
-    {
-     "type": "p",
-     "text": "한 사람의 목소리 안에는 오랜 시간 쌓아온 수련과 스승에게서 이어받은 가르침, 그리고 자신만의 해석으로 완성해 온 예술적 시간이 함께 담긴다. 판소리는 그 시간을 목소리 하나로 증명하는 예술이다.\n\n소리꾼 민은경의 [십장, 초경]은 춘향가의 두 대목을 통해 한 인물의 가장 극적인 순간을 들려준다. 변학도의 수청을 거부하고 열 차례의 매질을 견디는 춘향의 '십장가', 그리고 옥중에 홀로 남겨진 춘향이 깊어가는 밤과 마주하는 '초경'. 서로 다른 정서와 장면을 품은 두 대목은 춘향의 강인함과 인간적인 내면을 동시에 드러낸다.\n\n이 음반을 조금 더 깊이 들여다보면 두 개의 소리 대목을 기록한 것 이상의 이야기가 보인다. 한 소리꾼이 전통을 받아들이고, 자신의 시간으로 소화하며, 다시 다음 세대와 청중에게 건네는 과정이다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "소리의 시작, 그리고 이어지는 시간"
-    },
-    {
-     "type": "p",
-     "text": "민은경의 소리 인생은 어린 시절 목포에서 시작됐다. 초등학교 5학년, 안애란 명창을 만나 판소리에 입문했고, 서울로 이주한 뒤에는 성우향 명창에게 본격적으로 소리를 배웠다. 성우향 명창에게 전수받은 김세종제 춘향가는 민은경의 음악적 정체성을 이루는 뿌리다. 스승의 소리를 익히려 매일 새벽부터 이어간 연습, 소리를 대하는 태도와 자세를 배운 시간은 오늘의 그를 이해하는 출발점이 된다.\n\n성우향 명창은 제자에게 소리를 대충 해서는 안 된다는 가르침과 함께 큰 산과 같은 소리를 하라는 당부를 전했다고 한다. 소리의 크기만을 뜻하는 말은 아닐 것이다. 오랜 수련으로 깊이를 갖추고, 한 대목을 온전히 감당할 수 있는 예술가로 자라라는 뜻에 가까울 것이다.\n\n민은경은 이 가르침 위에서 판소리의 전통을 익히는 한편, 국립창극단에서 다양한 무대를 경험했다. 창극 안에서 음악성과 연기력을 함께 키워 온 이력은 판소리의 서사와 인물을 입체적으로 읽어 내는 힘이 되었다."
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/151/72/354/15172354_20261117174030.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/80/0bb/imgUrl20261209115002017.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "김세종제 춘향가, 전통의 깊이를 오늘의 소리로"
-    },
-    {
-     "type": "p",
-     "text": "김세종제 춘향가는 동편제의 꿋꿋한 기상과 서편제의 섬세한 정서가 어우러진 소리로 알려져 있다. 판소리에서 '제(바디)'는 스승에게서 제자로 전해지며 다듬어진 소리의 짜임을 말한다. 단단한 장단의 틀 안에서 유연하게 변하는 선율과 풍부한 감정 표현이 이 소리의 특징이다. 민은경이 이어받은 성우향 명창의 김세종제 춘향가에는 오랜 전승 과정에서 다듬어진 사설과 음악적 특징이 고스란히 담겨 있다.\n\n그러나 전통을 계승하는 일은 스승의 소리를 그대로 재현하는 데서 끝나지 않는다. 전해진 소리를 충분히 이해하고 자신의 호흡과 공력으로 소화해 새로운 생명력을 불어넣어야 한다. 민은경의 소리는 전통에 대한 충실함 위에 무대 예술가로서의 표현력이 더해진 지점에 놓여 있다. 힘 있게 밀어 올리는 성음과 단단한 발성, 인물의 감정을 세밀하게 드러내는 표현이 그 매력이다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/14/6b6/imgUrl20261209115007035.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "'십장가', 꺾이지 않는 마음의 소리"
-    },
-    {
-     "type": "p",
-     "text": "'십장가'는 춘향의 절개와 의지가 가장 극적으로 드러나는 대목이다. 변학도의 수청을 거부한 춘향은 매질을 당하면서도 뜻을 굽히지 않는다. 매가 거듭될수록 육체의 고통은 깊어지지만, 춘향의 마음은 오히려 더 선명해진다. 사랑하는 사람을 향한 믿음이자 자신의 선택을 지키려는 의지다.\n\n이 대목의 소리꾼에게는 강한 성음 이상의 것이 요구된다. 고통과 분노, 슬픔과 의연함이 한 인물 안에서 교차하는 순간을 음악으로 설득해야 한다. 장단의 흐름과 사설의 긴장감, 소리의 강약과 호흡이 맞물릴 때 춘향의 절박한 심정이 청중에게 전해진다. '십장가'의 힘은 고통을 그려 내는 데서 멈추지 않는다. 그 고통 속에서도 끝내 자신의 마음을 지키는 단단한 진심이 담겨 있다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "'초경', 깊어가는 밤과 마주한 인간의 내면"
-    },
-    {
-     "type": "p",
-     "text": "'십장가'가 외부의 폭력에 맞서는 춘향을 보여준다면, '초경'은 그 모든 일을 견딘 뒤 홀로 남겨진 춘향의 내면으로 시선을 옮긴다. 옥중의 밤은 길고 적막하다. 주변에서 들려오는 낯선 소리와 어둠은 춘향의 불안과 두려움을 더욱 깊게 한다. 사랑하는 이를 향한 그리움과 언제 끝날지 모르는 고통 속에서 춘향은 현실과 환영의 경계를 오간다.\n\n이 대목의 매력은 감정의 폭과 소리의 표현 가능성에 있다. 가장 느린 장단인 진양조 위에서 저음과 고음을 넘나드는 폭넓은 성음, 긴 호흡으로 이어지는 소리, 바람과 부엉이 등 주변의 소리를 그려 내는 다채로운 표현이 춘향이 마주한 밤의 풍경을 생생하게 펼쳐 낸다.\n\n'초경'은 소리꾼의 기량뿐 아니라 인물의 감정을 얼마나 깊이 이해하는지를 보여주는 대목이기도 하다. 높은 소리를 내고 긴 호흡을 유지하는 기술을 넘어, 그 소리가 왜 필요한지, 그 순간 춘향이 무엇을 느끼는지를 전해야 하기 때문이다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/db/602/imgUrl20261209115013912.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "오늘의 명창, 민은경"
-    },
-    {
-     "type": "p",
-     "text": "2026년은 민은경에게 의미 있는 성취가 이어진 해다. 9월에는 임방울국악제 판소리 명창부 대상인 대통령상을 받았고, 11월에는 2026 KBS국악대상 판소리상 수상자로 선정됐다. 이 결과는 수상 기록에 그치지 않는다. 오랜 시간 쌓아 온 공력과 무대 경험, 이어받은 소리를 오늘의 관객에게 건네는 예술가로서의 역할이 함께 인정받은 것이다.\n\n국립창극단 수석 단원으로서 창극과 판소리를 넘나든 시간도 그의 예술 세계를 이루는 한 축이다. 인물의 감정을 목소리로 전하면서 무대 위에서 서사를 완성해 온 경험이 그의 소리를 더욱 풍부하게 해 왔다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "전통은 누군가의 목소리로 다시 살아난다"
-    },
-    {
-     "type": "p",
-     "text": "[십장, 초경]은 춘향가의 두 대목으로 서로 다른 두 개의 마음을 들려준다. 고통 앞에서도 꺾이지 않는 의지와 깊은 밤 홀로 남겨진 이의 외로움. 강인함과 나약함, 절개와 그리움은 서로 대립하는 감정이 아니라 한 사람의 삶 안에 함께 존재하는 마음이다. 민은경은 이 두 장면으로 춘향을 더욱 입체적으로 그려내고, 스승에게 이어받은 소리의 전통과 자신이 쌓아 온 시간, 무대에서 얻은 경험을 하나의 목소리에 담는다.\n\n전통은 오래되었다는 이유만으로 살아남지 않는다. 누군가 그것을 깊이 이해하고, 자신의 삶으로 다시 표현하며, 다음 사람에게 전할 때 비로소 지금의 예술로 존재한다. [십장, 초경]은 그렇게 이어져 온 소리의 시간에 관한 기록이다. 춘향의 이야기를 빌려 자신의 소리를 들려주고, 오래된 판소리 한 대목을 오늘의 감각으로 다시 마주하게 한다. 한 사람의 마음을 지키기 위해 시작된 소리, 그리고 그 마음을 전하기 위해 오랜 시간을 걸어온 소리꾼. 그의 소리는 지금도 그렇게 이어지고 있다."
-    }
-   ]
-  },
-  {
    "seq": 17417,
    "date": "2026.12.15",
    "title": "[2026 연말결산] 데뷔 1년 만에 대세로! Hearts2Hearts (하츠투하츠)의 2026년 Data는?✨",
@@ -1128,866 +1604,354 @@ export const MAGAZINE = {
    ]
   },
   {
-   "seq": 17445,
-   "date": "2026.12.11",
-   "title": "한 눈에 보는 12월 둘째 주 빌보드 소식",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17445",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/50/a22/imgUrl20261209044557802.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "금주의 빌보드 소식",
-     "text": "2026년 12월 둘째 주"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1f/e95/imgUrl20261209044547961.jpg"
-    },
-    {
-     "type": "p",
-     "text": "빌보드 소식을 한 큐에 알아보는 시간!\n\n이번 주 빌보드를 뜨겁게 달군 핫 이슈들,\n그리고 전 세계인들이 주목하는\n빌보드 메인 차트 순위까지\n\n한 주간 주목할 만한 빌보드 소식들을\n짧고 굵게 정리해 드립니다.\n본문을 읽으며 추가해 둔 관련 음악들도\n함께 감상해 보세요!"
-    },
-    {
-     "type": "h",
-     "label": "3 HOT ISSUES",
-     "text": "한 주간 어떤 이슈가 있었을까?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 크리스마스의 여왕, 왕좌를 되찾다"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/71/81e/imgUrl20261209044956735.jpg"
-    },
-    {
-     "type": "p",
-     "text": "크리스마스를 앞두고 HOT 100에도\n본격적인 시즌송 열풍이 불어왔습니다.\nMariah Carey의\n'All I Want for Christmas Is You'가\n지난주 2위에서 1위로 올라서\n통산 23주째 왕좌를 차지했는데요.\n과연 올겨울 Mariah Carey가\nElla Langley의 HOT 100 역대 최장\n1위 기록인 30주에 얼마나 근접할 수\n있을지 귀추가 주목됩니다.\n\n이번 주 TOP 10은 단 한 곡을 제외하고\n모두 크리스마스 시즌송으로 채워졌습니다.\n지난주까지 통산 30주간 1위를 기록한\nElla Langley의 'Choosin' Texas'는\n7위로 밀려났지만, 유일한 비시즌송으로\nTOP 10에 이름을 올렸습니다.\n\nBobby Helms의 'Jingle Bell Rock'이\n2위에 안착한 가운데,\nWHAM!의 'Last Christmas'와\nBrenda Lee의\n'Rockin' Around The Christmas Tree'가\n각각 3위와 4위를 차지하며\n오랜 세월 사랑받아 온 캐럴 명곡들의\n저력을 확인할 수 있었습니다.\n\n비교적 최근에 탄생한 시즌송들도\n전통적인 캐럴 못지않은 인기를\n누리고 있는데요.\nAriana Grande의 'Santa Tell Me'와\nKelly Clarkson의\n'Underneath The Tree'가 각각\n6위와 8위에 자리했으며,\nOlivia Rodrigo의\n'take me home (4 christmas)' 역시\n79위에서 53위로 순위를 끌어올리며\n세대를 아우르는 캐럴 경쟁에\n합류했습니다.\n\n시즌송 사이에서 반가운 얼굴도\n만나볼 수 있었습니다.\nCarly Rae Jepsen의\n'Run Away With Me'가\n게임 'GTA6'에 삽입된 것을 계기로\n이번 주 89위에\n처음으로 이름을 올렸는데요.\n2015년 발매된 앨범 [Emotion]의\n오프닝 트랙으로 발매 당시에는\nHOT 100 진입에\n성공하지 못했던 작품입니다.\n그런 의미에서 11년 만에 이뤄낸 첫 차트인은\n더욱 뜻깊은 성과라 할 수 있겠네요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Pink Floyd, 역사적인 1,000주"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d1/6aa/imgUrl20261209045025222.jpg"
-    },
-    {
-     "type": "p",
-     "text": "게임 음악의 흥행이 앨범 차트에서도\n계속되고 있습니다.\nGTA6의 사운드트랙\n[Grand Theft Auto VI: The Album]이\n2주 연속 1위를 차지했는데요.\n게임을 통해 접한 음악이 실제 음원 소비로\n이어지면서 게임과 음악 산업의\n시너지를 보여주고 있습니다.\n\n크리스마스 시즌의 영향 역시\n피해 갈 수 없었습니다.\nBing Crosby의 [Ultimate Christmas]가\n8위에서 3위로 뛰어올랐으며,\nMichael Buble의 [Christmas]도\n5위에 안착했습니다.\n이들을 비롯한 크리스마스 앨범들이\nTOP 10의 절반을 차지했네요.\n\n시즌 앨범들의 공세 속에서도\nNoah Kahan의 [The Great Divide]는\n6위에서 4위로 두 계단 전진하며\n꾸준한 인기를 입증했습니다.\n\n또한 빌보드 역사에 남을\n기념비적인 기록도 탄생했습니다.\nPink Floyd의 명반\n[The Dark Side Of The Moon]이\n123위에 자리하며 Billboard 200 역사상\n최초로 통산 1,000주 차트인이라는\n대기록을 달성했는데요.\n1973년 발매 이후 반세기가 넘는 시간 동안\n세대를 거듭하며 사랑받아 온 작품의\n변함없는 가치를 실감하게 합니다.\n\n신보 중에서는 푸에르토리코 출신의\n래퍼 Anuel AA가 발표한\n[Real Hasta La Muerte II]가\n가장 높은 순위인 16위로 진입했습니다.\n다섯 번째 정규 앨범으로,\n라틴 트랩과 레게톤을 기반으로 한\n총 23곡이 수록되어 있는데요.\n이번 작품으로 Top Latin Albums에서도\n5년 만에 1위를 차지하며\n성공적인 컴백을 알렸습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Olivia Rodrigo와 돌아온 겨울 강자들"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d8/e4b/imgUrl20261209045356076.jpg"
-    },
-    {
-     "type": "p",
-     "text": "이번 주 아티스트 차트에서는\nOlivia Rodrigo가 1위를 탈환했습니다.\n정규 앨범의 장기 흥행에 더해\n크리스마스 시즌송까지 인기를 얻으며\n다시 한번 가장 높은 자리에 올랐네요.\n\nAriana Grande 역시\n기존 발표곡들의 꾸준한 인기와\n크리스마스 시즌송의 활약에 힘입어\n5위로 순위를 높였습니다.\n\n그외 상위권 아티스트들의 순위에는\n큰 변화가 없는 가운데,\n크리스마스 시즌을 대표하는\n아티스트들의 약진이 눈에 띄는데요.\n\nNat King Cole이 열 계단을 뛰어올라\n7위에 이름을 올렸으며,\n싱글 차트 1위를 탈환한 Mariah Carey와\n매년 겨울 앨범 차트에서 활약하는\nMichael Buble도 각각 9위와 10위로\nTOP 10에 합류했습니다.\n\n싱글과 앨범을 아우르는 시즌송의 인기가\n아티스트 차트에도 반영되면서\n크리스마스가 가까워질수록\n상위권 구도에도 적잖은 변화가\n나타날 것으로 보입니다."
-    },
-    {
-     "type": "h",
-     "label": "빌보드 메인 차트 순위",
-     "text": "전 세계를 뒤흔든 곡, 앨범, 아티스트?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- HOT 100 차트 (싱글 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ad/19a/imgUrl20261209045106143.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Billboard 200 차트 (앨범 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/9c/360/imgUrl20261209045112455.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Artist 100 차트 (아티스트 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/7f/e6f/imgUrl20261209045119368.jpg"
-    }
-   ]
-  },
-  {
-   "seq": 17430,
-   "date": "2026.12.11",
-   "title": "연말 약속은 이 플레이리스트와 함께!😎🎄",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17430",
-   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/2d/16c/202612080923377241.jpg/melon/quality/90/optimize",
+   "seq": 17447,
+   "date": "2026.12.14",
+   "title": "김지웅 (ZEROBASEONE) 미니 1집 [NOISE IN BLUE] 발매 기념 멜론 매거진",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17447",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f2/235/imgUrl20261214103837032.jpg/melon/quality/90/optimize",
    "blocks": [
     {
      "type": "h",
      "label": "Special",
-     "text": "연말 약속은 이 플레이리스트와 함께!😎🎄"
+     "text": "김지웅 (ZEROBASEONE) 미니 1집 [NOISE IN BLUE] 발매 기념 멜론 매거진"
     },
     {
      "type": "p",
-     "text": "한 해를 마무리하는 시간이 눈 깜짝할 새 찾아왔습니다. 고생했다며 서로를 격려하고, 오랜만에 얼굴 한번 보자며 약속이 하나둘 늘어나는 시기죠. 캐롤부터 재즈, 힙합, R&B, 댄스까지. 소중한 사람들과 보내는 연말을 더욱 특별하게 만들어 줄 플레이리스트를 소개합니다. 멜론이 추천하는 음악과 함께 추억으로 반짝이는 연말 보내세요!🎄"
+     "text": "멜론 가족 여러분, 안녕하세요!\nZEROBASEONE 김지웅이 자신의 세계 안에 쌓인 다양한 기억과 감정을 풀어낸 첫 번째 미니 앨범 [NOISE IN BLUE]를 발매했습니다. 김지웅이 앨범에 담은 이야기를 지금 바로 멜론 매거진에서 만나보세요."
     },
     {
      "type": "h",
-     "label": "",
-     "text": "🪞설레는 외출 준비 중 텐션 충전"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/84/605/202612080924159833.jpg"
-    },
-    {
-     "type": "p",
-     "text": "막상 외출하기 귀찮아 침대에서 뒹굴뒹굴하다가도 이 플레이리스트를 재생하는 순간, 어느새 벌떡 일어나게 될지도 몰라요. 산타가 초인종을 누를 것만 같은 흥겨운 음악에 절로 몸이 들썩이죠. 말끔히 씻고 좋아하는 옷을 골라 입은 뒤, 향긋한 향수까지 칙 뿌려주면 외출 준비 완료. 거울 앞에 선 한껏 꾸민 내 모습에 마음은 더 들뜨고, 신나는 음악에 발걸음마저 경쾌해집니다. 왠지 오늘은 좋은 일이 생길 것만 같지 않나요?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "👣새하얀 거리에 새겨지는 힙한 발자국"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/ff/07a/202612080924493413.jpg"
-    },
-    {
-     "type": "p",
-     "text": "알록달록 물들었던 단풍이 모두 떨어져서일까요? 겨울날의 거리는 눈이 내리지 않아도 새하얗게 느껴질 때가 있습니다. 조금 쓸쓸해 보인다면 국내 힙합·R&B 트랙을 모아둔 플레이리스트를 재생해 보세요. 휑하게 느껴졌던 거리도 어느새 몽글몽글한 분위기로 물들 테니까요. 힙한 리듬을 타고 걷다 보면 어느새 약속 장소에 도착해 있을 거예요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "☕핫초코 홀짝이며 듣는 겨울 재즈"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e4/67b/202612080925195179.jpg"
-    },
-    {
-     "type": "p",
-     "text": "서둘러 추위를 피해 카페 문을 열면, 짤랑이는 종소리와 함께 훈훈한 온기가 시린 몸과 마음을 포근하게 감싸줍니다. 따뜻한 음료를 홀짝이며 창밖을 바라볼 때 잔잔한 BGM이 곁들여진다면 더할 나위 없겠죠? 이럴 땐 듣기만 해도 달콤하고 따스해지는 재즈 플레이리스트가 제격입니다. 소중한 사람과 한 쪽씩 이어폰을 나눠 끼고 말없이 음악을 감상하며 낭만적인 시간을 보내도 좋아요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "🌃반짝이는 도시의 밤을 달리며"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/46/b6d/202612080925424270.jpg"
-    },
-    {
-     "type": "p",
-     "text": "오후 6시만 되어도 어느새 어둑어둑해지는 겨울. 하지만 도시는 잠들지 않고 저마다의 불빛으로 반짝입니다. 화려한 야경은 드라이브할 때 더욱 아름답게 느껴지곤 하는데요. 차분한 겨울밤의 드라이브에 어울리는 감성 힙합·R&B 노래들로 플레이리스트를 꾸렸으니, 창밖 풍경을 감상하며 함께 흥얼거려 보세요. 수채화처럼 번지는 도시의 불빛과 달빛이 내려앉은 물결, 그 풍경에 자연스레 스며든 나 자신까지 한 폭의 그림처럼 완성되죠."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "🪩파티 분위기 끌어올릴 팝"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/d5/998/202612080926176547.jpg"
-    },
-    {
-     "type": "p",
-     "text": "친한 친구들과 연말 파티를 위해 모였다면 음악부터 틀어야죠. 선곡은 이 플레이리스트 하나로 충분합니다. 시끌벅적하게 농담을 주고받거나, 갑자기 리듬을 타며 춤을 추거나, 함께 먹을 요리를 준비할 때도 흥을 돋워줄 팝송을 가득 담았거든요. 익숙한 멜로디가 흘러나오면 절로 따라 부르게 되고, 어느새 방 안은 웃음소리와 음악으로 가득해집니다. 이날만큼은 어릴 때처럼 시간 가는 줄 모르고 신나게 놀기로 해요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "🥂음악과 함께 깊어지는 이야기"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/20/421/202612080926446221.jpg"
-    },
-    {
-     "type": "p",
-     "text": "어느덧 하루가 저물 무렵, 한껏 높였던 볼륨을 낮추고 조금은 느긋한 음악으로 분위기를 전환해요. 너무 신나지도, 그렇다고 지나치게 진지하지도 않은 음악이 공간을 감각적으로 채워주죠. 곡의 그루브에 천천히 젖어 들 때쯤이면 그동안 나누지 못했던 진솔한 이야기들이 하나둘 흘러나옵니다. 별것 아닌 농담에 함께 웃다가도 문득 진지한 속마음을 털어놓게 되는 시간. 잔을 기울이며 좋아하는 사람들과 오래도록 기억에 남을 밤을 만들어 보세요."
-    },
-    {
-     "type": "p",
-     "text": "연말에는 평소보다 유난히 시간이 빠르게 흐르는 듯합니다. 미뤄뒀던 약속들로 달력을 채우고, 반가운 얼굴들과 웃고 떠들다 보면 하루가 금세 지나가곤 하죠. 그 순간마다 멜론 플레이리스트와 함께한다면 짧고 평범한 순간도 오래 기억에 남을 것 같은데요. 여러분의 연말을 아름답게 장식할 노래는 무엇인가요? 나만의 연말 음악이 있다면 댓글로 소개해 주세요!😎🎄"
-    }
-   ]
-  },
-  {
-   "seq": 17440,
-   "date": "2026.12.10",
-   "title": "이렇게 저음을 사랑하게 되었어 - 더블베이시스트 마크 앙드레의 음악 세계",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17440",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/fe/241/imgUrl20261209105915858.png/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "이렇게 저음을 사랑하게 되었어 - 더블베이시스트 마크 앙드레의 음악 세계"
-    },
-    {
-     "type": "p",
-     "text": "클래식 음악이, 그중에서도 오케스트라 음악이 좋아서 공연장에 가보면 무대에 오르는 모든 악기들이 저마다의 역할을 충실하게 수행하는 걸 볼 수 있습니다. 어느 것 하나가 빠지면 제대로 된 음악이 만들어지지 않는 것이죠. 그런데 모두가 평등해 보이는 오케스트라의 풍경과는 다르게 돌아가는 지점이 있습니다. 바로 솔리스트의 세계입니다. 협연으로 무대에 서는 음악가들을 보면 피아노와 바이올린 연주자들이 대부분이며 그나마 대중적인 악기라는 첼로의 수요도 그리 많지 않은 것이 현실입니다.\n\n그러니 더블베이스 같은 악기에 대해서는 더할 말이 없겠습니다. 사실 베이스 솔리스트들이 아예 없었던 것은 아닙니다. 일찍이 조반니 보테시니 같은 음악가가 있었고, 세르게이 쿠세비츠키 또한 본격적으로 지휘자 활동을 이어 나가기 이전까지는 더블베이스 연주자로 경력을 쌓았습니다. 이후에는 게리 카, 에드거 마이어 같은 더블베이스 연주자들이 활발하게 활동했고, 한국에서도 성민제 같은 베이스 연주자가 등장했었죠. 하지만 이런 경우는 정말 드물었고, 더블베이스 솔리스트는 지금도 손에 꼽을 정도입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/a3/319/imgUrl20261204045744270.jpg"
-    },
-    {
-     "type": "p",
-     "text": "베이스라는 악기 자체가 독주하기 어렵다는 점도 그 원인 중 하나입니다. 사람 키를 훌쩍 넘기는 거대한 몸체의 이 현악기를 연주하는 고충을 독일의 작가 파트리크 쥐스킨트는 '콘트라바스'에서 처절할 정도로 묘사한 바가 있습니다. 독주라는 것이 거의 불가능한, 제대로 된 음을 짚을 수 없는 악기라는 인식을 작품의 주인공인 더블베이스 연주자는 목 놓아 외칩니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "그런데, 그런 일이 일어났습니다."
-    },
-    {
-     "type": "p",
-     "text": "최근 더블베이스계에서는 정말로 놀라운 일이 벌어졌습니다. 실질적인 의미에서 솔리스트 활동이 거의 불가능하다는, 업계의 불문율을 깬 연주자가 등장했기 때문입니다. 그의 이름은 마크 앙드레(Marc André). 본명은 마크-앙드레 테뤼엘(Marc-André Teruel)인 이 베이시스트의 프로필을 살펴보면 먼저 그가 거쳐 온 악기들이 눈에 띕니다. 2002년 오스트리아 빈에서 태어난 프랑스인인 그는 네 살 때 바이올린으로 시작해 이후 첼로를 거쳐 최종적으로 더블베이스라는 악기에 정착했다고 말합니다. 현악기를 연주해 본 분들이라면 잘 아시겠지만, 이 경로는 시사하는 바가 상당합니다. 가장 높은 음에서 시작해 가장 낮은 음으로 갔다는 사실은 연주자가 저음에서 편안함을 느꼈다는 강력한 증거로 남습니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/a8/7ae/imgUrl20261204045801447.jpg"
-    },
-    {
-     "type": "p",
-     "text": "그래서 마크 앙드레의 연주를 들어보면 자신이 연주하는 베이스뿐만 아니라 현악기 전반에 대한 이해가 풍부하다는 느낌을 받게 됩니다. 베이스를 연주하는 느낌이 아닌 그냥 커다란 현악기를 연주하는 느낌이 드는 것이죠. 이 음악가의 잠재력을 발견한 첼리스트 고티에 카퓌송 또한 비슷한 생각을 했을 것입니다. 마크 앙드레는 카퓌송이 운영하는 페스티벌 'Un Été en France'에 출연하며 본격적인 경력을 쌓을 수 있었습니다.\n\n이렇게 업계 인물들로부터 인정받은 연주력에 마크 앙드레는 요즘 연주자라면 갖추어야 할 SNS 친화력을 갖추고 있습니다. 30만이 훌쩍 넘어가는 인스타그램 팔로워 수는 이 업계에서 찾아보기가 힘든 수치이며, 그가 연주하는 악기가 더블베이스라는 점을 고려했을 때는 더욱 이례적이라 할 수 있습니다. 어떻게 이러한 반응을 만들어냈는지는 그의 계정에 들어가 보면 곧바로 확인할 수 있습니다. 연주에 걸맞은 외모라고 해야 할지, 아니면 외모에 걸맞은 연주라고 해야 할지는 모르겠지만 연주만큼이나 강력한 장점을 가지고 있다고는 확실하게 말할 수 있겠습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "얼굴만큼 잘생긴 소리 - [Mirage]"
-    },
-    {
-     "type": "p",
-     "text": "지난 2025년, 마크 앙드레는 워너 클래식과 전속계약을 맺었습니다. 이 뉴스가 대단한 이유는 마크 앙드레의 이 계약이 워너 클래식의 역사상 최초로 맺은 더블베이스 연주자 전속계약이었기 때문입니다. 이 소식이 전해진 이듬해인 2026년 4월, 마크 앙드레는 워너에서의 첫 앨범 [Mirage]를 발표했습니다. 프랑스어로 '신기루'라는 뜻을 지닌 이 앨범의 콘셉트는 듣기 편안한 소품집에 가깝습니다. 피아니스트인 어머니 베로니크 테뤼엘이 반주자로 참가한 가운데 마크 앙드레는 드보르자크와 드뷔시의 가곡, 드뷔시의 '달빛', 기타리스트 가브리엘 비앙코와 함께한 피아졸라와 파야의 작품처럼 잘 알려진 클래식 작품들은 물론, '시네마 천국'의 메인 테마, '화양연화'의 수록곡으로 잘 알려진 '유메지의 테마' 같은 영화음악, 그리고 시크릿 가든의 'Song from a Secret Garden' 같은 대중적인 인지도를 획득한 음악까지 망라해 들려줍니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/7e/bf4/imgUrl20261204045839980.jpg"
-    },
-    {
-     "type": "p",
-     "text": "이러한 소품집을 앨범으로 내는 것은 음악적으로 쉽고 편안해 보이지만, 사정을 살펴보면 사실 그렇지도 않습니다. 연주자가 가지고 있는 자질이 충분치 못하면 이러한 소품은 특히 빈약하게 들리기 때문입니다. 쉬워 보이지만 실상은 그렇지 않은 것이죠. 다행히 마크 앙드레의 연주는 그러한 위험을 가볍게 피해 갑니다. 여기에는 그가 선택한 악기도 한몫합니다. 이번 녹음을 위해 마크 앙드레는 첼로에 가까운 소리가 나도록 매만진 더블베이스를 준비했습니다. 그래서 앨범을 들어보면 정말로 제목처럼 음향적 신기루에 가까운 느낌을 받게 됩니다. 더블베이스 특유의 까끌까끌한 음향과는 다른, 부드러움으로 코팅된 소리의, 잘생긴 연주가 그의 워너 데뷔 앨범에는 담겨 있습니다."
+     "label": "Album",
+     "text": "김지웅 (ZEROBASEONE) [NOISE IN BLUE]"
     },
     {
      "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/146/45/647/14645647_20261012160801.jpg"
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/155/60/477/15560477_20261214103615.jpg"
+    },
+    {
+     "type": "p",
+     "text": "김지웅의 첫 번째 미니 앨범 [NOISE IN BLUE]는 파란색으로 표현한 김지웅이라는 세계 안에 켜켜이 쌓인 기억과 감정, 그 시간들이 만들어낸 다양한 감정의 울림을 담아낸 앨범이다.\n\n앨범의 출발점이 되는 BLUE 안에는 사랑과 그리움, 설렘과 상실, 그리고 쉽게 꺼내지 못했던 수많은 감정이 공존한다. 이렇게 한데 머무는 파란 세계는 이 앨범의 정서적 배경이 된다.\n\n김지웅의 새로운 음악적 여정이기도 한 [NOISE IN BLUE]가 지금 시작된다."
+    },
+    {
+     "type": "p",
+     "text": "1. CLOSER\n7월 14일 공개된 디지털 싱글 첫 번째 곡.\n멀어졌던 시간 속에서도 변함없이 곁을 지켜준 이들을 향한 고백. 청량한 기타 사운드의 희망적인 멜로디 위에 김지웅의 섬세한 보컬이 어우러져, 다시 누군가에게 다가갈 수 있게 한 마음과 그 시작을 따뜻하게 그려낸다.\n\n2. SIGN\n8월 14일 공개된 디지털 싱글 두 번째 곡.\n사랑하는 이들과 주고받는 교감, 그 안에 쌓여가는 감정의 깊이를 담은 곡이다. R&B 특유의 그루브한 리듬과 청량한 보컬을 바탕으로, 서로에게 남긴 흔적이자 둘만이 알아볼 수 있는 신호를 통해 사랑과 이별이 남기는 아련한 마음을 전한다.\n\n3. DRIVE\n9월 14일 공개된 디지털 싱글 세 번째 곡.\n늦은 밤 도시의 불빛 사이를 달리며 함께한 순간의 설렘과 자유를 담았다. 몽환적인 기타와 세련된 팝 사운드가 어우러져, 평범한 일상도 특별하게 만드는 누군가와의 시간과 그 순간의 선명한 감정을 그려낸다.\n\n4. 잊지못해\n10월 14일 공개된 디지털 싱글 네 번째 곡.\n아낌없이 사랑을 보내준 이들과 지나온 시간을 되돌아보며, 그 마음을 오래도록 간직하겠다는 약속을 담은 곡이다. 따뜻하면서도 강렬한 보컬과 다이내믹한 밴드 사운드가 어우러져, 시간이 흘러도 잊히지 않을 기억과 변함없는 진심을 전한다.\n\n5. AFTER\n11월 14일 공개된 디지털 싱글 다섯 번째 곡.\n사랑이 지나간 뒤에도 마음속에 남아 있는 감정의 잔상을 그린 곡이다. 익숙했던 순간들이 사라진 자리에 남겨진 그리움을 통해, 사랑이 끝난 이후에도 계속되는 감정과 그 안에서 마주하는 상실의 의미를 전한다.\n\n6. NOISE\n[NOISE IN BLUE]의 정서를 관통하는 핵심이자 타이틀곡.\n'NOISE'는 끝없이 펼쳐진 공허와 마음속 깊은 작은 마을을 배경으로, 멈추지 않는 생각과 보이지 않는 소음을 그려낸 곡이다.\n현실과 꿈의 경계에서 떠도는 듯한 몽환적인 이미지와 절제된 가사는, 억누를수록 커져만 가는 내면의 소음을 담담하게 비춘다. 그리고 마지막에는 그 소음이 두려움이 아닌, 결국 나 자신의 목소리였음을 조용히 암시한다."
     },
     {
      "type": "h",
-     "label": "",
-     "text": "크리스마스에도 이어지는 더블베이스 소리"
-    },
-    {
-     "type": "p",
-     "text": "앨범 [Mirage] 발매 이후 마크 앙드레는 첫 내한 공연도 가졌습니다. 지난 11월 27일 대전에서 열린 더블베이스 리사이틀에서 마크 앙드레는 앨범의 수록곡을 비롯해 차이콥스키와 슈만의 작품을 포함하는 풍성한 프로그램을 준비해 한국의 청중을 만났다고 합니다."
+     "label": "Concept Photo",
+     "text": "앨범 자켓 포토"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/88/7bc/imgUrl20261204045900285.jpg"
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/54/ec2/imgUrl20261210043656216.jpg"
     },
     {
-     "type": "p",
-     "text": "이 지나간 소식이 아쉬운 분들을 위해 마지막으로 마크 앙드레의 또 다른 앨범을 소개해드리고자 합니다. 첫 앨범에 이어 지난 11월, 이 베이시스트는 네 곡의 크리스마스 음악을 담은 EP, [Christmas]를 선보였습니다. 이번에도 어머니 베로니크 테뤼엘과 호흡을 맞춘 마크 앙드레는 'White Christmas', 'Have Yourself a Merry Little Christmas', 'Silent Night'처럼 크리스마스 하면 떠올리게 되는 작품들을 준비해 들려줍니다. 느긋한 더블베이스 소리가 12월이라는 계절과 정말로 잘 어울린다고 생각하게 만드는, 이 계절을 위한 작은 선물 같은 앨범입니다."
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/32/4a3/imgUrl20261210043704756.jpg"
     },
     {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/151/47/123/15147123_20261110171114.jpg"
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/dc/f29/imgUrl20261210043710876.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/be/734/imgUrl20261210043718671.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/b5/37f/imgUrl20261210043723790.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/78/8c3/imgUrl20261210043730036.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/30/50b/imgUrl20261210043735435.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/bc/78a/imgUrl20261210043740579.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e6/e98/imgUrl20261210043745320.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/61/253/imgUrl20261210043750830.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Official MV",
+     "text": "김지웅 (ZEROBASEONE) 'NOISE'"
+    },
+    {
+     "type": "h",
+     "label": "From 김지웅 (ZEROBASEONE)",
+     "text": "To Melon"
     }
    ]
   },
   {
-   "seq": 17438,
-   "date": "2026.12.10",
-   "title": "2026 트랙제로 연말결산 1, 전문위원 선정 19곡",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17438",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/2c/124/imgUrl20261208043008842.jpg/melon/quality/90/optimize",
+   "seq": 17446,
+   "date": "2026.12.14",
+   "title": "'Harugatomori - When Spring Glows'로 추운 겨울을 녹여줄 글로벌 J-POP 센세이션, Kenshi Yonezu",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17446",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/fc/e6a/imgUrl20261210041247789.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/33/d35/imgUrl20261210041732449.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "J-POP 레전드, Kenshi Yonezu"
+    },
+    {
+     "type": "p",
+     "text": "일본 아티스트 최초 유튜브 조회수 10억 회 돌파, 일본어 곡 최초 미국음반산업협회(RIAA) 골드 인증 획득, 일본 차트 역사상 최고 주간 스트리밍 수, 최단기간 1억 스트리밍 달성, Billboard Global 200 차트 5위. 모두 싱어송라이터 Kenshi Yonezu가 'Lemon', 'KICK BACK', 'IRIS OUT' 등의 곡으로 세운 신기록들인데요. 본인만의 확고한 세계관과 감각으로 J-POP의 역사를 새롭게 쓰고 있는 싱어송라이터 Kenshi Yonezu가 오늘, 새로운 싱글 'Harugatomori - When Spring Glows'를 발매했습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/de/23d/imgUrl20261210041740514.jpg"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "Kenshi Yonezu 'Harugatomori - When Spring Glows'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/762/15249762_20261207150213.jpg"
+    },
+    {
+     "type": "p",
+     "text": "신곡 'Harugatomori - When Spring Glows'는 Kenshi Yonezu가 최근 선보여온 강렬한 록 사운드의 연장선에서 벗어나, 보다 조용하고 깊은 정서를 응시하는 작품입니다. 'IRIS OUT'이 폭발적인 에너지와 감정의 분출을 통해 청자를 압도했다면, 이번 곡은 사람과 사람 사이에 축적되는 기억과 유산, 그리고 보이지 않는 관계의 결을 섬세하게 포착하는 데 집중합니다.\n\n'Harugatomori - When Spring Glows'는 인기 애니메이션 프랜차이즈 '약사의 혼잣말'의 첫 극장판 '극장판 약사의 혼잣말 : 망비의 비보'의 주제가로 선정되었는데요. Kenshi Yonezu는 영화를 관통하는 주제인 '계승은 반드시 제도적 인정이나 사회적 승인으로 규정되는 것이 아니라, 개인의 경험과 선택을 통해 예측할 수 없는 방식으로 의미와 가치가 전해져 내려온다'를 서정적인 멜로디와 절제된 전개 속에 녹여내며, 보이지 않는 유대가 이어지는 순간들을 음악적으로 형상화합니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/93/d49/imgUrl20261210041751720.jpg"
+    },
+    {
+     "type": "p",
+     "text": "그 결과 탄생한 신곡은 Kenshi Yonezu 특유의 영화적 작곡 감각이 돋보이는 작품인데요. 미스터리와 긴장감이 감도는 작품 세계 속에서도 결국 인간을 향한 따뜻한 시선을 놓지 않으며, 서스펜스와 서정성 사이의 균형을 정교하게 구축합니다. 이는 단순한 주제가를 넘어 영화의 정서적 중심축으로 기능하는 곡이며, Kenshi Yonezu가 꾸준히 탐구해 온 '관계의 서사'를 또 다른 방식으로 확장해 나갑니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/76/3d9/imgUrl20261210041756422.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/a3/b49/imgUrl20261210041802132.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/60/b0e/imgUrl20261210041806964.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/0f/161/imgUrl20261210041812029.jpg"
+    },
+    {
+     "type": "p",
+     "text": "*사진 출처 : Yasuke Yamatani"
+    },
+    {
+     "type": "h",
+     "label": "Live",
+     "text": "'KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST in SEOUL'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1b/87c/imgUrl20261210041831735.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/cb/585/imgUrl20261210041838505.jpg"
+    },
+    {
+     "type": "p",
+     "text": "*사진 출처 : Jiro Konami"
+    },
+    {
+     "type": "p",
+     "text": "2025년 3월, 월드 투어 'JUNK'의 일환으로 첫 내한 공연을 성공리에 마친 Kenshi Yonezu가 내년 1월, 'KENSHI YONEZU 2026-2026 WORLD TOUR / GHOST in SEOUL'을 통해 한 번 더 한국 팬들을 찾을 예정인데요. 작년 내한 공연 이후 발매된 'IRIS OUT', 'JANE DOE', 'Karasu - Raven'부터 신곡 'Harugatomori - When Spring Glows'까지, 이번 라이브에서는 또 어떤 명곡으로 '레전드' 무대를 보여줄지 많은 기대 부탁드립니다!"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c1/cd4/imgUrl20261210041917568.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ad/945/imgUrl20261210041922498.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/6f/c56/imgUrl20261210041932154.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c9/998/imgUrl20261210041936957.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ab/c74/imgUrl20261210041941077.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/3a/a67/imgUrl20261210041945305.jpg"
+    },
+    {
+     "type": "p",
+     "text": "*사진 출처 : Jiro Konami"
+    }
+   ]
+  },
+  {
+   "seq": 17442,
+   "date": "2026.12.14",
+   "title": "스노우볼 속 사랑 이야기, 엔플라잉 (N.Flying) '스노우볼'",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17442",
+   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/8e/730/202612111716029242.png/melon/quality/90/optimize",
    "blocks": [
     {
      "type": "h",
      "label": "Special",
-     "text": "2026 트랙제로 연말결산 1, 전문위원 선정 19곡"
+     "text": "스노우볼 속 사랑 이야기, 엔플라잉 (N.Flying) '스노우볼'"
+    },
+    {
+     "type": "p",
+     "text": "멜론 가족 여러분, 안녕하세요! 엔플라잉 (N.Flying)이 Winter Special Single '스노우볼'로 돌아왔습니다!\n'스노우볼'은 사이키델릭한 분위기를 극대화하는 강렬한 기타와 거칠고 자유분방한 드럼이 어우러진 감성적인 록 트랙인데요. 스노우볼 속 두 사람이 서로에게 점점 깊이 빠져드는 순간을 그리며, 추운 계절마저 따뜻하게 물들일 사랑의 이야기를 전합니다. 멜론 가족 여러분들에게만 특별히 공개하는 스페셜 클립 촬영 현장! 지금 바로 만나러 가보실까요?"
+    },
+    {
+     "type": "h",
+     "label": "Single",
+     "text": "엔플라잉 (N.Flying) '스노우볼'"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/698/15393698_20261211131100.jpg"
+    },
+    {
+     "type": "p",
+     "text": "'믿듣 밴드' 엔플라잉 (N.Flying), 12월 14일 겨울 스페셜 싱글 '스노우볼' 발매\n엔플라잉 (N.Flying), 신곡 '스노우볼' 공개… 이승협 (J.DON) 작사·작곡·편곡 참여\n엔플라잉 (N.Flying), 크리스마스 콘서트 맞아 '스노우볼' 발표… 특별한 추억 선사\n\n'믿고 듣는 밴드' 엔플라잉 (N.Flying)이 12월 14일 겨울 스페셜 싱글 '스노우볼'을 발매했다.\n\n'스노우볼'은 사이키델릭한 분위기를 극대화하는 강렬하면서도 감성적인 기타와 거칠고 자유분방한 드럼이 돋보이는 록 장르의 곡이다. 스노우볼 속에 갇힌 두 사람이 서로에게 점점 깊이 빠져드는 순간을 그려냈으며, 모든 것이 흔들리고 거세게 몰아치는 세상 속에서도 서로에게만은 변함없이 따뜻한 안식처가 되어 주는 사랑을 노래한다.\n\n'스노우볼'은 엔플라잉 (N.Flying)의 곡 대다수를 만들어 온 리더 이승협 (J.DON)의 자작곡으로, 작사, 작곡은 물론 편곡까지 참여해 곡의 완성도를 높였다. 특히 오롯이 한국어로만 풀어낸 가사가 곡의 감성을 한층 깊이 있게 전한다.\n\n또한 이번 신곡은 12월 24일부터 26일까지 개최되는 2026 N.Flying LIVE 'Once Upon a Snowball'과 맞물려 발매돼 더욱 특별한 의미를 더한다. 크리스마스 시즌, 콘서트 타이틀과도 맞닿아 있는 겨울 스페셜 싱글 '스노우볼'을 통해 엔플라잉은 특별한 추억을 선사할 예정이다."
     },
     {
      "type": "h",
      "label": "",
-     "text": "숨은 명곡, 세상은 모른다. 트랙제로는 안다"
-    },
-    {
-     "type": "p",
-     "text": "멜론이 작정하고 만든 숨은 명곡 발굴 프로젝트. 멜론 트랙제로 2.0\n\n트랙제로는 숨겨진 명곡과 아티스트를 발굴하는 프로젝트입니다. 매주 전문위원들이 엄선한 플레이리스트를 통해, 리스너들에게는 숨은 보석 같은 음악을 선물하고, 뮤지션들에게는 다시 날개를 달 수 있는 기회를 줄 것입니다."
+     "text": "엔플라잉 (N.Flying) '스노우볼' PLAY LIST"
     },
     {
      "type": "h",
-     "label": "Story",
-     "text": "2026 트랙제로 연말결산 1, 전문위원 선정 19곡"
+     "label": "Exclusive Photo",
+     "text": "엔플라잉 (N.Flying) '스노우볼' Special Clip 촬영 현장 멜론 독점 이미지 공개"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/70/ead/202612111331497808.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/35/b66/202612111331531508.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/9a/249/202612111331578826.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/be/a21/202612111332018165.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/3f/533/202612111332059376.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/82/870/202612111332094314.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/4c/dc5/2026121113321423.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/b8/8d6/202612111332173177.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/2b/edb/202612111332225676.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/fa/cef/202612111332249805.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/8d/37f/202612111332303290.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/9e/60c/202612111332336415.jpg"
     },
     {
      "type": "p",
-     "text": "2026년이 시작된 지 엊그제 같은데 벌써 12월, 연말입니다. 올해 국내 음악 씬도 참 다채로웠는데요. '트랙제로' 전문위원들이 올해 소개된 곡 중 19개의 트랙을 선정했습니다. 가능성을 제시한 신인부터 자기 증명에 성공한 베테랑까지, 2026년 반드시 기억해야 할 음악을 지금 만나 보세요!"
+     "text": "스노우볼 속 작은 세상에서 시작된 두 사람의 사랑이 서로에게 가장 따뜻한 안식처가 되어 주는 순간.\n\n엔플라잉 (N.Flying)의 따뜻하고 감성적인 사랑 이야기를 담은 신곡 '스노우볼'.\n올겨울, 엔플라잉 (N.Flying)이 전하는 포근한 온기에 많은 사랑과 관심 부탁드립니다!\n\n지금까지 엔플라잉 (N.Flying)이었습니다! 감사합니다!"
     },
     {
      "type": "h",
-     "label": "",
-     "text": "01. 해파 '건강한 사회의 일원'"
-    },
-    {
-     "type": "p",
-     "text": "첫 번째 트랙은 해파의 '건강한 사회의 일원'입니다. '올해 들었던 곡 중 가장 인상 깊은 곡으로 인생의 반복과 고단함, 그리고 나아감에 대해 다시금 생각하게 하는 계기를 만들어준다. 당연한 목표가 누군가에겐 얼마나 버거운 과제인가. 정상성을 강요하는 사회의 언어를 반복하며, 평범하게 살아가기 위해 자신을 연기해야 하는 현대인의 불안과 소외를 서늘한 풍자로 드러내지만 명랑하고 경쾌한 사운드와 힘찬 해파의 목소리로 이 사회를 살아낼 힘을 얻는다.'라며 조혜림 전문위원이 선곡했습니다."
+     "label": "Official Photo",
+     "text": "엔플라잉 (N.Flying) Winter Special Single '스노우볼'"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ce/0c7/imgUrl20261208045102858.jpg"
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/9f/af0/202612111332536435.jpg"
     },
     {
-     "type": "p",
-     "text": "'희망 없음에 대한 자구책으로 노래를 만드는 싱어송라이터'. 2018년 '유재하 음악경연대회'에서 수상하며 활동을 시작한 해파는 지금까지 두 장의 정규작을 완성했는데요. 특히 올해 발표한 [건강한 사회의 일원]은 평단의 호평이 잇달았습니다. '내가 무엇을 원하는지, 어떤 사람이 되고 싶은지조차 헷갈리는 혼란 속에서' 농담을 건네는 음반이지요. 건강하지 않은 사회의 또 다른 일원으로서 참 공감이 가는 작품입니다."
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/1b/e7d/202612111332558436.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/cf/dda/202612111332583727.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e8/fdb/20261211133301232.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/7b/ef1/202612111333056747.jpg"
     },
     {
      "type": "h",
-     "label": "",
-     "text": "02. 김심야 '9 Out of 10'"
-    },
-    {
-     "type": "p",
-     "text": "'일단 전자음악이다. FRNK, 250, Mount XLR 등의 프로듀서진이 참여한 앨범 [도그마]는 김심야라는 캐릭터를 완벽하게 이해한 사람들이 건설한 세계다. 그 세계의 입구에는 '도그마는 피지컬계와 디지털계에 공존한다(앨범 소개글 인용)'는 안내문이 있을 것이다. 이토록 정교한 [도그마]에서 김심야는 순수 피지컬로 승부한다. 그의 목소리와 신념엔 거추장스러운 소리 따윈 없다.' 변고은 전문위원이 선곡한 노래는 '9 Out of 10'입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ed/a7f/imgUrl20261208045110827.jpg"
-    },
-    {
-     "type": "p",
-     "text": "김심야는 프로듀서 FRNK와 듀오 XXX를 결성, [LANGUAGE], [SECOND LANGUAGE]를 통해 작가주의적인 작품을 선보였습니다. 목에 금목걸이를 거는 대신, 날카로운 쇠맛 래핑을 펼쳐내지요. 사운드적으로 독창적인 시도를 하는 데 거리낌이 없는데요. 그 결과 2026년 약 6년 만의 정규 2집 [도그마]를 발표, '피치포크' 7.7점으로 국내 힙합 앨범 중 역대 최고 평점을 기록했습니다."
+     "label": "Official Teaser",
+     "text": "엔플라잉 (N.Flying) '스노우볼' SPECIAL CLIP TEASER"
     },
     {
      "type": "h",
-     "label": "",
-     "text": "03. 김도언 '녹색과 분홍색'"
-    },
-    {
-     "type": "p",
-     "text": "이어서 이대화 전문위원의 추천 곡, 김도언의 '녹색과 분홍색'을 소개합니다. '호평받은 전작 [Damage]를 듣고 전자음악을 시작했다는 신인의 이야기를 들은 적이 있다. 레이블 사운드 서플라이 서비스는 이제 한국 전자음악의 유독 선망받는 레이블이 되었다. [Damage] 이후 여러 성장들이 있었고 그것들이 겹쳐 기대감을 만들어냈다. 그리고 김도언은 그 기대를 뛰어넘는 신작을 내놓았다. 특히 '녹색과 분홍색'은 잘 통제된 랜덤을 듣는 듯 안정적이면서도 예측불허해 숙련도와 실험성을 고루 갖춘 김도언의 뛰어난 음악 감각을 잘 보여준다. 사운드 못지않게 멜로디가 빛을 발하는 '스톰'도 추천한다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/a6/500/imgUrl20261208045117507.jpg"
-    },
-    {
-     "type": "p",
-     "text": "프로듀서 김도언이 4년 만에 두 번째 정규작을 발표했습니다. '녹색과 분홍색'이 수록된 [SLAPSTICK]. 슬랩스틱은 과장된 움직임과 소리, 타이밍, 충돌과 예상치 못한 상황을 중심으로 한 코미디 장르입니다. 김도언은 '컴퓨터 키보드나 마우스, 컨트롤러를 만지는 작은 물리적 움직임으로 펑 터지는 과장된 소리를 만들어 사람들에게 일종의 연출이나 환시를 보여준다는 점에서 슬랩스틱과 유사하다고 생각했다.'는데요. 유희적이면서도 자조적인 음반, 분명 여러분에게 새로운 경험이 될 겁니다."
+     "label": "Official MV",
+     "text": "엔플라잉 (N.Flying) '스노우볼' SPECIAL CLIP"
     },
     {
      "type": "h",
-     "label": "",
-     "text": "04. 염소의 뿔 개의 심장 '구의 증명'"
+     "label": "Official SNS",
+     "text": "엔플라잉 (N.Flying)"
     },
     {
      "type": "p",
-     "text": "네 번째 트랙은 조혜림 전문위원이 추천한 염소의 뿔 개의 심장의 '구의 증명'입니다. '소설 '구의 증명'이 떠오르며 지독하게 아픈 애정과 채워지지 않는 관계의 굶주림에 대해 생각하게 한다. 이 곡의 사랑은 때로 삶을 지탱하는 힘이자 존재를 무너뜨리는 고통이다. 죽음조차 갈라놓지 못할 지독한 애착과 상실의 감각을 처연한 언어로 그려낸 염소의 뿔 개의 심장. 사랑이 구원이자 저주가 되는 역설, 그 끝에서조차 놓지 못하는 마음이 깊은 잔상을 남기는 이 곡은 올해 들은 곡 중에 가장 애잔하고 애틋하며 고독하다.'라는 코멘트를 남겼네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f1/2cd/imgUrl20261208045124444.jpg"
-    },
-    {
-     "type": "p",
-     "text": "염소의 뿔 개의 심장은 이재경, 이종서로 구성된 듀오입니다. 팀명은 악마를 연상시키는 염소의 뿔과 소설 '개의 심장'을 조합했지요. 정말 작정하고 만든 이름이구나 싶은데요. '나약한 사람끼리 뭉쳐서 외치는 아우성이 설득력 있을 거라고 확신했다'고요. 온통 서늘한 노랫말은 그래서 위로를 전합니다. 연말까지 몇 개의 라이브가 잡혀 있으니 공연장에서 만나보시는 걸 추천합니다."
+     "text": "공식 SNS 계정을 통해 엔플라잉 (N.Flying)의 소식을 만나보세요!"
     },
     {
      "type": "h",
-     "label": "",
-     "text": "05. DeVita 'Amen'"
-    },
-    {
-     "type": "p",
-     "text": "계속해서 DeVita의 Amen을 소개합니다. '찬송가는 아니고 R&B의 범위도 넘어선 듯하다. 장르적으로 규명되지 않는다. 신선하다. 앨범 전반을 이렇게 채운 음악인은 글쎄, 국내에는 분명 없을 것이다. 가사는 개인적 고뇌와 종교적 신념이 추상적으로 얽혀 있는데 판타지 소설의 어느 구절처럼 받아들여도 좋을 일이다.'라며 변고은 전문위원이 선곡했네요."
+     "label": "From 엔플라잉 (N.Flying)",
+     "text": "To Melon"
     },
     {
      "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e8/ff3/imgUrl20261208045131382.jpg"
-    },
-    {
-     "type": "p",
-     "text": "DeVita는 EP [CRÈME]로 데뷔한 싱어송라이터입니다. 수록곡 'EVITA!'는 2021 '한국대중음악상' 최우수 알앤비&소울 노래, 올해의 신인 부문 후보에 오르며 평단의 호평을 받았는데요. 이름은 영화 'Cinema Paradiso'의 주인공 Salvatore Di Vita와, 아르헨티나 전 영부인 Eva Peron의 애칭 Evita에서 따왔습니다. 자신의 음악이 듣는 사람들에게 삶의 영감이 되길 바라며 지은 활동명이라고요. 최근 발표한 [The Tree is Burning]은 그의 첫 정규작입니다. 종교적인 앨범이기에 사실 발표하는 데 부담이 있었다고 합니다. 하지만 스스로는 만들 수밖에 없었던, 그래서 기록으로 남기는 게 중요했다고요. 진입 장벽이 높지만 감각적인 작품임은 확신합니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "06. 최정윤 '(아무것도) 하기 싫어'"
-    },
-    {
-     "type": "p",
-     "text": "'간결하면서도 매력적인 멜로디, 군더더기 없는 편곡까지 최정윤의 매력에 시부야계의 미덕을 더했다. 정규 앨범 자체가 가진 에너지가 집중되어 발현되는, 좋은 의미로서의 타이틀곡.' 다음 노래는 박준우 전문위원이 추천한 최정윤의 '(아무것도) 하기 싫어'입니다. 2026년 발표한 앨범 [그러나 즐겁게 살고 싶다]에 수록된 곡입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e7/073/imgUrl20261208045138616.jpg"
-    },
-    {
-     "type": "p",
-     "text": "싱어송라이터 최정윤은 '트랙제로'에서 여러 번 소개된 음악인입니다. 플루트로 입시를 준비하다가 한 달 전 전공을 바꿔 돌연 버클리 음대에 입학한 독특한 이력이 있지요. 지금까지 한 장의 정규작과 여러 싱글을 발표했는데요. 매력 포인트는 귀를 사로잡는 멜로디와 맑은 음색. 좋은 팝 앨범을 만드는 창작자입니다. [그러나 즐겁게 살고 싶다]에는 그의 장점이 잘 담겨 있습니다. 음반의 이름은 무라카미 하루키의 동명 에세이에서 따왔다고요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "07. 녹이녹 '여름방학'"
-    },
-    {
-     "type": "p",
-     "text": "이어서 김학선 전문위원이 선곡한 녹이녹의 '여름방학'을 소개합니다. '3분짜리 곡에 포스트 록의 매력을 다 담아냈다. 포스트 록의 전형을 따르면서도 또 기존의 포스트 록과는 다른 형식으로 새로움을 보여준다. 좋은 곡과 라이브의 에너지 모두를 갖고 있는 2026년의 신인.'"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/d4/ff8/imgUrl20261208045149550.jpg"
-    },
-    {
-     "type": "p",
-     "text": "2026 '올해의 헬로루키'에 선정되었던 밴드 녹이녹. 2016년 개인 작업물로 시작해 사적인 감정을 기록해 오다 2023년 첫 공연을 시작합니다. 이후 팀으로 발전해 현재 4인조 체제를 갖췄는데요. 포스트 록, 특히 2000~2010년대 국내 포스트 록에 대한 애정이 깊습니다. 최근 [내 옷은 냄새가 없다.]를 발표하며 '지나간 뒤에야 의미를 갖게 되는 우리 모두의 순간들'을 기록했는데요. 가사가 없는 인스트루멘탈 밴드지만 연주만으로 충분한 서사를 만들어냅니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "08. 기쿠하시 '소공녀'"
-    },
-    {
-     "type": "p",
-     "text": "8번째 트랙은 기쿠하시의 '소공녀'입니다. 기쿠하시는 중학생 때 처음 밴드를 접하고 줄곧 음악인이 되고 싶었답니다. 하지만 부끄러움이 많은 탓에 주변에는 알리지 못했다고요. 비밀스럽게 꿈꾸고 노래를 만들다 2023년 본격적으로 음악의 길을 걷게 됩니다. 기쿠하시는 소설 속 두 인물의 이름을 우연히 조합한 것으로 본인에겐 아직 어색한 활동명이라고요. 현재까지 두 장의 정규작과 싱글을 발표했는데 최근 작품은 [새로운 컴퓨터를 사는 기분].  음악적인 소개는 조혜림 전문위원의 코멘트로 대신합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c9/e2e/imgUrl20261208045156663.jpg"
-    },
-    {
-     "type": "p",
-     "text": "'들을 때마다 가슴이 벅차오른다. 고조되는 리듬과 부서지는 사운드, 독보적으로 나른하게 속삭이는 목소리는 기쿠하시를 다시 한번 더 주목할 수밖에 없게 만든다. 영하의 서울, 고단한 청춘의 밤을 담담하게 응시한다. 가난과 외로움, 반복되는 좌절 속에서도 끝내 진심을 포기하지 않는 마음. 차가운 현실의 풍경 위로 번지는 쓸쓸한 선율은, 영화보다 더 영화 같은 삶의 애틋함이 가득하다.'"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "09. PEEPPEEP 'Onatrip'"
-    },
-    {
-     "type": "p",
-     "text": "다음 트랙은 PEEPPEEP의 'Onatrip'입니다. '한 번만 들어도 따라 흥얼거릴 수 있는 노래를 만든다는 것. 이것은 엄청난 잠재력이고 가능성이다. 그래서 난 PEEPPEEP의 미래를 내다본다.'라며 김학선 전문위원이 추천했네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/3b/439/imgUrl20261208045205050.jpg"
-    },
-    {
-     "type": "p",
-     "text": "PEEPPEEP는 베이스/보컬과 기타로 구성된 2인조 밴드입니다. 거친(?) 외형과 달리 미니멀하면서도 세밀한 음악을 선보입니다. 빈티지 사운드를 기반으로 하지만 특정 장르를 고집하지 않는다고요. 이것저것 다양한 시도를 하는 중인데 느긋하지만 지루하지 않고, 건조한 듯하지만 쿨(cool)합니다. 김학선 전문위원의 말처럼 곡을 쓰는 재능이 뛰어난 신인입니다. 언젠가 큰 무대에서 만나게 될지도요!"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "10. Moruka '52Hertz Whale'"
-    },
-    {
-     "type": "p",
-     "text": "이번엔 이대화 전문위원의 선곡 Moruka의 52Hertz Whale입니다. '전자음악 쪽 음악가나 관계자들을 만날 때 Moruka에 대한 호평은 대부분 공감되곤 했다. 매체가 적고 시장이 좁아 화제작이 만들어지기 쉽지 않은 구조임에도 Moruka의 데뷔 앨범이 일으킨 작은 파장은 씬 여기저기에 널리 퍼졌다. 클럽 전자음악의 파워, 클럽을 벗어난 전자음악의 감각적인 사운드 양쪽이 모두 훌륭한 점이 특히 매력적이다.'라는 코멘트를 받았네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c8/cf5/imgUrl20261208045212209.jpg"
-    },
-    {
-     "type": "p",
-     "text": "Moruka는 2024년부터 언더그라운드 클럽 씬에서 활동한 DJ, 프로듀서입니다. 전직은 무용수. 그래서 자신의 음악으로 누군가 춤추길 바랍니다. 공격적이면서도 아름다운 댄스 뮤직을 선보이는데 2026년 [My Fingerprints]를 발표하며 다양한 서브 장르를 엮어냅니다. '파괴적인 베이스 라인, 극한의 왜곡을 더한 글리치가 펼쳐지다가 찾아오는 기묘한 평온함'으로 말이죠. 소리를 크게, 집중해서 듣는 걸 추천합니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "11. haihm 'Parallel Continuum'"
-    },
-    {
-     "type": "p",
-     "text": "'음악 한 곡에 10분이라는 시간을 내기 어려운 시대이지만, 꼭 10분을 집중해야만 얻을 수 있는 감동이 있다. 이 곡이 그렇다.' 박정용 전문위원의 선곡은 haihm의 'Parallel Continuum'입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/af/6eb/imgUrl20261208045222495.jpg"
-    },
-    {
-     "type": "p",
-     "text": "어린 시절 클래식 피아노를 공부했던 haihm은 잘츠부르크 모차르테움 국립음대에서 피아노 연주/퍼포먼스를 전공했습니다. 이후 전자음악에 빠져 현재까지 세 장의 정규작을 발표했는데요. 재즈부터 전통음악, 클래식까지 장르를 가리지 않으며 현대미술가, 안무가와도 작업을 해왔습니다. 심지어 인공지능과 협업하기도 했죠. '눈으로 느껴지는 사운드를 만드는데 관심이 있고, 그 사운드가 만들어내는 에너지에 중점을 두고 작업하고 있다'는데요. 최근 발표한 [FLOW FORM]은 수년간 여러 무대에서 펼쳤던 사운드를 모아 연결한 작품입니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "12. 우지원 '벼랑에서'"
-    },
-    {
-     "type": "p",
-     "text": "'첫 문장이 유명한 문학들이 있다. 작품을 읽을 이유가 명확히 제시되는 순간인데, 우지원의 곡이 그러하다. '당신을 바랄수록 내가 싫어 죽겠네'라고 노래하는 이의 사연이 궁금하지 않은가. 하물며 문장을 내뱉은 음색 또한 기가 막히다. 공기를 가르고 소리가 귀를 파고든다.' 변고은 전문위원의 선곡은 우지원의 '벼랑에서'입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/33/471/imgUrl20261208045229524.jpg"
-    },
-    {
-     "type": "p",
-     "text": "싱어송라이터 우지원은 2016년 듀오 헤일로 데뷔했습니다. 이후 오디션 프로그램을 통해 대중의 주목을 받았고 2021년 싱글 'Heroine'으로 솔로 활동을 시작합니다. EP [Just Dream], [Army of Me]로 자신의 가능성을 드러냈고 2023년 첫 정규작 [새삼스레]로 그 역량을 입증합니다. 그리고 2026년 발표된 [여기가 집이라는 믿음]. 흑해에서, 마트에서, 교회에서… 11개의 장소를 배경으로 이야기가 펼쳐집니다. 한 번 들으면 쉬이 잊기 어려운 음색으로 뛰어난 몰입감을 선사하는데요. 마치 소설 낭독 같기도 합니다. 문학적인 작품을 좋아하신다면 더욱 추천합니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "13. 양양 '지금만 있어'"
-    },
-    {
-     "type": "p",
-     "text": "'올해 초 정규 음반을 발표한 뒤, 음반 활동 대신 또다시 먼 곳으로 여행을 떠났던 양양의 노래 '지금만 있어'를 다시 리스트에 올린다. 노래의 가사처럼 지금 이 순간에 충실하겠다는 마음이 그를 여행자로 만드는 건 아닐까 생각한다. 이 노래를 듣고 누군가 새로운 곳으로 떠날 용기를 얻는다면 그것 또한 반가운 일이다. 최근 복귀 소식이 전해진 가운데, 매력적인 컴필레이션 앨범을 만들어온 우리들의 만춘에도 그를 초대해 두 곡을 수록했다고 한다. 양양의 새로운 노래가 궁금하다면 함께 찾아 들어보아도 좋겠다.' 하림 전문위원의 추천 곡은 양양의 '지금만 있어'입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/9d/2e4/imgUrl20261208045238056.jpg"
-    },
-    {
-     "type": "p",
-     "text": "양양은 2000년 [고! 고!]로 정식 데뷔한 싱어송라이터입니다. 세상의 모습을 [시시콜콜한 이야기]로 기록했고, [사랑의 노래]로 내면의 감정을 풀어냈습니다. 어쿠스틱 사운드를 기반으로 포근한 목소리가 더해진 음악을 선보이는데요. 2025년 정규작 [길만 따라가십시오]를 발표하며 안부를 전했습니다. 참, 반갑습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "14. 쓰다 (Xeuda) '봄이 오면'"
-    },
-    {
-     "type": "p",
-     "text": "다음 노래도 하림 전문위원이 선곡했네요. '지난 1월, 쓰다 (Xeuda)의 '봄이 오면'을 신곡으로 소개한 적이 있다. 지난겨울 춘천으로 이사한 쓰다 (Xeuda)는 자신이 떠나온 곳에 남겨둔 사람들에게 안부를 전하듯 '봄이 오면'을 발표했다. 멀리 떨어져 있어도 서로의 계절을 궁금해하고, 다시 만날 날을 기다리는 마음이 담긴 노래였다. 그사이 쓰다 (Xeuda)는 프랑스 공연 투어를 다녀왔다고 한다. 여기저기에서 그의 목소리를 찾는 사람들이 조금씩 늘어가고 있다는 소식도 반갑다. 한 해 동안 노래가 새로운 사람들을 만나고, 낯선 곳으로 건너가며 조금씩 자기만의 길을 만들어간 셈이다. 다시 겨울이다. 한 해의 시작에 봄을 기다리며 들었던 노래를 이제는 한 해의 끝에서 다시 꺼내 듣는다. 계절은 돌고 돌아 다시 봄을 데려오고, 노래도 그렇게 사람들 사이를 돌고 도는 것이 아닐까. 올겨울에도 이 노래와 함께 다시 봄을 기다려본다.'"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/53/8a5/imgUrl20261208045245380.jpg"
-    },
-    {
-     "type": "p",
-     "text": "쓰다 (Xeuda)는 2019년 EP [남겨진 것들]로 정식 데뷔한 싱어송라이터입니다. 그간 꾸준히, 완성도 있는 음악을 선보였는데요. 2024년 발표한 [사랑의 말을 가르쳐주세요]와 동명의 수록곡으로 2025 '한국대중음악상' 최우수 포크 음반, 노래 부문에 노미네이트 되며 '포크의 원형을 어긋남 없이 충실하게 구현했다.'라는 평가를 받았습니다. 외견상 담백하지만 깊은 울림을 전하는 음악가인데요. 봄이 오기 전 겨울에도 어울리는 음악이 아닐까 합니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "15. Maggie's Garden 'With You'"
-    },
-    {
-     "type": "p",
-     "text": "'온갖 붐과 트렌드가 들락날락하는 시장에 조용히 찾아온 자연을 향하는 음악. 들을수록 곁에 두고 싶어지는 노래.' 박정용 전문위원이 추천한 곡은 Maggie's Garden의 'With You'입니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/49/8d7/imgUrl20261208045253675.jpg"
-    },
-    {
-     "type": "p",
-     "text": "부산과 서울, 대도시에서 생활하던 슬한과 도희는 언제나 자연과 가까워지고 싶었답니다. 록과 전자음악을 기반으로 활동해 왔지만 마음속에 무언가 다른 것을 찾고 있었죠. 만들고 싶은 소리가 겹친다는 것을 알게 된 둘은 함께 밴드를 결성합니다. 팀 이름은 Maggie's Garden. 두 사람이 좋아하는 밥 딜런과 비틀즈의 노래 제목에서 따왔습니다. 포크의 영역에서 자연을 닮은 음악을 완성했고, 가드닝 팝이라 명명했다네요. 근처의 공원을 산책할 때, 공원의 벤치에 앉아 흔들리는 나무를 바라볼 때, 분주함들의 사이에서 잠깐 머무르며 듣기 좋은 음악입니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "16. Bump2Soul 'Skunk (feat. Cory Wong)'"
-    },
-    {
-     "type": "p",
-     "text": "계속해서 박정용 위원의 선곡입니다. Bump2Soul의 'Skunk (feat. Cory Wong)'. '빈틈없이 뛰어난 연주라는 표현이 언제부턴가 평가절하되는 세태에 경종을 울리는 기가 막히는 연주가 주는 흥분. 라이브에서의 에너지는 음원을 훌쩍 뛰어넘는다.'라며 코멘트를 받았네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/37/34c/imgUrl20261208045300470.jpg"
-    },
-    {
-     "type": "p",
-     "text": "Bump2Soul은 펑크(funk), 소울, R&B, 컨템퍼러리 재즈 등을 선보이는 5인조 밴드입니다. 2023년 [Groove Odyssey]를 발표했고 최근엔 2집 [Bump2's]를 선보였습니다. 긴박하고 쫄깃하게, 때로는 여유 있는 연주를 선보이는데 국내에선 참 듣기 힘든 음악인 것 같습니다. 이런 장르적 다양성이 분명 신(Scene)을 풍성하게 만들 테지요. Bump2Soul의 행보를 응원합니다!"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "17. 박지은 'Can i come close to you?'"
-    },
-    {
-     "type": "p",
-     "text": "다음 곡은 박지은의 'Can i come close to you?'입니다. '한글 가사로도 이렇게나 좋은 재즈 팝이 나올 수 있다. 좋은 연주로 만든 아름다운 분위기, 그리고 편안하게 들을 수 있는 보컬까지 많은 걸 갖추고 있는 곡.'이라며 박준우 전문위원이 코멘트를 남겼네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f4/9d6/imgUrl20261208045308367.jpg"
-    },
-    {
-     "type": "p",
-     "text": "노래하는 플루티스트. 2021년 첫 싱글 [You Are You]로 데뷔한 박지은은 여러 클럽 무대와 페스티벌에서 관객들과 만나고 있습니다. 주로 자기 수용, 자기애를 표현했는데 최근 발표한 'Can i come close to you?'의 주제는 사랑입니다. 마음 안에 머물러 있던 설렘을 고백하는 노래라고요. 달달한 사랑 음악이 필요하신 분들께 추천합니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "18. YEIN 'Knocking On The Door'"
-    },
-    {
-     "type": "p",
-     "text": "'얼터너티브함이란 한국에서 소구 되기 쉽지 않은 영역이다. 그래서 어렵지 않음에도 어렵게 느껴지고는 한다. 하지만 YEIN의 앨범은 여러 장르의 결이 중첩되어도 결국 YEIN으로 귀결된다. 그래서 어렵지 않다.' 박준우 전문위원의 선곡 'Knocking On The Door'를 소개합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e5/466/imgUrl20261208045316076.jpg"
-    },
-    {
-     "type": "p",
-     "text": "곡은 YEIN의 [Everything Is A Cycle]의 타이틀입니다. 앨범의 성격을 대변하는 트랙 중 하나인데요. 2015년 '밤, 바람'으로 데뷔했으니 10여 년 만에 첫 정규작입니다. 그간 여러 싱글과 EP, OST에서 기대를 모았는데 드디어 풀랭스 음반이지요. 드림팝부터 록 밴드의 형태까지, 장르적으로 다양한 흔적이 보이는데 무심한 듯, 혹은 매혹적인 연출을 해냅니다. 여러모로 매력적인 아티스트 YEIN, 그의 이름을 기억해 주세요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "19. Leaveourtears 'cocoon'"
-    },
-    {
-     "type": "p",
-     "text": "마지막 트랙은 Leaveourtears의 'cocoon'입니다. '자신이 무엇을 좋아하고 어떤 것을 지향하는지 명확히 알고 있는 이가 만들어낸 아름다운 노이즈. 크게 들을 때 그 지향은 더 또렷해진다.'라며 김학선 전문위원이 선곡했네요."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/17/7bf/imgUrl20261208045325478.jpg"
-    },
-    {
-     "type": "p",
-     "text": "최근 국내 인디 씬에 슈게이즈 성향의 음악인이 여럿 등장했는데요. Leaveourtears는 그 대표 주자 중 하나입니다. 1인조 밴드로 치밀한 폭발, 시끄럽지만 외로운, 그리고 아름다움을 추구합니다. 2024년 첫 정규작 [soft meltdown]을 발표했고 이듬해 페스티벌 무대에 섰습니다. 올해는 EP [vivid pillow]와 싱글 'anything'을 발표했는데 폼이 정말 좋습니다! 내년에도 좋은 성과를 내지 않을까 싶네요."
-    },
-    {
-     "type": "p",
-     "text": "연말 결선으로 준비한 19곡, 어떠셨나요? 2026년을 대표할 만한 음악들이지요? 내년에도 장르적으로 풍성하고, 깊이 있는 음악 씬이 되길 바라며 '트랙제로'도 계속해서 함께하겠습니다. 그럼 다음 주제로 다시 만나요!"
-    },
-    {
-     "type": "p",
-     "text": "(정리: 변고은 전문위원)"
-    },
-    {
-     "type": "h",
-     "label": "Playlist",
-     "text": "2026 연말결산 1"
-    }
-   ]
-  },
-  {
-   "seq": 17423,
-   "date": "2026.12.10",
-   "title": "[ARTIST RECORD 2026] 한눈에 돌아보는 아티스트와 팬들의 발자취",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17423",
-   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/f4/c82/202612071307019953.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "",
-     "text": "Intro"
-    },
-    {
-     "type": "p",
-     "text": "2026년이 빠르게 흘러 어느덧 연말입니다. 올 한 해도 수많은 아티스트가 다채로운 음악으로 우리의 일상을 채웠고, 전 세계 팬들의 열띤 응원은 눈부신 기록으로 남았죠. 그냥 지나치기엔 아쉬워 멜론에서 한 해를 빛낸 아티스트와 팬들의 발자취를 한눈에 돌아볼 수 있도록 특별한 서비스를 선보입니다. 이름하여 'ARTIST RECORD 2026 (아티스트 레코드)'. 12월 4주 차부터 오픈하는 'ARTIST RECORD 2026 (아티스트 레코드)'의 모든 것을 지금부터 소개해 드릴게요."
-    },
-    {
-     "type": "h",
-     "label": "#1",
-     "text": "ARTIST RECORD 2026 (아티스트 레코드)란?"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/37/26b/202612071304581529.jpg"
-    },
-    {
-     "type": "p",
-     "text": "'ARTIST RECORD 2026 (아티스트 레코드)'는 2026년 한 해 동안 눈부신 활약을 펼친 아티스트들의 주요 성과와 데이터를 집대성한 콘텐츠입니다. 12월 4주 차부터 오픈될 레코드 주인공들은 2026년에 신보를 발매하고, 5월부터 12월까지 '멜론 Global-K Chart (글로벌 K-차트)' 월간 30위 안에 1회 이상 진입한 아티스트들이에요."
-    },
-    {
-     "type": "p",
-     "text": "여기서 잠깐, '멜론 Global-K Chart (글로벌 K-차트)'란 한국(멜론), 중국(TME), 일본(LINE MUSIC)을 대표하는 음악 플랫폼의 데이터를 통합해 K-POP 아티스트의 글로벌 인기를 집계하는 차트입니다. 전 세계 팬들이 국경 없이 참여할 수 있도록 소통의 장을 넓힘과 동시에, MMA에 신설된 '글로벌 TOP10' 부문과도 연계되어 있어 K-POP의 글로벌 위상을 증명하고 있습니다."
-    },
-    {
-     "type": "h",
-     "label": "#2",
-     "text": "ARTIST RECORD 2026 (아티스트 레코드)에서 조명할 기록은?"
-    },
-    {
-     "type": "p",
-     "text": "'ARTIST RECORD 2026 (아티스트 레코드)'에서는 단순한 순위를 넘어, 아티스트와 팬들이 함께 만들어낸 의미 있는 순간을 입체적으로 비출 예정이에요. 차트 & 어워드 마일스톤과 멜론의 전당, 명예의 기록, 그리고 팬들과 만든 특별한 하루까지 총 세 부문을 다루죠."
-    },
-    {
-     "type": "p",
-     "text": "먼저, 차트 & 어워드 마일스톤은 멜론 TOP100 차트 1위에 도달한 시간과 Global-K Chart (글로벌 K-차트) 1위 횟수를 다룹니다. 더불어 기존의 곡이 차트를 거슬러 왔다면, 역주행한 모습도 보여주죠. MMA나 주간인기상 수상 이력도 정리할 예정이에요.\n\n멜론의 전당, 명예의 기록에서는 아티스트의 누적 스트리밍 기록과 올해 가장 많이 재생된 곡이 무엇인지 살펴봅니다. 발매 24시간 내 100만 스트리밍을 돌파한 올해의 밀리언스 앨범도 함께 소개하죠.\n\n팬들과 함께 만든 특별한 하루는 전 세계 팬들의 응원 수를 의미합니다. 올해 가장 많이 감상한 날, 팬이 가장 많이 늘어난 날, '좋아요'를 가장 많이 받은 곡 등 비하인드 데이터를 공개하니, 흥미롭게 지켜봐 주세요!"
-    },
-    {
-     "type": "h",
-     "label": "#3",
-     "text": "Global-K Chart (글로벌 K-차트) 속 월간 1위 공개!"
-    },
-    {
-     "type": "p",
-     "text": "올해 글로벌 팬들의 뜨거운 사랑을 받은 아티스트는 누구일까요? 5월부터 11월까지 매월 Global-K Chart (글로벌 K-차트)의 최상위권을 장식하며 한 해를 뜨겁게 달군 아티스트. 1위부터 3위까지 먼저 짚어봅시다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "5월"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/4b/5b0/202612070958195196.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e8/66f/202612070958267867.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e8/836/202612070958304330.jpg"
-    },
-    {
-     "type": "p",
-     "text": "🥇aespa\n🥈방탄소년단\n🥉아일릿(ILLIT)"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "6월"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/b0/15a/202612070957042553.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/ff/87c/202612070957085258.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/84/321/202612070957133993.jpg"
-    },
-    {
-     "type": "p",
-     "text": "🥇방탄소년단\n🥈aespa\n🥉CORTIS (코르티스)"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "7월"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/2f/f2c/202612070955446253.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/d6/6e1/202612070955514621.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/f9/f36/202612070955582620.jpg"
-    },
-    {
-     "type": "p",
-     "text": "🥇방탄소년단\n🥈aespa\n🥉IVE (아이브)"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "8월"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/01/501/202612070954363440.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/c8/915/202612070954409182.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/66/6d0/202612070954431810.jpg"
-    },
-    {
-     "type": "p",
-     "text": "🥇aespa\n🥈방탄소년단\n🥉BIGBANG (빅뱅)"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "9월"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/26/daf/20261207095340677.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/72/d14/202612070953438491.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/87/a2b/202612070953476167.jpg"
-    },
-    {
-     "type": "p",
-     "text": "🥇BIGBANG (빅뱅)\n🥈방탄소년단\n🥉aespa"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "10월"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/92/b28/202612070952466356.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/aa/366/202612070952493219.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/96/6fd/202612070952533322.jpg"
-    },
-    {
-     "type": "p",
-     "text": "🥇방탄소년단\n🥈BIGBANG (빅뱅)\n🥉NCT WISH"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "11월"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/f4/117/202612070951297726.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/f2/148/202612070951345864.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/0a/24f/202612070951385882.jpg"
-    },
-    {
-     "type": "p",
-     "text": "🥇BIGBANG (빅뱅)\n🥈RESCENE (리센느)\n🥉IVE (아이브)"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "Outro"
-    },
-    {
-     "type": "p",
-     "text": "멜로너들이 음악을 감상했던 수많은 시간, '좋아요'를 누르며 힘을 보탰던 순간, 그리고 마음을 담아 함께 응원했던 날들이 모여 하나의 거대한 기록이 되었습니다. 다가오는 12월 4주 차, 멜로너 덕분에 찬란했던 아티스트의 한 해를 확인할 수 있는 'ARTIST RECORD 2026 (아티스트 레코드)' 많은 기대 부탁드리며, 현재 진행 중인 멜론 2026 연말결산 캠페인도 많은 참여 부탁드립니다🙌"
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/85/e62/202612111333177961.jpg"
     }
    ]
   }
