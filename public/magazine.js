@@ -1,7 +1,618 @@
 // fetch_magazine.py 가 자동으로 만든 파일입니다. 직접 고치지 말고 스크립트를 다시 실행하세요.
 export const MAGAZINE = {
- "fetchedAt": "2026-12-23 02:03",
+ "fetchedAt": "2026-12-25 02:19",
  "articles": [
+  {
+   "seq": 17456,
+   "date": "2026.12.24",
+   "title": "12월 추천 신곡, 이거지",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17456",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/4e/d77/imgUrl20261223120959582.png/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "12월 추천 신곡, 이거지"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "숨은 명곡, 세상은 모른다. 트랙제로는 안다"
+    },
+    {
+     "type": "p",
+     "text": "멜론이 작정하고 만든 숨은 명곡 발굴 프로젝트. 멜론 트랙제로 2.0\n\n트랙제로는 숨겨진 명곡과 아티스트를 발굴하는 프로젝트입니다. 매주 전문위원들이 엄선한 플레이리스트를 통해, 리스너들에게는 숨은 보석 같은 음악을 선물하고, 뮤지션들에게는 다시 날개를 달 수 있는 기회를 줄 것입니다."
+    },
+    {
+     "type": "h",
+     "label": "Story",
+     "text": "12월 추천 신곡, 이거지"
+    },
+    {
+     "type": "p",
+     "text": "2026년도 얼마 남지 않은 시점, 문득 연말이 새롭게 느껴지지 않으시다면 음악과 함께하는 건 어떠실까요? 올해 마지막 '트랙제로' 플레이리스트, 한 겨울에 어울리는 재즈부터 시작합니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "01. 남유선 'Birth'"
+    },
+    {
+     "type": "p",
+     "text": "처음 소개할 음악은 남유선의 'Birth'입니다. 색소포니스트 겸 작곡가 남유선이 5년 만에 선보이는 정규 4집 [The Moments of Life]의 수록곡이죠. 남유선은 정규 2집과 3집을 '한국대중음악상' 최우수 재즈 음반 부문에 올리며 그 실력을 인정받은 음악인입니다. 이번 4집은 탄생과 성장, 청춘, 고난, 죽음에 이르는 삶의 여덟 챕터를 정교한 포스트 밥 어법으로 풀어낸 작품인데요. 곡을 추천한 하림 전문위원은 이런 코멘트를 남겼네요."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/d2/1ff/202612231214319413.jpg"
+    },
+    {
+     "type": "p",
+     "text": "'한국에서 활동하는 몇 안 되는 여성 색소폰 연주자 남유선의 새 앨범 [The Moment of Life]에서 타이틀곡 'Birth'를 이달의 신곡으로 추천한다. 피아노의 분산 화음으로 시작하는 곡은 제목처럼 무언가 탄생하는 순간의 신비로움을 떠올리게 한다. 조심스럽게 시작해 펼쳐지는 선율을 따라가다 보면 생명이 시작되는 장면을 가만히 지켜보는 듯한 기분이 든다. 남유선은 척박한 한국 재즈 신에서 전국 곳곳의 무대를 오가며 꾸준하고 활발하게 연주 활동을 이어가는 음악가다. 이번 앨범에도 편안하게 귀를 기울일 수 있는 매력적인 창작곡들이 가득하다. 'Birth'를 시작으로 앨범 전체를 차근차근 감상해 보기를 권한다.'"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "02. 문미향 'Solitude'"
+    },
+    {
+     "type": "p",
+     "text": "다음 곡은 박준우 전문위원이 추천한 문미향의 'Solitude'입니다. ''한국대중음악상' 후보였다는 수식보다 더 큰 존재감은 문미향이 스탠더드를 이토록 정성들여 자신의 것으로 풀어냈다는 점이다. 커리어에서 재즈 음악가로서의 어떤 한 단단한 부분이 그대로 느껴지면서도 '이 버전은 정말 좋은 버전이다'라고 느끼게끔 해주는 고민의 흔적.'이라는 코멘트를 받았네요."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/a5/91a/20261223121447691.jpg"
+    },
+    {
+     "type": "p",
+     "text": "문미향은 2023년 정규 1집 [I Wished On The Moon]으로 데뷔한 재즈 보컬리스트입니다. 이듬해 '한국대중음악상' 최우수 재즈 보컬 음반과 올해의 신인 두 부문에 이름을 올리며 주목받았습니다. '서울재즈페스티벌', '자라섬재즈페스티벌', 대만 '타이중 재즈 페스티벌' 등에서 멋진 라이브를 선보였는데요. 지난 11월 발표한 앨범 [Solitude]는 Duke Ellington의 'Solitude'부터 Amy Winehouse의 곡 등이 수록되어 있습니다. 담백하면서도 묘한 미성과 탁성이 매력을 더하는데요. 국내 재즈 씬에 관심이 있다면 꼭 기억해야 할 이름입니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "03. 이규리 'Body and Soul'"
+    },
+    {
+     "type": "p",
+     "text": "이어지는 트랙 역시 재즈입니다. 이규리의 'Body and Soul'. '개인적으로 한국 음악가의 스탠더드를 좋아하는 이유는 그 사람의 해석이 내는 정서가 지금의 나에게 가장 닿을 수밖에 없기 때문이다. 그런 점에서 이규리만의 버전이 오롯이 세상에 공개되었다는 점에서, 그의 음악을 짧지 않은 시간 들어온 입장에서 반가울 수밖에 없다.'라며 박준우 전문위원이 선곡했습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/c5/669/202612231214588738.jpg"
+    },
+    {
+     "type": "p",
+     "text": "이규리는 2024 싱글 'It is you (who makes me smile)'로 데뷔한 재즈 보컬리스트입니다. 최근 EP [Wintering]을 발표, 그가 사랑하는 스탠더드 3곡을 수록했습니다. 'Autumn in New York', 'Body and Soul', 'The Christmas Song', 가을에서 겨울로 이어지는 시간의 흐름이 담겨 있지요. 앨범은 원테이크로 녹음되었습니다. '그 순간의 온도가 깎여 나가는 것이 이상하게 전 거짓말처럼 느껴졌기 때문'이라며 이유를 밝혔는데요. 그 순간의 감각을 함께 느껴 보시길 바랍니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "04. Big Phony 'You Make Me Smile'"
+    },
+    {
+     "type": "p",
+     "text": "다음 곡은 Big Phony의 'You Make Me Smile'입니다. '10년 만의 정규 앨범이라는 표현에 설명되지 않은 수많은 이야기가 열 곡 안에 차곡차곡 쌓여있다. 아주 긴 시간을 거치며 만들어 왔다는 게 느껴지는 깊은 정서의 노래들.' 이라며 박정용 전문위원이 추천했네요."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/52/1fa/20261223121505121.jpg"
+    },
+    {
+     "type": "p",
+     "text": "2000년대, 한국계 미국인 뮤지션이 주목을 받던 시절이 있었습니다. 지금의 K-POP 시장과는 너무 다른 이야기겠지만, 해외 신(Scene)에서 음반을 발표하거나 크레딧에 이름을 올리면 그것이 셀링 포인트가 되었던 때입니다. 아무튼, Big Phony는 당시 캘리포니아 인디 신(Scene)에서 활동한 음악인입니다. 2005년 [Fiction & Other Realities]를 통해 미국 네티즌들의 호평을 받았었죠. 데뷔 이래 2010년까지 총 네 장의 앨범을 발표하며 꾸준한 성장세를 보였는데요. 한동안 소식이 없었던 그가 돌아왔습니다. 10년의 시간 동안 아버지가 되었고, 가족을 위해 낯선 나라의 공장에서 밤을 지새웠으며, 소중한 친구들을 떠나보냈다고 합니다. 오랜 시간이 쌓여 마침내 완성된 앨범, 궁금하지 않으신가요?"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "05. 예람 'Swimming'"
+    },
+    {
+     "type": "p",
+     "text": "'창작이란 내면에 일어난 변화를 무언가를 매개로 기록하는 일이기도 하다. 오랫동안 음악을 사랑하지만 미워하기도 했다는 예람은 결국 '즐겁게 나만의 물결을 만드는' 것에 좀 더 능숙해진 뒤 새로운 모습으로 돌아왔다. 좀 더 덜어내고 비워냈지만 그 안에는 많은 고민과 이야기들이 겹겹이 쌓여 있을 것만 같다. 한 음 한 음 집중해 귀 기울이게 된다.' 이대화 전문위원이 추천한 다음 곡은 싱어송라이터 예람의 'Swimming'입니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/77/cd0/202612231215199814.jpg"
+    },
+    {
+     "type": "p",
+     "text": "곡이 수록된 3집 [흐르는 물결 하나]는 물과 관련한 기억들이 담겨 있습니다. 초등학교 이후 오랜만에 찾은 수영장에서 자꾸 가라앉던 날, 제주 삼양·남해 몽돌 해변의 깊은 바다에서 비로소 힘을 빼고 파도에 몸을 맡겼던 경험이 등장하지요. 예람은 '물결은 물리칠 대상이 아니었다. 마음껏 헤엄치고 가르며, 즐겁게 나만의 물결을 만드는 것이 더 중요했다'고 전하는데요. 그의 자유로운 움직임을 한껏 느껴보시길 바랍니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "06. 산만한시선 '천 년 동안 살았던 은행나무 아래에서'"
+    },
+    {
+     "type": "p",
+     "text": "다음 곡은 산만한시선의 '천 년 동안 살았던 은행나무 아래에서'입니다. 조혜림 전문위원은 '서로 다른 미래를 향해 걸어가는 두 사람과 천 년의 시간을 견뎌온 나무의 대비가 애틋하게 느껴진다. 유한한 존재 앞에서 불가능한 영원을 소원하는 마음은 슬프고도 아름다운데 산만한시선의 담담한 보컬이 더해져 그럼에도 사랑하겠다는 낭만적 다짐이 느껴진다.'라며 곡을 소개했습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/26/aa3/202612231215269347.jpg"
+    },
+    {
+     "type": "p",
+     "text": "대학교 건축학과 동기로 만나 6년을 동고동락한 서림과 송재원이 결성한 포크 듀오 산만한시선. 2024년 데뷔작이자 셀프 타이틀 EP를 발표했는데요. '한국대중음악상' 올해의 신인에 선정되며 평단의 호평을 받았습니다. 얼마 전 발표한 작품은 싱글 [꽃-나무]. 작품은 꽃집에서 시작해서 천 년 동안 살았던 은행나무 아래에서 끝나는 이야기로, 두 멤버의 놀이 같은 소리들로 채워져 있는데요. 시인 이병률은 추천사를 통해 이들의 음악을 글 음악이라 칭하며 '살짝 열어둔 창문 사이로 스며드는 밤 11시의 적요를 가득 채운다'고 평했습니다. 모쪼록 가사를 함께 들으시는 걸 추천할게요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "07. Mombrimz 'Dice Game'"
+    },
+    {
+     "type": "p",
+     "text": "다음은 박정용 전문위원이 추천한  Mombrimz의 'Dice Game'입니다. '나에겐 올해의 발견이 Mombrimz였다. 헬로루키 예선에서 이들의 공연을 처음 본 순간의 기억이 생생하다. 그 더할 나위 없던 신선함은 그대로인 채 원숙해졌다. 정규 앨범이 기다려진다.'라는 코멘트를 받았네요."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/1a/cf6/202612231215327781.jpg"
+    },
+    {
+     "type": "p",
+     "text": "Mombrimz는 4인조 혼성 밴드입니다. 팀 이름은 'The Beatles도 비트는데 우리도 한번 몸부림쳐야 하지 않겠느냐' 이 한마디에서 시작되었다죠. 스스로는 본인들의 음악을 명란 계란찜 같다고 소개합니다. 따뜻한 정과 담백함, 고소함이 담긴 음악이라고요. 지난해에는 데뷔한 지 1년도 채 되지 않아 '헬로루키' 우수상을 수상, 눈에 띄는 행보를 보였는데요. 최근 발표한 싱글 'Dice Game'은 운명을 함께 굴리는 것을 주사위 놀이에 비유한 작품입니다. 운명을 믿으신다면 Mombrimz와 함께 데굴데굴 주사위를 굴려보시죠."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "08. 김새녘 '리로드 리로드'"
+    },
+    {
+     "type": "p",
+     "text": "'어느 싱어송라이터나 다 자기만의 정서가 있지만, 개인적으로 김새녘의 그것은 더 뚜렷하다고 생각한다. 조금 과장하자면 대체하기 어려울 정도. 특히 공연을 보면 더 잘 알 수 있을 것이다.' 박준우 전문위원이 추천한 다음 곡은  김새녘의 '리로드 리로드'입니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/60/70f/202612231215397207.jpg"
+    },
+    {
+     "type": "p",
+     "text": "김새녘은 '해가 뜨는 동쪽'이라는 우리말에서 이름을 딴 싱어송라이터입니다. 2021년 미완의 데모 형태를 그대로 살린 싱글 '싫증 (demo)'으로 데뷔했습니다. 2022년 첫 EP [새빛깔]을 발매했고 이후 상상마당 '밴드 디스커버리'에서 우승한 실력자지요. 소리를 다루는 방식이 흥미롭다는 평가를 받았습니다. 새로운 싱글 '리로드 리로드'에는 마지막 선물이라는 짧은 소개 글이 달려 있는데요. 어떤 이야기를 담고 있을지 한 땀 한 땀 귀 기울여 보세요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "09. 담담 '만수무강'"
+    },
+    {
+     "type": "p",
+     "text": "이어지는 세 개의 트랙도 싱어송라이터의 작품입니다. 먼저 담담의 '만수무강'. '사라진 존재는 어디에서 살아갈까. 담담은 발자국과 심장 박동, 빗소리와 파도를 주워 네 통의 편지에 담아, 닿을 수 없는 존재를 향해 띄워 보낸다. 죽음과 상실의 혼곤한 슬픔에서 출발한 앨범 [수취인불명], 그리고 수록곡 '만수무강'은 오래 살라는 가장 다정한 덕담을 기도로 바꾸어, 사랑과 이기심의 경계에서 서로를 붙드는 인간의 모순된 마음을 노래한다.'라며 조혜림 전문위원이 추천했네요."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e7/eab/202612231215457281.jpg"
+    },
+    {
+     "type": "p",
+     "text": "차분하고 평온하다는 뜻의 묽을 담(淡)을 두 번 겹쳐 활동명으로 삼은 담담. 본명 오소연에서 새롭게 내건 이름입니다. 담담하게, 그러나 마음을 일렁이게 하는 음악을 노래하지요. 2022년 담담으로 첫 작품 '두고 가셨어요'를 발표했는데요. 이후 여러 싱글과 EP를 통해 자신만의 서사를 쌓고 있습니다. 화려한 표현보다는 감정을 곱씹어 볼 수 있도록 담담하게 풀어낸다는 의미에서 자신의 음악을 캄록, 코지록이라 표현한다고요. 최근 EP [수취인불명]을 발표, 편지 같은 네 개의 곡을 공개했습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "10. Babylon (베이빌론) 'Music of You'"
+    },
+    {
+     "type": "p",
+     "text": "계속해서 Babylon (베이빌론)의 'Music of You'를 소개합니다. '불현듯 과거의 노래가 떠오르는 날이 있다. Babylon (베이빌론)은 그 향수를 채워주는 몇 안 되는 음악인이다. EGO 90'S PART 시리즈가 벌써 네 번째를 맞았으니 90년대 R&B를 향한 그의 순정은 각별한 듯하다. 전체적으로 감미롭고 순간순간 화려한 앨범인데 특히 사운드와 보컬의 균형이 놀랍다.'라며 변고은 전문위원이 추천했습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/50/d71/202612231217543167.jpg"
+    },
+    {
+     "type": "p",
+     "text": "Babylon (베이빌론)은 2015년 6월 싱글 'PRAY'로 데뷔한 싱어송라이터입니다. 팔로알토 (Paloalto), 지코 (ZICO) 등의 음악에 참여하며 자신의 외견을 확장했는데요. 2018년에는 첫 번째 정규앨범 [CAELO]를 선보였습니다. 그리고 2021년 정규 2집 [Hardy]를 발표, 이효리와 박재범 등의 라인업으로 또 한 번 주목을 받았는데요. 1990년대~2000년대의 사운드와 시대 정신을 아우르는 EGO 90'S는 평단의 호평을 받는 시리즈입니다. 부디 오랫동안 지속되면 좋겠다는 바람입니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "11. 공원 '이리저리'"
+    },
+    {
+     "type": "p",
+     "text": "이어지는 노래는 공원의 '이리저리'입니다. '공원은 존재의 이유를 찾아 비틀거린다. 그러다 그 걸음이 타인의 이름을 묻고 함께 노래하기 시작한다. 공원의 몽환적이면서도 락킹한 보컬과 에너지 넘치는 사운드는 삶을 향한 아름다운 의지로 거듭나는 듯하다.'라며 조혜림 전문위원이 코멘트를 남겼네요."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/ec/119/202612231218016470.jpg"
+    },
+    {
+     "type": "p",
+     "text": "공원은 2025년 파란노을 (Parannoul)과 함께 슈게이즈 기반의 EP [01]을 발표한 싱어송라이터입니다. 이후 '튠업' 등에 선정되며 실력을 인정받았는데요. 탄탄한 가창력을 기반으로 팬덤을 구축 중입니다. 한 방송 프로그램에서 61호 가수로 출연, 대중적인 인지도를 얻기도 했는데요. '자, 이제 용기 내서 노래하자. 마음껏 비틀거리자.' 제안한 싱글 '이리저리'는 작품 자체로도 훌륭하지만 앞으로의 행보를 기대하게 하는 작품입니다. 분명 여러분의 취향에도 맞으실 거예요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "12. MONO4OLY 'Last Ride'"
+    },
+    {
+     "type": "p",
+     "text": "다음은 변고은 전문위원이 추천한 MONO4OLY의 'Last Ride'입니다. '육중한 사운드와 랩 메탈이라니! 이 얼마만에 맛보는 음악인가. 마치 카페인을 수혈하는 기분이랄까. 앨범은 온갖 선배 밴드들의 이름을 떠올리게 하는데 어설픈 흉내였다면 이토록 단단하지 않았을 터다. 곳곳에 배치된 경쾌한 지점들이 무거운 귀를 환기시킨다.'라는 코멘트를 받았습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/2d/132/202612231218086012.jpg"
+    },
+    {
+     "type": "p",
+     "text": "MONO4OLY는 70-90년대 록의 영감을 받아 탄생한 밴드입니다. 기타리스트 편지효를 주축으로 결성돼 정규 1집 [ORDINARY CHAOS]로 이름을 알렸고, 2026년 새로운 라인업으로 [CARPET RIDE TO NOWHERE]을 발표했습니다. 앨범은 현대인의 욕망과 인정욕구, 타인과의 비교 뒤에 남는 공허함을 8개 트랙으로 풀어냈는데요. 전개 방식이나 편곡의 아이디어가 Audioslave, Rage Against The Machine 등을 떠올리게 합니다. 타이틀 곡은 애니메이션 뮤직비디오까지 직접 공을 들였다고 하니 함께 감상하는 것을 추천합니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "13. 제4집단 '꿈의 대화 PART1'"
+    },
+    {
+     "type": "p",
+     "text": "이어지는 트랙은 제4집단의 '꿈의 대화 PART1'입니다. '사이키델릭 록에서 기대할 수 있는 것. 프로그레시브 록에서 기대할 수 있는 것. 그 모든 것이 이 곡 안에 있다. 진지하게 사람을 빨아들인다.'라며 김학선 전문위원이 선곡했습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/a7/08e/202612231218175066.jpg"
+    },
+    {
+     "type": "p",
+     "text": "제4집단은 광주를 거점으로 활동하는 밴드입니다. 1970년 한국 미술계에서 전위적인 예술 운동을 펼쳤던 단체 제4집단의 정신을 이어받았습니다. 보컬 없이 사운드 디자인으로 승부를 보는 톡특한 팀이죠. 2026년 발표된 2집 [제4집단 현대정신건강의학보고서]는 과도한 경쟁 사회 속에서 현대인이 겪는 불안과 우울, 강박 같은 감정을 집요하게 기록하는데요. 특히 꿈의 대화 연작은 프로이트와 칼 융의 저작에서 영감을 받아 의식부터 무의식, 임사체험까지의 심연을 다각도로 구현했습니다. 국내 음악 씬에선 좀처럼 듣기 힘든 이 작품, 추천합니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "14. 옴 (omm..) '농'"
+    },
+    {
+     "type": "p",
+     "text": "마지막 트랙은 옴(omm..)의 '농'입니다. '부드럽고 여백이 많아 편안하게 듣기에도 좋지만 잘 들어보면 낯설고 이색적인 면모가 공존한다. 무엇보다 이렇다 할 코드 진행 없이 집요하게 한 길을 반복하는 것이 뚜렷한 멜로디 서사를 좋아하는 전통적인 대중음악 어법과 다르다. 앰비언트나 미니멀리즘 같은 말도 어울릴 법하다. 여기에 '농'이라는 동양적인 제목이 맥락을 기묘하게 만든다. 앨범 전체의 주제는 한국인 맥락에서 '밥'이다. 독특한 미감과 세계관을 가진 옴(omm..)의 음악은 이번에도 흥미롭다.'라며 이대화 전문위원이 추천했습니다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/1a/3b7/202612231240378856.jpg"
+    },
+    {
+     "type": "p",
+     "text": "옴(omm..)은 한국형 얼터너티브의 정수라 불립니다. 특히 2025년 발표한 [가가호호]로 신선한 충격을 선사했는데요. 두 번째 정규작 [밥] 역시 흥미로운 앨범입니다. 한국인에게 밥은 단순한 끼니를 넘어 안부이자 식구, 삶 자체를 뜻하는 단어라는 데서 이야기가 시작되는데요. 한국의 오래된 풍습, 조왕신과 삼신 같은 가택신 이야기가 개인의 역사와 얽혀 있습니다. 독특하고 독특한 이 음악, 외면하기 힘드실 겁니다."
+    },
+    {
+     "type": "p",
+     "text": "2026년 대한민국 음악계는 참으로 풍성하고 다채로웠던 것 같습니다. 하지만 듣는 이가 없다면 음악은 그 의미가 사라지겠죠. 숨은 명곡을 찾기 위한 '트랙제로'의 행보를 계속해서 응원해 주시길 바랍니다. 2027년에는 새로운 선정 방식으로 찾아뵙겠습니다. 새해 복 많이 받으세요!"
+    },
+    {
+     "type": "p",
+     "text": "(정리: 변고은 전문위원)"
+    },
+    {
+     "type": "h",
+     "label": "Playlist",
+     "text": "12월 트랙제로 추천 신곡"
+    }
+   ]
+  },
+  {
+   "seq": 17420,
+   "date": "2026.12.24",
+   "title": "[2026 연말결산] 독보적인 예나코어 증명한 YENA (최예나)의 2026년 Data는?✨",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17420",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/10/615/imgUrl20261218015323796.jpg/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "",
+     "text": "Intro"
+    },
+    {
+     "type": "p",
+     "text": "올 한 해 멜로너들의 플레이리스트를 다채롭게 채워준 아티스트들의 기록을 되짚어보는 멜론 '2026 연말결산'! 어느덧 후반부를 향해 달려가는 이번 캠페인의 다섯 번째 페이지를 장식할 주인공은 바로 대체 불가한 에너지의 아이콘, YENA (최예나)입니다.🍈\n\n단순한 순위 나열을 넘어, 수많은 스트리밍 숫자 속에 담긴 아티스트의 값진 성취와 서사를 조명하는 이번 연말결산. 올 한 해 특유의 통통 튀는 '예나 코어' 감성으로 리스너들의 마음을 사로잡은 YENA (최예나)의 스트리밍 기록부터, 가는 곳마다 화제를 모은 '캐치캐치' 무대 열풍, 그리고 팬덤 '지구미(Jigumi)'를 위한 깜짝 선물까지! 사랑스럽고 유쾌했던 YENA (최예나)의 2026년, 지금 바로 만나보시죠! 🎧✨"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "# 총 6,891만 스트리밍"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/26/494/imgUrl20261218015407961.jpg"
+    },
+    {
+     "type": "p",
+     "text": "2026년 한 해, YENA (최예나)는 특유의 키치한 감성과 기분 좋은 에너지로 멜론에서 뚜렷한 상승 곡선을 그려냈습니다. 한 해 동안 총 6,891만 회 이상의 누적 스트리밍 카운트를 기록했는데요. 이는 총 3,159만 회 이상의 누적 스트리밍이었던 2025년의 수치를 두 배 이상 훌쩍 뛰어넘는 성적입니다. YENA (최예나)의 굉장한 성장세는 곱절의 숫자를 통해 보다 뚜렷하게 체감할 수 있습니다.\n\n연간 누적 청취자 수 역시 2025년 154만 명 이상에서 2026년 229만 명 이상으로 70만 명 넘게 늘어났는데요. 솔로 아티스트로서의 대중적 저력을 보이며 리스너 기반을 한층 탄탄히 다진 한해였습니다.\n\n2026년 가장 뜨거운 사랑을 받은 곡은 단연 '캐치 캐치'였습니다. 총 198만 명 이상의 청취자에게 4,336만 회 이상 재생되며 올해를 대표하는 메가 히트곡으로 자리매김했어요. 신곡의 폭발적인 인기와 맞물려 각각 536만 회 이상, 362만 회 이상 재생된 기존 대표곡 '네모네모'와 'SMILEY (Feat. BIBI)'까지 변함없이 재생되며 '믿고 듣는 솔로 아티스트'의 롱런 파워를 증명했음은 물론이고요."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "# [LOVE CATCHER]로 입증한 독보적 '예나 코어'🪽"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/eb/e31/imgUrl20261218015435682.jpg"
+    },
+    {
+     "type": "p",
+     "text": "2026년 YENA (최예나)의 음악이 유독 빛난 이유라면, 누구도 흉내 낼 수 없는 특유의 경쾌한 사운드와 중독성에 있을 겁니다. 올해 선보인 앨범 [LOVE CATCHER]는 발매 이후 총 4,614만 회 이상 스트리밍을 달성하며 리스너들의 플레이리스트를 완벽하게 사로잡았습니다.\n\n그 외에도 2026년 한 해 동안 다채로운 음악적 변신을 선보인 '보기 드문 여자 (Feat. NOWIMYOUNG (나우아임영))'가 154만 회 이상, 'J-POP REMAKE' 프로젝트 다섯 번째 주자로 참여해 특유의 통통 튀는 상큼함을 배가시킨 '사쿠란보'가 221만 회 이상 재생되는 등 폭넓은 스펙트럼으로 고른 사랑을 받았는데요. 들을수록 기분 좋아지는 YENA (최예나)만의 음악적 색채가 2026년에도 변함없이 통했음을 데이터로 증명했습니다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "# 무대부터 숏폼까지, 2026년을 '캐치'한 올라운더🏆"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/8a/5d1/imgUrl20261218015451874.jpg"
+    },
+    {
+     "type": "p",
+     "text": "멜론 스트리밍 데이터 너머, 2026년은 YENA (최예나)가 온·오프라인을 종횡무진하며 대체 불가한 존재감을 각인시킨 해였습니다. 특히 '캐치 캐치'는 중독성 있는 멜로디와 따라 하기 좋은 포인트 안무가 숏폼 챌린지 열풍으로 번지며 음원 차트를 넘어 대중적인 신드롬을 이끌어냈지요.\n\n오프라인 무대에서의 활약 역시 압도적이었어요. 올 한 해 각종 시상식과 페스티벌, 다양한 행사 무대에 오른 YENA (최예나)는 각 자리의 특성에 딱 맞춘 센스 넘치는 편곡과 재치 있는 퍼포먼스로 매 무대마다 레전드를 경신하며 '무대 장인'다운 면모를 유감없이 발휘했습니다. 이러한 음원 성과와 대체 불가한 무대 센스를 인정받아 'MMA2026' 베스트 솔로 여자 부문을 수상하는 영예까지 안았고요.\n\n음악을 넘어 예능과 다채로운 콘텐츠에서도 특유의 유쾌한 에너지를 발산하며 2026년을 자신의 색으로 완벽하게 물들인 YENA (최예나). 팬덤 지구미(Jigumi)와 함께 찬란한 한 해를 보낸 그가 다가올 2027년에는 또 어떤 기분 좋은 에너지로 멜로너들을 놀라게 할까요?"
+    },
+    {
+     "type": "p",
+     "text": "* 해당 매거진 내 데이터는 2026. 12. 22. 까지 집계된 데이터를 기반으로 작성되었습니다."
+    },
+    {
+     "type": "h",
+     "label": "Playlist",
+     "text": "2026 YENA"
+    },
+    {
+     "type": "p",
+     "text": "YENA (최예나)의 2026년을 대표하는 곡들로 준비된 플레이리스트! 지금 바로 들어보세요.🎧"
+    },
+    {
+     "type": "h",
+     "label": "Video",
+     "text": "멜론 2026 연말결산 - YENA (최예나)"
+    },
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "아뭘듣 겨울 스페셜 - YENA (최예나)"
+    },
+    {
+     "type": "p",
+     "text": "YENA (최예나)의 취향을 가득 담아 캐치한 겨울 플레이리스트와 함께 올겨울을 따뜻하고 신나게 보내 보세요! 🧣💛"
+    },
+    {
+     "type": "h",
+     "label": "Exclusive Photo",
+     "text": "YENA (최예나)"
+    },
+    {
+     "type": "p",
+     "text": "YENA (최예나)에게 2026년은 어떤 한 해였을까요? YENA (최예나)가 직접 전하는 2026년을 만나 보세요.📸"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/dc/eb7/imgUrl20261218031914877.jpg"
+    },
+    {
+     "type": "p",
+     "text": "공항에 도착해서 하늘을 딱 봤는데 너무 예뻐서 지구미한테도 보여주고 싶었어!!!!!!"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/cb/4c0/imgUrl20261218031923005.jpg"
+    },
+    {
+     "type": "p",
+     "text": "버터떡 선물 받는 여자 어때_ 다들 왜 그렇게 버터떡 좋아하나 싶었는데 먹어보고 알아버렸어…"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/17/f6e/imgUrl20261218031929422.jpg"
+    },
+    {
+     "type": "p",
+     "text": "거기 사진 찍지 마세요!!"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/4b/29d/imgUrl20261218031936479.jpg"
+    },
+    {
+     "type": "p",
+     "text": "지구미는 나만 찍어야지ㅣㅣㅣㅣㅣㅣ"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/02/e79/imgUrl20261218031946896.jpg"
+    },
+    {
+     "type": "p",
+     "text": "가짜 오리야. 진짜 오리왔다아ㅏㅏ 대장오리는 나야💛"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "🍯Tip!"
+    },
+    {
+     "type": "p",
+     "text": "오직 멜론에서만! 받을 수 있는 YENA (최예나)의 2027 행운 포토카드는 'YENA (최예나)' 팬맺기와 2026 YENA 또는 YENA (최예나) 겨울 아뭘듣 플레이리스트를 많이 들을수록 당첨 확률이 높아집니다👀 이 외에도 2026 연말결산 스탬프 이벤트도 진행중에 있으니, 많은 참여 부탁드려요!"
+    }
+   ]
+  },
+  {
+   "seq": 17444,
+   "date": "2026.12.23",
+   "title": "40년이 지나도 새로운 음악. 세대를 사로잡은 '오페라의 유령'",
+   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17444",
+   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/b7/064/imgUrl20261222041721106.png/melon/quality/90/optimize",
+   "blocks": [
+    {
+     "type": "h",
+     "label": "Special",
+     "text": "40년이 지나도 새로운 음악. 세대를 사로잡은 '오페라의 유령'"
+    },
+    {
+     "type": "p",
+     "text": "뮤지컬을 보지 않은 사람들에게도 익숙한 'The Phantom of the Opera'부터 아름다운 러브송 'All I Ask of You'까지. 뮤지컬 '오페라의 유령'의 음악은 다양한 아티스트의 커버와 수많은 공연을 통해 꾸준히 사랑받아 왔다.\n\n1986년 영국 런던에서 초연되어 올해로 글로벌 40주년을 맞이한 '오페라의 유령'. 놀라운 것은 40년이 지난 지금도 새로운 세대에게 사랑받고 있다는 점이다. 최근 틱톡에서 작품의 음악을 활용한 콘텐츠가 화제를 모으고, 40주년을 기념해 새롭게 리믹스한 앨범이 영국 차트 정상에 오르는 등 여전히 뜨거운 인기를 이어가고 있다.\n\n오페라와 클래식, 록을 넘나드는 음악부터 인물들의 감정을 섬세하게 담아낸 멜로디까지. 시대와 세대를 넘어 사랑받는 '오페라의 유령'의 음악에는 어떤 매력이 있을까?"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/41/d64/imgUrl20261218053639811.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "변하지 않은 음악, 새로운 세대의 발견"
+    },
+    {
+     "type": "p",
+     "text": "뮤지컬 '오페라의 유령'은 파리 오페라 하우스의 지하에 숨어 사는 유령과 아름다운 목소리를 지닌 크리스틴, 그리고 라울의 사랑 이야기를 그린 작품이다.\n\n'캣츠', '지저스 크라이스트 수퍼스타', '스쿨 오브 락' 등 세계적인 히트작을 탄생시킨 작곡가 앤드루 로이드 웨버(Andrew Lloyd Webber)는 '오페라의 유령'을 통해 열정적이고 낭만적인 사랑 이야기를 선보이고자 했다.\n\n극적인 오르간 사운드와 웅장한 오케스트라, 아름다운 선율로 표현한 사랑과 갈망, 질투 등 시대를 불문하고 공감할 수 있는 감정들은 작품의 음악이 오랫동안 사랑받는 이유이기도 하다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/85/2d2/imgUrl20261218053658044.jpg"
+    },
+    {
+     "type": "p",
+     "text": "글로벌 40주년과 한국 초연 25주년을 맞아 지난 11월 처음으로 한국을 공식 방문한 앤드루 로이드 웨버 역시 새로운 세대에게 이어지는 작품의 인기에 주목했다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "이야기와 공연은 변하지 않았지만, 젊은 세대의 관객들이 '오페라의 유령'을 새롭게 발견하고 있다고 할 수 있겠습니다."
+    },
+    {
+     "type": "p",
+     "text": "40년 전에는 극장과 음반을 통해 만났던 음악을 이제는 숏폼 콘텐츠와 스트리밍을 통해 접하는 세대가 등장한 것. 음악을 즐기는 방식은 달라졌지만 작품이 전하는 감동은 여전히 이어지고 있다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/bf/c09/imgUrl20261218053745637.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/8e/890/imgUrl20261218053749988.jpg"
+    },
+    {
+     "type": "p",
+     "text": "전 세계 23개 언어로 공연된 '오페라의 유령'은 언어의 장벽을 넘어 음악으로 소통해 온 작품이기도 하다. 한국 배우들의 연습실을 직접 방문한 웨버는 한국어 가사와 음악이 아름답게 어우러지는 모습에 깊은 인상을 받았다며 계속해서 한국어로 공연을 듣고 싶다는 소감을 전하기도 했다."
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ac/5dd/imgUrl20261218053801770.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/a5/b60/imgUrl20261218053806184.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/eb/7e0/imgUrl20261218053820823.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "40년 만에 다시 차트 정상으로! 앤드루 로이드 웨버가 직접 리믹스한 '오페라의 유령'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/58/d4d/imgUrl20261218053932974.jpg"
+    },
+    {
+     "type": "p",
+     "text": "40년간 사랑받아 온 '오페라의 유령'의 음악을 새로운 사운드로 만날 수 있게 됐다. 글로벌 40주년을 기념해 앤드루 로이드 웨버가 오리지널 런던 캐스트의 녹음을 바탕으로 직접 리믹스한 앨범 [The Phantom of the Opera (The Andrew Lloyd Webber 2026 Mix)]를 선보인 것!\n\n오리지널 팬텀 마이클 크로퍼드와 크리스틴 사라 브라이트만의 목소리, 웅장한 오케스트라의 연주를 새로운 사운드로 만나볼 수 있는 이번 앨범은 영국 공식 컴필레이션 앨범 차트 1위에 오르며 작품의 여전한 인기를 입증했다."
+    },
+    {
+     "type": "h",
+     "label": "Story",
+     "text": "'오페라의 유령' 40년을 빛낸 명곡 5"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "단번에 귀를 사로잡는 강렬한 사운드. 'The Phantom of the Opera'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/4d/825/imgUrl20261218054112883.jpg"
+    },
+    {
+     "type": "p",
+     "text": "강렬한 오르간 전주만으로도 작품을 떠올리게 하는 '오페라의 유령'의 메인 곡. 유령과 크리스틴이 지하 미궁으로 향하며 부르는 듀엣곡으로, 클래식과 록이 결합된 사운드가 인상적이다. 반복되는 멜로디와 점차 높아지는 크리스틴의 고음이 곡의 긴장감을 극대화한다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "유령의 매혹적인 음악 세계. 'The Music of the Night'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/e2/bab/imgUrl20261218054135798.jpg"
+    },
+    {
+     "type": "p",
+     "text": "유령이 크리스틴을 자신의 음악 세계로 이끌며 부르는 솔로곡이다. 속삭이듯 부드럽게 시작해 웅장하게 고조되는 선율이 매력적인 곡으로, 신비롭고 위협적인 존재로 등장했던 유령의 또 다른 면모를 느낄 수 있다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "아름다운 목소리로 빛나는 순간, 시대를 넘어 사랑받는 러브 송. 'Think of Me', 'All I Ask of You'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/f1/b46/imgUrl20261218054159783.jpg"
+    },
+    {
+     "type": "p",
+     "text": "'Think of Me'는 크리스틴이 오페라의 주역으로 무대에 오르며 부르는 곡이다. 아름다운 멜로디와 화려한 고음이 돋보이는 곡으로 크리스틴의 음악적 재능을 보여주는 장면이기도 하다. 'All I Ask of You'는 오페라 하우스의 지붕 위에서 크리스틴과 라울이 서로의 사랑을 확인하며 부르는 듀엣 곡이다. 서정적인 멜로디와 아름다운 하모니로 꾸준히 사랑받고 있는 작품의 대표적인 러브 테마 곡이다."
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "화려함 속에 숨겨진 긴장감. 'Masquerade'"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/a3/ec6/imgUrl20261218054222586.jpg"
+    },
+    {
+     "type": "p",
+     "text": "2막의 시작을 알리는 가면무도회 장면의 넘버다. 경쾌한 리듬과 반복되는 멜로디, 웅장한 앙상블이 화려한 축제의 분위기를 만들어 낸다. 가면 뒤에 각자의 모습을 숨긴 인물들의 이야기를 담고 있다는 점도 흥미롭다."
+    },
+    {
+     "type": "h",
+     "label": "Album",
+     "text": "[The Phantom of the Opera (The Andrew Lloyd Webber 2026 Mix)]"
+    },
+    {
+     "type": "album",
+     "src": "https://cdnimg.melon.co.kr/cm2/album/images/145/60/633/14560633_20260917135048.jpg"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "40년간 사랑받은 음악을 라이브로! '오페라의 유령' 40주년 스페셜 시즌"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/a6/a93/202612181745443559.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/1e/b01/202612181745473965.jpg"
+    },
+    {
+     "type": "img",
+     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/50/1df/202612181745498961.jpg"
+    },
+    {
+     "type": "p",
+     "text": "유령 역의 최재림, 전동석, 박강현을 비롯해 뛰어난 기량을 갖춘 배우들이 함께하는 40주년 스페셜 시즌.\n앤드루 로이드 웨버의 아름다운 음악과 거대한 샹들리에, 신비로운 지하 미궁, 화려한 가면무도회 등 '오페라의 유령'을 대표하는 명장면들을 무대에서 직접 만날 수 있다.\n\n전 세계가 함께 기념하는 '오페라의 유령' 글로벌 40주년! 이번 스페셜 시즌은 12월 22일부터 오직 서울에서 단 2개월간 펼쳐진다."
+    },
+    {
+     "type": "h",
+     "label": "Video",
+     "text": "뮤지컬 '오페라의 유령' 40주년 스페셜 시즌 캐스트 필름"
+    },
+    {
+     "type": "h",
+     "label": "",
+     "text": "BOOKING INFORMATION"
+    },
+    {
+     "type": "p",
+     "text": "공 연 명  '오페라의 유령' 40주년 스페셜 시즌 (Phantom of The Opera)\n공연기간  2026.12.22 ~ 2027.2.28\n공 연 장  블루스퀘어 우리은행홀\n관람연령  초등학생 이상 관람가 *2026년 공연 기준: 2019년 포함 이전 출생자 / *2027년 공연 기준: 2020년 포함 이전 출생자\n러닝타임  150분 (인터미션 포함)\n출 연 진  [유령] 최재림, 전동석, 박강현 [크리스틴] 이해원, 최선호 [라울] 송원근, 김성식\n공연시간  평일 오후 7시 30분, 토요일 2시, 7시, 일요일 오후 3시 (월요일 공연 없음)\n티켓가격  VIP석 19만원, R석 16만원, S석 13만원, A석 9만원\n공연문의  1577-3363 (클립서비스)\n공식SNS  @musicofthenightkr"
+    }
+   ]
+  },
   {
    "seq": 17459,
    "date": "2026.12.22",
@@ -524,104 +1135,6 @@ export const MAGAZINE = {
     {
      "type": "p",
      "text": "살면서 주변을 보면 종종 자신이 속한 집단과는 아예 다른 길을 가는 이들이 있습니다. 세븐틴(SEVENTEEN)의 디에잇과 Vernon이 그렇습니다. 다른 많은 이들이 쉬운 길을 갈 때, 이들은 [V8]을 통해 순도 높은 장르 음악을 시도하며 모험적인 면모를 보여줬습니다.\n\n일렉트로닉 뮤직을 깊고 다양하게 펼친 [V8]은 '소모된 청춘'을 테마로 하이퍼팝과 EDM, UK 개러지 등 다양한 사운드 스케이프를 보여줬는데요. 많은 아티스트들과 협업하며 일렉트로닉 사운드에 집중한 덕분에 돌판에서 보기 어려운 감각적이면서도 정교한 장르 앨범이 탄생했습니다. 평단의 호평은 당연했고요.\n\n빌보드 또한 이들의 앨범을 올해의 K-Pop 앨범 1위에 올리며 화답했습니다. 빌보드의 설명은 다음과 같았습니다. '인디 슬리즈 시대의 블로그하우스, EDM, 디지코어 등 여러 일렉트로닉 하위 장르를 능숙하게 넘나드는 음악으로 동시대 그룹들을 압도하는 독보적인 위치를 차지했다.' V8의 앨범을 통해, 우리는 올해 세븐틴 (SEVENTEEN)의 음악에는 경계가 없음을 생생하게 느낄 수 있었습니다."
-    }
-   ]
-  },
-  {
-   "seq": 17451,
-   "date": "2026.12.18",
-   "title": "한 눈에 보는 12월 셋째 주 빌보드 소식",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17451",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/36/0de/imgUrl20261216035706650.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "금주의 빌보드 소식",
-     "text": "2026년 12월 셋째 주"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/6e/d3b/imgUrl20261216035719833.jpg"
-    },
-    {
-     "type": "p",
-     "text": "빌보드 소식을 한 큐에 알아보는 시간!\n\n이번 주 빌보드를 뜨겁게 달군 핫 이슈들,\n그리고 전 세계인들이 주목하는\n빌보드 메인 차트 순위까지\n\n한 주간 주목할 만한 빌보드 소식들을\n짧고 굵게 정리해 드립니다.\n본문을 읽으며 추가해 둔 관련 음악들도\n함께 감상해 보세요!"
-    },
-    {
-     "type": "h",
-     "label": "3 HOT ISSUES",
-     "text": "한 주간 어떤 이슈가 있었을까?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 캐럴로 물든 HOT 100"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/b7/e23/imgUrl20261216035948282.jpg"
-    },
-    {
-     "type": "p",
-     "text": "크리스마스가 성큼 다가온 가운데,\n싱글 차트는 캐럴들로 가득 채워졌습니다.\n\nMariah Carey의\n'All I Want for Christmas Is You'가\n1위를 수성하며 통산 24주째\n정상에 이름을 올렸으며,\n부드러운 음색이 매력적인\nNat King Cole의\n'The Christmas Song\n(Merry Christmas To You)'이 9위,\n경쾌한 멜로디가 돋보이는\nJose Feliciano의 'Feliz Navidad'는\n10위에 안착하며 이번 주 TOP 10에\n새롭게 합류했습니다.\n\n캐럴의 계절에도 신곡의 활약은\n눈여겨볼 만했는데요.\n바로 Don Toliver의 신곡\n'VOGUE (feat. Tame Impala & FKA Twigs)'가\n15위로 데뷔했습니다.\n이 곡을 포함해 새 앨범 [NITROUS]에 수록된\n16곡 모두 HOT 100에 진입하는\n기분 좋은 성과를 거두었네요."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Don Toliver 두 번째 1위"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/31/448/imgUrl20261216040003790.jpg"
-    },
-    {
-     "type": "p",
-     "text": "빌보드 200에서는\n앞서 말씀드린 Don Toliver의 신보\n[NITROUS]가 1위로\n화려하게 등장했습니다.\n몽환적인 음색과 멜로디컬한 랩으로\n독자적인 음악 세계를 구축해 온 그는\n이번 앨범에서도 힙합과 R&B를 넘나들며\n다채로운 사운드를 선보였는데요.\n발매 첫 주 20만 7천 앨범 유닛을 기록하며\n지난 1월 발매한 [OCTANE]에 이어\n통산 두 번째 1위 앨범을 탄생시켰습니다.\n\n크리스마스 앨범과 기존 상위권 앨범들이\n뒤섞인 이번 주 앨범 차트에서\n싱어송라이터 Forrest Frank의\n[THE JESUS GENERATION]은\n18위로 첫선을 보였습니다.\n팝과 힙합, 가스펠 등 다양한 장르에\n신앙의 메시지를 녹여내는 아티스트로,\n이번 신작 역시 리스너들의 호응을 얻으며\nTOP 20 진입에 성공했습니다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- 이번 주 주목할 만한 아티스트는?"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/21/442/imgUrl20261216040019037.jpg"
-    },
-    {
-     "type": "p",
-     "text": "아티스트 차트의 주인공은\n역시 Don Toliver였습니다.\n신보 [NITROUS]의 앨범 차트 1위와\n수록곡 전곡의 싱글 차트 진입에 힘입어\n지난주 45위에서 1위로 수직 도약하며\n정상을 밟았습니다.\n\n한편 기존 상위권 아티스트들의 인기도\n여전히 식지 않고 있는데요.\nOlivia Rodrigo는 앨범의\n꾸준한 흥행으로 2위에 자리했으며,\n2026년 빌보드 연간 앨범 차트 1위에\n빛나는 [I'm The Problem]의 주인공\nMorgan Wallen이 3위를 차지했습니다.\n\n연간 싱글 차트 1위를 거머쥔\n'Choosin' Texas'의 Ella Langley는\n4위에 이름을 올리며 컨트리 음악의\n인기를 다시 한번 확인했습니다.\n\nAriana Grande는 5위를 지켰는데요.\n올해 발매한 정규 앨범과 더불어\n크리스마스 시즌을 맞아 다시금 주목받는\n시즌송까지 꾸준히 사랑받으며\n상위권 경쟁에 함께하고 있습니다."
-    },
-    {
-     "type": "h",
-     "label": "빌보드 메인 차트 순위",
-     "text": "전 세계를 뒤흔든 곡, 앨범, 아티스트?"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- HOT 100 차트 (싱글 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/01/a57/imgUrl20261216040034921.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Billboard 200 차트 (앨범 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/3e/093/imgUrl20261216040039444.jpg"
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "- Artist 100 차트 (아티스트 차트)"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1d/87e/imgUrl20261216040044321.jpg"
     }
    ]
   },
@@ -1690,268 +2203,6 @@ export const MAGAZINE = {
      "type": "h",
      "label": "From 김지웅 (ZEROBASEONE)",
      "text": "To Melon"
-    }
-   ]
-  },
-  {
-   "seq": 17446,
-   "date": "2026.12.14",
-   "title": "'Harugatomori - When Spring Glows'로 추운 겨울을 녹여줄 글로벌 J-POP 센세이션, Kenshi Yonezu",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17446",
-   "cover": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/fc/e6a/imgUrl20261210041247789.jpg/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/33/d35/imgUrl20261210041732449.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "J-POP 레전드, Kenshi Yonezu"
-    },
-    {
-     "type": "p",
-     "text": "일본 아티스트 최초 유튜브 조회수 10억 회 돌파, 일본어 곡 최초 미국음반산업협회(RIAA) 골드 인증 획득, 일본 차트 역사상 최고 주간 스트리밍 수, 최단기간 1억 스트리밍 달성, Billboard Global 200 차트 5위. 모두 싱어송라이터 Kenshi Yonezu가 'Lemon', 'KICK BACK', 'IRIS OUT' 등의 곡으로 세운 신기록들인데요. 본인만의 확고한 세계관과 감각으로 J-POP의 역사를 새롭게 쓰고 있는 싱어송라이터 Kenshi Yonezu가 오늘, 새로운 싱글 'Harugatomori - When Spring Glows'를 발매했습니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/de/23d/imgUrl20261210041740514.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Single",
-     "text": "Kenshi Yonezu 'Harugatomori - When Spring Glows'"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/152/49/762/15249762_20261207150213.jpg"
-    },
-    {
-     "type": "p",
-     "text": "신곡 'Harugatomori - When Spring Glows'는 Kenshi Yonezu가 최근 선보여온 강렬한 록 사운드의 연장선에서 벗어나, 보다 조용하고 깊은 정서를 응시하는 작품입니다. 'IRIS OUT'이 폭발적인 에너지와 감정의 분출을 통해 청자를 압도했다면, 이번 곡은 사람과 사람 사이에 축적되는 기억과 유산, 그리고 보이지 않는 관계의 결을 섬세하게 포착하는 데 집중합니다.\n\n'Harugatomori - When Spring Glows'는 인기 애니메이션 프랜차이즈 '약사의 혼잣말'의 첫 극장판 '극장판 약사의 혼잣말 : 망비의 비보'의 주제가로 선정되었는데요. Kenshi Yonezu는 영화를 관통하는 주제인 '계승은 반드시 제도적 인정이나 사회적 승인으로 규정되는 것이 아니라, 개인의 경험과 선택을 통해 예측할 수 없는 방식으로 의미와 가치가 전해져 내려온다'를 서정적인 멜로디와 절제된 전개 속에 녹여내며, 보이지 않는 유대가 이어지는 순간들을 음악적으로 형상화합니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/93/d49/imgUrl20261210041751720.jpg"
-    },
-    {
-     "type": "p",
-     "text": "그 결과 탄생한 신곡은 Kenshi Yonezu 특유의 영화적 작곡 감각이 돋보이는 작품인데요. 미스터리와 긴장감이 감도는 작품 세계 속에서도 결국 인간을 향한 따뜻한 시선을 놓지 않으며, 서스펜스와 서정성 사이의 균형을 정교하게 구축합니다. 이는 단순한 주제가를 넘어 영화의 정서적 중심축으로 기능하는 곡이며, Kenshi Yonezu가 꾸준히 탐구해 온 '관계의 서사'를 또 다른 방식으로 확장해 나갑니다."
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/76/3d9/imgUrl20261210041756422.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/a3/b49/imgUrl20261210041802132.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/60/b0e/imgUrl20261210041806964.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/0f/161/imgUrl20261210041812029.jpg"
-    },
-    {
-     "type": "p",
-     "text": "*사진 출처 : Yasuke Yamatani"
-    },
-    {
-     "type": "h",
-     "label": "Live",
-     "text": "'KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST in SEOUL'"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/1b/87c/imgUrl20261210041831735.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/cb/585/imgUrl20261210041838505.jpg"
-    },
-    {
-     "type": "p",
-     "text": "*사진 출처 : Jiro Konami"
-    },
-    {
-     "type": "p",
-     "text": "2025년 3월, 월드 투어 'JUNK'의 일환으로 첫 내한 공연을 성공리에 마친 Kenshi Yonezu가 내년 1월, 'KENSHI YONEZU 2026-2026 WORLD TOUR / GHOST in SEOUL'을 통해 한 번 더 한국 팬들을 찾을 예정인데요. 작년 내한 공연 이후 발매된 'IRIS OUT', 'JANE DOE', 'Karasu - Raven'부터 신곡 'Harugatomori - When Spring Glows'까지, 이번 라이브에서는 또 어떤 명곡으로 '레전드' 무대를 보여줄지 많은 기대 부탁드립니다!"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c1/cd4/imgUrl20261210041917568.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ad/945/imgUrl20261210041922498.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/6f/c56/imgUrl20261210041932154.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/c9/998/imgUrl20261210041936957.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/ab/c74/imgUrl20261210041941077.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/resource/image/cds/musicstory/2026/12/3a/a67/imgUrl20261210041945305.jpg"
-    },
-    {
-     "type": "p",
-     "text": "*사진 출처 : Jiro Konami"
-    }
-   ]
-  },
-  {
-   "seq": 17442,
-   "date": "2026.12.14",
-   "title": "스노우볼 속 사랑 이야기, 엔플라잉 (N.Flying) '스노우볼'",
-   "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=17442",
-   "cover": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/8e/730/202612111716029242.png/melon/quality/90/optimize",
-   "blocks": [
-    {
-     "type": "h",
-     "label": "Special",
-     "text": "스노우볼 속 사랑 이야기, 엔플라잉 (N.Flying) '스노우볼'"
-    },
-    {
-     "type": "p",
-     "text": "멜론 가족 여러분, 안녕하세요! 엔플라잉 (N.Flying)이 Winter Special Single '스노우볼'로 돌아왔습니다!\n'스노우볼'은 사이키델릭한 분위기를 극대화하는 강렬한 기타와 거칠고 자유분방한 드럼이 어우러진 감성적인 록 트랙인데요. 스노우볼 속 두 사람이 서로에게 점점 깊이 빠져드는 순간을 그리며, 추운 계절마저 따뜻하게 물들일 사랑의 이야기를 전합니다. 멜론 가족 여러분들에게만 특별히 공개하는 스페셜 클립 촬영 현장! 지금 바로 만나러 가보실까요?"
-    },
-    {
-     "type": "h",
-     "label": "Single",
-     "text": "엔플라잉 (N.Flying) '스노우볼'"
-    },
-    {
-     "type": "album",
-     "src": "https://cdnimg.melon.co.kr/cm2/album/images/153/93/698/15393698_20261211131100.jpg"
-    },
-    {
-     "type": "p",
-     "text": "'믿듣 밴드' 엔플라잉 (N.Flying), 12월 14일 겨울 스페셜 싱글 '스노우볼' 발매\n엔플라잉 (N.Flying), 신곡 '스노우볼' 공개… 이승협 (J.DON) 작사·작곡·편곡 참여\n엔플라잉 (N.Flying), 크리스마스 콘서트 맞아 '스노우볼' 발표… 특별한 추억 선사\n\n'믿고 듣는 밴드' 엔플라잉 (N.Flying)이 12월 14일 겨울 스페셜 싱글 '스노우볼'을 발매했다.\n\n'스노우볼'은 사이키델릭한 분위기를 극대화하는 강렬하면서도 감성적인 기타와 거칠고 자유분방한 드럼이 돋보이는 록 장르의 곡이다. 스노우볼 속에 갇힌 두 사람이 서로에게 점점 깊이 빠져드는 순간을 그려냈으며, 모든 것이 흔들리고 거세게 몰아치는 세상 속에서도 서로에게만은 변함없이 따뜻한 안식처가 되어 주는 사랑을 노래한다.\n\n'스노우볼'은 엔플라잉 (N.Flying)의 곡 대다수를 만들어 온 리더 이승협 (J.DON)의 자작곡으로, 작사, 작곡은 물론 편곡까지 참여해 곡의 완성도를 높였다. 특히 오롯이 한국어로만 풀어낸 가사가 곡의 감성을 한층 깊이 있게 전한다.\n\n또한 이번 신곡은 12월 24일부터 26일까지 개최되는 2026 N.Flying LIVE 'Once Upon a Snowball'과 맞물려 발매돼 더욱 특별한 의미를 더한다. 크리스마스 시즌, 콘서트 타이틀과도 맞닿아 있는 겨울 스페셜 싱글 '스노우볼'을 통해 엔플라잉은 특별한 추억을 선사할 예정이다."
-    },
-    {
-     "type": "h",
-     "label": "",
-     "text": "엔플라잉 (N.Flying) '스노우볼' PLAY LIST"
-    },
-    {
-     "type": "h",
-     "label": "Exclusive Photo",
-     "text": "엔플라잉 (N.Flying) '스노우볼' Special Clip 촬영 현장 멜론 독점 이미지 공개"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/70/ead/202612111331497808.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/35/b66/202612111331531508.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/9a/249/202612111331578826.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/be/a21/202612111332018165.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/3f/533/202612111332059376.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/82/870/202612111332094314.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/4c/dc5/2026121113321423.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/b8/8d6/202612111332173177.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/2b/edb/202612111332225676.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/fa/cef/202612111332249805.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/8d/37f/202612111332303290.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/9e/60c/202612111332336415.jpg"
-    },
-    {
-     "type": "p",
-     "text": "스노우볼 속 작은 세상에서 시작된 두 사람의 사랑이 서로에게 가장 따뜻한 안식처가 되어 주는 순간.\n\n엔플라잉 (N.Flying)의 따뜻하고 감성적인 사랑 이야기를 담은 신곡 '스노우볼'.\n올겨울, 엔플라잉 (N.Flying)이 전하는 포근한 온기에 많은 사랑과 관심 부탁드립니다!\n\n지금까지 엔플라잉 (N.Flying)이었습니다! 감사합니다!"
-    },
-    {
-     "type": "h",
-     "label": "Official Photo",
-     "text": "엔플라잉 (N.Flying) Winter Special Single '스노우볼'"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/9f/af0/202612111332536435.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/1b/e7d/202612111332558436.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/cf/dda/202612111332583727.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/e8/fdb/20261211133301232.jpg"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/7b/ef1/202612111333056747.jpg"
-    },
-    {
-     "type": "h",
-     "label": "Official Teaser",
-     "text": "엔플라잉 (N.Flying) '스노우볼' SPECIAL CLIP TEASER"
-    },
-    {
-     "type": "h",
-     "label": "Official MV",
-     "text": "엔플라잉 (N.Flying) '스노우볼' SPECIAL CLIP"
-    },
-    {
-     "type": "h",
-     "label": "Official SNS",
-     "text": "엔플라잉 (N.Flying)"
-    },
-    {
-     "type": "p",
-     "text": "공식 SNS 계정을 통해 엔플라잉 (N.Flying)의 소식을 만나보세요!"
-    },
-    {
-     "type": "h",
-     "label": "From 엔플라잉 (N.Flying)",
-     "text": "To Melon"
-    },
-    {
-     "type": "img",
-     "src": "https://cdnimg.melon.co.kr/svc/images/musicstory/2026/12/85/e62/202612111333177961.jpg"
     }
    ]
   }
